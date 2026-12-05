@@ -18,7 +18,8 @@ for(const file of monthFiles){
   const workEnd=m.days[e.date].workEndOverride;
   const explicitLateMeeting=override?.appliesToDate===e.date&&override.evidence==='user-confirmed'&&e.evidence==='user-confirmed'&&e.oneOff===true&&e.category==='fixed'&&e.end===override.start;
   const derivedPreparation=override?.appliesToDate===e.date&&override.evidence==='derived-from-confirmed-work-end'&&workEnd?.appliesToDate===e.date&&workEnd.evidence==='user-confirmed'&&e.category==='rest'&&e.title==='洗漱与睡前准备'&&e.oneOff===true&&e.start===workEnd.end&&e.end===override.start&&minutes(e.end)-minutes(e.start)===profile.workCadence.bedtimePreparationMinutes;
-  assert(e.start>='07:00'&&(e.end<='23:00'||explicitLateMeeting||derivedPreparation),'Sleep boundary '+e.date+' '+e.title);
+  const explicitExtendedWindow=override?.appliesToDate===e.date&&override.evidence==='derived-from-confirmed-work-end'&&workEnd?.appliesToDate===e.date&&workEnd.evidence==='user-confirmed'&&e.category!=='rest'&&e.end<=workEnd.end;
+  assert(e.start>='07:00'&&(e.end<='23:00'||explicitLateMeeting||explicitExtendedWindow||derivedPreparation),'Sleep boundary '+e.date+' '+e.title);
  }
  for(const date of Object.keys(m.days)){
   const es=m.events.filter(e=>e.date===date).sort((a,b)=>a.start.localeCompare(b.start));

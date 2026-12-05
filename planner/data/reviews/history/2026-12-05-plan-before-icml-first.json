@@ -1,0 +1,316 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-05",
+  "archivedAt": "2026-12-05T22:40:00Z",
+  "reason": "用户要求从当前时刻先用一小时整理ICML，并确认今晚可工作到午夜。",
+  "day": {
+    "priorities": [
+      "英语 presentation：完成当天版本、计时彩排或Q&A交付。",
+      "MS-enhancement：确认真实状态、数据/代码入口与未来一个月验收标准。",
+      "ICML A · MoE-LLM：ICML A建立主张—证据—缺口表、论文骨架和唯一第一实验。"
+    ],
+    "feedback": "未反馈",
+    "note": "五日presentation冲刺：英语第一，MS第二，ICML第三；SLE/ALE暂不挤入前三。",
+    "planBudget": {
+      "workMinutes": 400,
+      "fixedMinutes": 0,
+      "breakMinutes": 50,
+      "breakCount": 5,
+      "coreMinutes": 340,
+      "continuationMinutes": 60,
+      "activeSpeakingMinutes": 75
+    },
+    "focusWindows": [
+      {
+        "start": "16:50",
+        "end": "19:20",
+        "project": "noble",
+        "goal": "确认真实状态、数据/代码入口与未来一个月验收标准。"
+      },
+      {
+        "start": "20:40",
+        "end": "21:40",
+        "project": "moe-llm",
+        "goal": "ICML A建立主张—证据—缺口表、论文骨架和唯一第一实验。"
+      }
+    ],
+    "rhythm": "自主工作累计60分钟后休息10分钟；每天最多两个科研主题，延续块不新增硬交付。",
+    "estimateReview": "晚间记录主动分钟、机器墙钟/ETA、依赖和真实开口分钟；只调整未来计划。"
+  },
+  "events": [
+    {
+      "id": "2026-12-05-1430-001-english-presentation",
+      "date": "2026-12-05",
+      "start": "14:30",
+      "end": "15:30",
+      "title": "Presentation · 定中心信息与听众",
+      "category": "english",
+      "project": "english-presentation",
+      "status": "planned",
+      "evidence": "proposed",
+      "detail": "写一句中心信息、三段结构和听众目标；主动讲25分钟。",
+      "doneCriteria": "写一句中心信息、三段结构和听众目标；主动讲25分钟。",
+      "commitment": "core",
+      "activeSpeakingMinutes": 25,
+      "minimumOutcome": "写一句中心信息、三段结构和听众目标；主动讲25分钟。",
+      "estimate": {
+        "activeMinutes": 60,
+        "confidence": "按真实完成与开口分钟记录",
+        "machineWallMinutes": null
+      }
+    },
+    {
+      "id": "2026-12-05-1530-002-life",
+      "date": "2026-12-05",
+      "start": "15:30",
+      "end": "15:40",
+      "title": "休息 10 分钟",
+      "category": "break",
+      "project": "life",
+      "status": "planned",
+      "evidence": "proposed",
+      "detail": "起身、喝水、走动或远眺，不处理工作消息。",
+      "doneCriteria": "起身、喝水、走动或远眺，不处理工作消息。",
+      "commitment": "core"
+    },
+    {
+      "id": "2026-12-05-1540-003-english-presentation",
+      "date": "2026-12-05",
+      "start": "15:40",
+      "end": "16:40",
+      "title": "Presentation · Slides骨架与过渡",
+      "category": "english",
+      "project": "english-presentation",
+      "status": "planned",
+      "evidence": "proposed",
+      "detail": "完成逐页骨架和过渡句；主动讲20分钟，标出最难解释的3处。",
+      "doneCriteria": "完成逐页骨架和过渡句；主动讲20分钟，标出最难解释的3处。",
+      "commitment": "core",
+      "activeSpeakingMinutes": 20,
+      "minimumOutcome": "完成逐页骨架和过渡句；主动讲20分钟，标出最难解释的3处。",
+      "estimate": {
+        "activeMinutes": 60,
+        "confidence": "按真实完成与开口分钟记录",
+        "machineWallMinutes": null
+      }
+    },
+    {
+      "id": "2026-12-05-1640-004-life",
+      "date": "2026-12-05",
+      "start": "16:40",
+      "end": "16:50",
+      "title": "休息 10 分钟",
+      "category": "break",
+      "project": "life",
+      "status": "planned",
+      "evidence": "proposed",
+      "detail": "起身、喝水、走动或远眺，不处理工作消息。",
+      "doneCriteria": "起身、喝水、走动或远眺，不处理工作消息。",
+      "commitment": "core"
+    },
+    {
+      "id": "2026-12-05-1650-005-noble",
+      "date": "2026-12-05",
+      "start": "16:50",
+      "end": "17:50",
+      "title": "MS-enhancement · 月目标与baseline入口",
+      "category": "research",
+      "project": "noble",
+      "status": "planned",
+      "evidence": "proposed",
+      "detail": "确认真实状态、数据/代码入口与未来一个月验收标准。",
+      "doneCriteria": "确认真实状态、数据/代码入口与未来一个月验收标准。",
+      "commitment": "core",
+      "minimumOutcome": "确认真实状态、数据/代码入口与未来一个月验收标准。",
+      "stretchOutcome": "完成最小交付后继续同一问题；不自动打开更多项目。",
+      "focusGroup": "2026-12-05-noble",
+      "dependsOn": "现有稿件、代码、数据或日志；缺失时记录依赖、负责人和取得办法。",
+      "estimate": {
+        "activeMinutes": 60,
+        "confidence": "滚动月计划初估；按晚间真实记录校准",
+        "machineWallMinutes": null
+      },
+      "resumeHint": "末尾2–3分钟记下当前文件/命令、卡点和回来后的第一步。"
+    },
+    {
+      "id": "2026-12-05-1750-006-life",
+      "date": "2026-12-05",
+      "start": "17:50",
+      "end": "18:20",
+      "title": "晚饭",
+      "category": "rest",
+      "project": "life",
+      "status": "planned",
+      "evidence": "proposed",
+      "detail": "完整用餐30分钟。",
+      "doneCriteria": "完整用餐30分钟。",
+      "commitment": "core"
+    },
+    {
+      "id": "2026-12-05-1820-007-noble",
+      "date": "2026-12-05",
+      "start": "18:20",
+      "end": "19:20",
+      "title": "MS-enhancement · 同题流程检查",
+      "category": "research",
+      "project": "noble",
+      "status": "planned",
+      "evidence": "proposed",
+      "detail": "沿同一入口确认数据、代码、指标或可复现阻塞。",
+      "doneCriteria": "沿同一入口确认数据、代码、指标或可复现阻塞。",
+      "commitment": "continuation",
+      "minimumOutcome": "沿同一入口确认数据、代码、指标或可复现阻塞。",
+      "stretchOutcome": "完成最小交付后继续同一问题；不自动打开更多项目。",
+      "focusGroup": "2026-12-05-noble",
+      "dependsOn": "现有稿件、代码、数据或日志；缺失时记录依赖、负责人和取得办法。",
+      "estimate": {
+        "activeMinutes": 60,
+        "confidence": "滚动月计划初估；按晚间真实记录校准",
+        "machineWallMinutes": null
+      },
+      "resumeHint": "末尾2–3分钟记下当前文件/命令、卡点和回来后的第一步。"
+    },
+    {
+      "id": "2026-12-05-1920-008-life",
+      "date": "2026-12-05",
+      "start": "19:20",
+      "end": "19:30",
+      "title": "休息 10 分钟",
+      "category": "break",
+      "project": "life",
+      "status": "planned",
+      "evidence": "proposed",
+      "detail": "起身、喝水、走动或远眺，不处理工作消息。",
+      "doneCriteria": "起身、喝水、走动或远眺，不处理工作消息。",
+      "commitment": "core"
+    },
+    {
+      "id": "2026-12-05-1930-009-english-presentation",
+      "date": "2026-12-05",
+      "start": "19:30",
+      "end": "20:30",
+      "title": "Presentation · 第一次连贯讲述",
+      "category": "english",
+      "project": "english-presentation",
+      "status": "planned",
+      "evidence": "proposed",
+      "detail": "主动讲20分钟并修正超时、跳步和术语解释。",
+      "doneCriteria": "主动讲20分钟并修正超时、跳步和术语解释。",
+      "commitment": "core",
+      "activeSpeakingMinutes": 20,
+      "minimumOutcome": "主动讲20分钟并修正超时、跳步和术语解释。",
+      "estimate": {
+        "activeMinutes": 60,
+        "confidence": "按真实完成与开口分钟记录",
+        "machineWallMinutes": null
+      }
+    },
+    {
+      "id": "2026-12-05-2030-010-life",
+      "date": "2026-12-05",
+      "start": "20:30",
+      "end": "20:40",
+      "title": "休息 10 分钟",
+      "category": "break",
+      "project": "life",
+      "status": "planned",
+      "evidence": "proposed",
+      "detail": "起身、喝水、走动或远眺，不处理工作消息。",
+      "doneCriteria": "起身、喝水、走动或远眺，不处理工作消息。",
+      "commitment": "core"
+    },
+    {
+      "id": "2026-12-05-2040-011-moe-llm",
+      "date": "2026-12-05",
+      "start": "20:40",
+      "end": "21:40",
+      "title": "ICML A · 真实状态与最高优先缺口",
+      "category": "research",
+      "project": "moe-llm",
+      "status": "planned",
+      "evidence": "proposed",
+      "detail": "ICML A建立主张—证据—缺口表、论文骨架和唯一第一实验。",
+      "doneCriteria": "ICML A建立主张—证据—缺口表、论文骨架和唯一第一实验。",
+      "commitment": "core",
+      "minimumOutcome": "ICML A建立主张—证据—缺口表、论文骨架和唯一第一实验。",
+      "stretchOutcome": "完成最小交付后继续同一问题；不自动打开更多项目。",
+      "focusGroup": "2026-12-05-moe-llm",
+      "dependsOn": "现有稿件、代码、数据或日志；缺失时记录依赖、负责人和取得办法。",
+      "estimate": {
+        "activeMinutes": 60,
+        "confidence": "滚动月计划初估；按晚间真实记录校准",
+        "machineWallMinutes": null
+      },
+      "resumeHint": "末尾2–3分钟记下当前文件/命令、卡点和回来后的第一步。"
+    },
+    {
+      "id": "2026-12-05-2140-012-life",
+      "date": "2026-12-05",
+      "start": "21:40",
+      "end": "21:50",
+      "title": "休息 10 分钟",
+      "category": "break",
+      "project": "life",
+      "status": "planned",
+      "evidence": "proposed",
+      "detail": "起身、喝水、走动或远眺，不处理工作消息。",
+      "doneCriteria": "起身、喝水、走动或远眺，不处理工作消息。",
+      "commitment": "core"
+    },
+    {
+      "id": "2026-12-05-2150-013-english-presentation",
+      "date": "2026-12-05",
+      "start": "21:50",
+      "end": "22:10",
+      "title": "Presentation · 冷讲收尾",
+      "category": "english",
+      "project": "english-presentation",
+      "status": "planned",
+      "evidence": "proposed",
+      "detail": "不看稿讲10分钟并回答一个追问；全天主动开口75分钟。",
+      "doneCriteria": "不看稿讲10分钟并回答一个追问；全天主动开口75分钟。",
+      "commitment": "core",
+      "activeSpeakingMinutes": 10,
+      "minimumOutcome": "不看稿讲10分钟并回答一个追问；全天主动开口75分钟。",
+      "estimate": {
+        "activeMinutes": 20,
+        "confidence": "按真实完成与开口分钟记录",
+        "machineWallMinutes": null
+      }
+    },
+    {
+      "id": "2026-12-05-2210-014-life",
+      "date": "2026-12-05",
+      "start": "22:10",
+      "end": "22:30",
+      "title": "工资材料收集",
+      "category": "admin",
+      "project": "life",
+      "status": "planned",
+      "evidence": "proposed",
+      "detail": "工资：收齐offer、应发日期、paystub/银行记录和已联系对象；不在周末期待外部回复。",
+      "doneCriteria": "工资：收齐offer、应发日期、paystub/银行记录和已联系对象；不在周末期待外部回复。",
+      "commitment": "core",
+      "minimumOutcome": "工资：收齐offer、应发日期、paystub/银行记录和已联系对象；不在周末期待外部回复。",
+      "estimate": {
+        "activeMinutes": 20,
+        "confidence": "按真实完成与开口分钟记录",
+        "machineWallMinutes": null
+      }
+    },
+    {
+      "id": "2026-12-05-2230-015-life",
+      "date": "2026-12-05",
+      "start": "22:30",
+      "end": "23:00",
+      "title": "洗漱与睡前准备",
+      "category": "rest",
+      "project": "life",
+      "status": "planned",
+      "evidence": "proposed",
+      "detail": "停止工作，23:00入睡。",
+      "doneCriteria": "停止工作，23:00入睡。",
+      "commitment": "core"
+    }
+  ]
+}

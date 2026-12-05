@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:33:26Z",
+  "updatedAt": "2026-12-05T22:40:00Z",
   "events": {
     "2026-11-07-1600-0": {
       "done": false,
@@ -189,11 +189,11 @@
     "2026-12-05": {
       "status": "submitted",
       "source": "chat",
-      "updatedAt": "2026-12-05T22:33:26Z",
+      "updatedAt": "2026-12-05T22:40:00Z",
       "needsPlanning": false,
-      "processedAt": "2026-12-05T22:33:26Z",
+      "processedAt": "2026-12-05T22:40:00Z",
       "reviewPath": "data/reviews/2026-12-05-planning.json",
-      "planningNote": "已按最新优先级重做12月5日至1月4日滚动计划；工资、SSN、选课常规仅放晚上21:40–22:30，周五17:10–17:30。"
+      "planningNote": "已按最新优先级重做滚动计划；12月5日14:40–15:40先整理ICML，今晚单次工作到24:00，24:30睡；工资材料23:10–23:30。"
     }
   }
 }
