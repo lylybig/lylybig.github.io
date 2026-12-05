@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-12T17:22:36.868969Z",
+  "updatedAt": "2026-12-05T22:33:26Z",
   "events": {
     "2026-11-07-1600-0": {
       "done": false,
@@ -185,6 +185,15 @@
       "needsPlanning": false,
       "processedAt": "2026-11-13T18:48:15.735159Z",
       "reviewPath": "data/reviews/2026-11-13-planning.json"
+    },
+    "2026-12-05": {
+      "status": "submitted",
+      "source": "chat",
+      "updatedAt": "2026-12-05T22:33:26Z",
+      "needsPlanning": false,
+      "processedAt": "2026-12-05T22:33:26Z",
+      "reviewPath": "data/reviews/2026-12-05-planning.json",
+      "planningNote": "已按最新优先级重做12月5日至1月4日滚动计划；工资、SSN、选课常规仅放晚上21:40–22:30，周五17:10–17:30。"
     }
   }
 }

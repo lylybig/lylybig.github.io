@@ -23,7 +23,14 @@ const defaultDate=dates.includes(today)?today:dates.at(-1);
 write('index.html',html('day',defaultDate,'./','日周月计划中心'));
 for(const date of dates)write(`daily/${date}.html`,html('day',date,'../',date+' 日计划',`daily/${date}.html`));
 const weeks=[...new Set(Object.values(months).flatMap(m=>Object.keys(m.weekly)))].sort();
-for(const week of weeks){const first=dates.find(d=>d>=week)||dates.at(-1);write(`weekly/${week}.html`,html('week',first,'../',week+' 周计划',`weekly/${week}.html`));}
+const addDays=(date,n)=>{const d=new Date(date+'T12:00:00Z');d.setUTCDate(d.getUTCDate()+n);return d.toISOString().slice(0,10);};
+for(const week of weeks){
+  const end=addDays(week,7);
+  const candidates=Object.values(months).filter(m=>m.weekly[week]).map(m=>({m,planned:Object.keys(m.days).filter(d=>d>=week&&d<end)})).filter(x=>x.planned.length);
+  candidates.sort((a,b)=>a.planned.length-b.planned.length||a.m.month.localeCompare(b.m.month));
+  const first=candidates.at(-1)?.planned[0]||dates.find(d=>d>=week)||dates.at(-1);
+  write(`weekly/${week}.html`,html('week',first,'../',week+' 周计划',`weekly/${week}.html`));
+}
 for(const m of Object.values(months))write(`monthly/${m.month}.html`,html('month',m.range.start,'../',m.month+' 月计划',`monthly/${m.month}.html`));
 write('plan-manifest.json',JSON.stringify({schemaVersion:1,timezone:profile.timezone,defaultDate,dayPlans:dates.map(date=>({date,url:`daily/${date}.html`})),weekPlans:weeks.map(date=>({date,url:`weekly/${date}.html`})),monthPlans:Object.keys(months).map(month=>({month,url:`monthly/${month}.html`}))},null,2)+'\n');
 console.log(`Built ${dates.length} daily, ${weeks.length} weekly and ${Object.keys(months).length} monthly HTML plans.`);

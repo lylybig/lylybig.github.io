@@ -85,6 +85,19 @@
     "currentScore": null,
     "homeworkDeadlines": [],
     "courseFinalDate": null,
+    "presentation": {
+      "title": "ENGL 105 presentation",
+      "officialDue": null,
+      "internalReadyBy": "2026-12-09",
+      "status": "五日集中准备；真实展示或提交时间待 Canvas / 课程通知核实",
+      "deliverables": [
+        "最终 slides",
+        "讲稿提示",
+        "计时彩排录音",
+        "Q&A 答案卡",
+        "备份文件"
+      ]
+    },
     "activeSpeakingDailyMinimumMinutes": 75,
     "activeSpeakingDailyTargetMinutes": 90,
     "effectiveFrom": "2026-11-08",
@@ -117,6 +130,10 @@
     {
       "label": "UW 学年校历与假期",
       "url": "https://www.washington.edu/students/reg/2627cal.html"
+    },
+    {
+      "label": "ICML 2027 官方投稿日期",
+      "url": "https://icml.cc/Conferences/2027/CallForPapers"
     }
   ],
   "projects": [
@@ -194,22 +211,75 @@
       "id": "moe-llm",
       "name": "Kumar MoE-LLM",
       "type": "research",
-      "focus": "每周有结果、解释、阻塞和下一步；ICML 2027 投稿日期待官宣"
+      "focus": "ICML 2027 投稿 A：每周形成真实结果、解释、阻塞和下一步；官方摘要截止 2027-01-14 23:59 AoE，全文截止 2027-01-22 23:59 AoE"
     },
     {
       "id": "moe-agent",
       "name": "Kumar MoE-agent-RL",
       "type": "research",
-      "focus": "每周独立更新；明确环境、奖励、评估与下一轮实验"
+      "focus": "ICML 2027 投稿 B：明确环境、奖励、评估与下一轮实验；官方摘要截止 2027-01-14 23:59 AoE，全文截止 2027-01-22 23:59 AoE"
     },
     {
       "id": "noble",
       "name": "Noble MS-enhancement",
       "type": "research",
-      "focus": "等待 DIA 数据；数据未到时准备训练、评估及接入流程，数据到达后重排"
+      "focus": "未来一个月科研第一优先：数据未到时验证接入、训练和评估流程；数据到达后推进 baseline、主实验、误差分析和可复现交付包"
+    },
+    {
+      "id": "english-presentation",
+      "name": "ENGL 105 presentation",
+      "type": "english",
+      "focus": "12 月 5–9 日第一优先：中心信息、slides、计时彩排、Q&A 与备份；真实展示/提交时间待 Canvas 核实"
+    },
+    {
+      "id": "sle",
+      "name": "SLE",
+      "type": "research",
+      "focus": "在 MS-enhancement 与 ICML 之后轮换推进；先确认真实目标、现有证据和最小验证路径"
+    },
+    {
+      "id": "ale",
+      "name": "ALE",
+      "type": "research",
+      "focus": "在 MS-enhancement 与 ICML 之后轮换推进；先确认真实目标、现有证据和最小验证路径"
     }
   ],
   "backlog": [
+    {
+      "id": "phd-payroll",
+      "title": "处理 PhD 工资未到账",
+      "due": "2026-12-07",
+      "status": "待处理",
+      "detail": "只放低精力行政窗口：先收齐 appointment、应发日期、paystub/银行记录与既有沟通，再向 Payroll/部门发一封事实清楚的跟进；本计划不代发。"
+    },
+    {
+      "id": "ssn-current",
+      "title": "处理 SSN",
+      "due": "2026-12-08",
+      "status": "待确认现状",
+      "detail": "只放低精力行政窗口：列出缺件、预约或联系入口，完成一个可核验动作；真实机构截止和预约可用性未知。"
+    },
+    {
+      "id": "registration-winter-2027",
+      "title": "核对 Winter 2027 选课",
+      "due": "2026-12-09",
+      "status": "待确认",
+      "detail": "只放低精力行政窗口：核对课程、学分、hold 与必须处理的唯一问题；不占上午 presentation 或科研高专注时段。"
+    },
+    {
+      "id": "presentation-deadline",
+      "title": "核实英语 presentation 的真实要求",
+      "due": "2026-12-07",
+      "status": "待从 Canvas / 课程通知确认",
+      "detail": "核实展示/提交时间、时长、听众、评分标准和文件格式；12 月 9 日只是内部完成目标。"
+    },
+    {
+      "id": "icml-openreview",
+      "title": "核对 ICML 两篇的 OpenReview 作者账户",
+      "due": "2026-12-31",
+      "status": "待核对",
+      "detail": "ICML 官方建议 2026-12-31 AoE 前创建或关联账户；核对两篇所有作者，不把建议日期误写成论文截止。"
+    },
     {
       "id": "registration",
       "title": "处理 UW 注册问题",

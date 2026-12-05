@@ -1,6 +1,6 @@
 # Liang 的科研秘书计划中心
 
-面向 UW CSE 博士的科研、TA 英语和日常事务。时间统一使用 **America/Los_Angeles（西雅图时间）**。目标是稳定交付关键成果，同时保留 **23:00–07:00 睡眠**与**常规周五 18:00 后完整休息**。**11-13 单次例外：按用户要求取消今晚完整休息，22:30 收工、23:00 睡。**
+面向 UW CSE 博士的科研、TA 英语和日常事务。时间统一使用 **America/Los_Angeles（西雅图时间）**。当前滚动计划覆盖 **2026年12月5日至2027年1月4日**：前五天把英语课 presentation 放在第一位；随后一个月依次优先 **MS-enhancement、ICML 两篇、SLE/ALE**。工资、SSN、选课只进入低精力行政窗口。全程保留 **23:00–07:00 睡眠**与**常规周五18:00后完整休息**。
 
 当前统一节奏是 **自主工作累计 60 分钟，休息 10 分钟**；相邻任务切换不重置计时。你会在睡前向秘书汇报实际进度。秘书会具体肯定真实成果，记录完成、推进和阻塞，调整下一天与本周剩余计划，并自行 commit、push。计划中的条目不等于已经完成。
 
@@ -13,11 +13,12 @@
 | 入口 | HTML |
 | --- | --- |
 | 日周月总入口 | [打开计划中心](https://divinyan.com/planner/index.html) |
-| 今日 11 月 13 日 | [ResNet 先收尾，再 GAUGE、Kumar 与口语](https://divinyan.com/planner/daily/2026-11-13.html) |
-| 明日 11 月 14 日 | [GAUGE 证据、Noisy 现稿与边界](https://divinyan.com/planner/daily/2026-11-14.html) |
-| 11 月 9–15 日 | [首轮回复周计划](https://divinyan.com/planner/weekly/2026-11-09.html) |
-| 11 月 16–22 日 | [收敛与科研恢复周计划](https://divinyan.com/planner/weekly/2026-11-16.html) |
-| 2026 年 11 月 | [完整月计划](https://divinyan.com/planner/monthly/2026-11.html) |
+| 今日 12 月 5 日 | [Presentation 启动、MS 月目标与 ICML A 盘点](https://divinyan.com/planner/daily/2026-12-05.html) |
+| 五日冲刺末日 12 月 9 日 | [Presentation 最终包与五日复盘](https://divinyan.com/planner/daily/2026-12-09.html) |
+| 12 月 7–13 日 | [Presentation 收口、MS baseline 与 ICML 骨架](https://divinyan.com/planner/weekly/2026-12-07.html) |
+| 12 月 14–20 日 | [MS 结果表 v1 与 ICML drafts v0.3](https://divinyan.com/planner/weekly/2026-12-14.html) |
+| 2026 年 12 月 | [滚动月计划主体](https://divinyan.com/planner/monthly/2026-12.html) |
+| 2027 年 1 月 1–4 日 | [滚动月收口](https://divinyan.com/planner/monthly/2027-01.html) |
 | 排程依据与口语路线 | [连续科研、估时与英语方案](https://divinyan.com/planner/method.html) |
 | 全部入口清单 | [计划文件索引](plan-manifest.json) |
 
@@ -25,7 +26,7 @@ HTML 使用轻色系，可切换日、周、月，点击时间块查看完整任
 
 平时直接使用在线网页。GitHub 保存计划、原始数据和修改历史；下方每份 HTML 链接都直接打开个人主页中的对应计划。每份 HTML 也内嵌样式、交互和整月数据，可作为单文件离线备份。本地预览命令为 `npm run preview`。
 
-日、周、月网页均展示最新 60/10 时间块。**11-08 起新增连续主题、核心/延续区分和每天主动口语 75–90 分钟。** 今天已执行的计划和完成标记保留。下方截图是此前 60/10 版本，最新内容以网页为准。
+日、周、月网页均展示最新60/10时间块。连续主题、核心/延续区分和每天主动口语75–90分钟继续保留；12月5日从当前下午开始，不补排已过去的上午。下方截图是此前版本，最新内容以网页为准。
 
 ![60/10 周计划预览](assets/cadence-week.jpg)
 
@@ -55,6 +56,33 @@ HTML 使用轻色系，可切换日、周、月，点击时间块查看完整任
 75–90 分钟和连续 2–3 段是按当前目标设定的试行预算，不是研究证明的个人最优值。一周后依据录音、实际耗时、精力和课程反馈校准。口语在每日最多三项主要交付中占一项。
 
 [排程依据与完整方案](https://divinyan.com/planner/method.html)区分了 Graham、Karpathy、Hamming、Pausch 的个人经验和注意残留实验研究，也记录了[指定知乎问题](https://www.zhihu.com/question/274835426)中本次实际读到的 8 条回答与取舍，不以成功者轶事保证结果。
+
+## 12月5日–1月4日：当前滚动计划
+
+重要性顺序严格按用户最新确认：
+
+1. **12月5–9日：英语课 presentation。** 12月9日是内部完成目标，要求最终 slides、讲稿提示、计时彩排录音、Q&A答案卡和备份文件齐全；真实展示或提交时间、时长和评分标准仍须从 Canvas 或课程通知核实。
+2. **未来一个月科研第一主线：MS-enhancement。** 12月13日前跑通 baseline/数据流程或留下可复现阻塞；12月20日前形成一项核心实验/诊断和结果表v1；12月27日前推进主实验与误差分析；1月4日形成一个月交付包。
+3. **ICML两篇。** 暂按 MoE-LLM 与 MoE-agent-RL 对应，交替推进，避免同日再加入第三个科研主题。官方摘要截止为 **2027年1月14日23:59 AoE**，全文截止为 **1月22日23:59 AoE**；内部目标是在1月4日前让两篇都达到可通读 draft v0.7，并准备标题、摘要、作者清单和剩余实验表。
+4. **SLE / ALE。** 从12月中旬起按周轮换，先做目标与证据盘点、最小验证，再形成阶段交付包；具体deadline和依赖尚未提供，不虚构。
+5. **工资、SSN、选课。** 常规只放在晚上 **21:40–22:30** 的低精力行政窗口，每次20–30分钟且只推进一个动作；周五因18:00后完整休息，改放 **17:10–17:30**。上午和下午高专注时段不处理这些琐事。计划只整理和提醒，不自动对外发信或提交表格。
+
+UW官方校历显示：秋季最后教学日为 **2026年12月11日**，期末周为 **12月12–18日**，Winter Break为 **12月19日至2027年1月3日**，冬季学期 **1月4日** 开始。Bill、Kumar、Noble会议仍按既有周例预留，但本次未同步最新日历；假期或期末实例若取消，原时段回填同项目工作。
+
+### 新日计划入口
+
+- 12月5–9日：[12/05](https://divinyan.com/planner/daily/2026-12-05.html) · [12/06](https://divinyan.com/planner/daily/2026-12-06.html) · [12/07](https://divinyan.com/planner/daily/2026-12-07.html) · [12/08](https://divinyan.com/planner/daily/2026-12-08.html) · [12/09](https://divinyan.com/planner/daily/2026-12-09.html)
+- 12月10–13日：[12/10](https://divinyan.com/planner/daily/2026-12-10.html) · [12/11](https://divinyan.com/planner/daily/2026-12-11.html) · [12/12](https://divinyan.com/planner/daily/2026-12-12.html) · [12/13](https://divinyan.com/planner/daily/2026-12-13.html)
+- 12月14–20日：[12/14](https://divinyan.com/planner/daily/2026-12-14.html) · [12/15](https://divinyan.com/planner/daily/2026-12-15.html) · [12/16](https://divinyan.com/planner/daily/2026-12-16.html) · [12/17](https://divinyan.com/planner/daily/2026-12-17.html) · [12/18](https://divinyan.com/planner/daily/2026-12-18.html) · [12/19](https://divinyan.com/planner/daily/2026-12-19.html) · [12/20](https://divinyan.com/planner/daily/2026-12-20.html)
+- 12月21–27日：[12/21](https://divinyan.com/planner/daily/2026-12-21.html) · [12/22](https://divinyan.com/planner/daily/2026-12-22.html) · [12/23](https://divinyan.com/planner/daily/2026-12-23.html) · [12/24](https://divinyan.com/planner/daily/2026-12-24.html) · [12/25](https://divinyan.com/planner/daily/2026-12-25.html) · [12/26](https://divinyan.com/planner/daily/2026-12-26.html) · [12/27](https://divinyan.com/planner/daily/2026-12-27.html)
+- 12月28–31日：[12/28](https://divinyan.com/planner/daily/2026-12-28.html) · [12/29](https://divinyan.com/planner/daily/2026-12-29.html) · [12/30](https://divinyan.com/planner/daily/2026-12-30.html) · [12/31](https://divinyan.com/planner/daily/2026-12-31.html)
+- 1月1–4日：[01/01](https://divinyan.com/planner/daily/2027-01-01.html) · [01/02](https://divinyan.com/planner/daily/2027-01-02.html) · [01/03](https://divinyan.com/planner/daily/2027-01-03.html) · [01/04](https://divinyan.com/planner/daily/2027-01-04.html)
+
+### 新周计划入口
+
+[11/30周（新增12/5–6）](https://divinyan.com/planner/weekly/2026-11-30.html) · [12/07周](https://divinyan.com/planner/weekly/2026-12-07.html) · [12/14周](https://divinyan.com/planner/weekly/2026-12-14.html) · [12/21周](https://divinyan.com/planner/weekly/2026-12-21.html) · [12/28周](https://divinyan.com/planner/weekly/2026-12-28.html) · [01/04周](https://divinyan.com/planner/weekly/2027-01-04.html)
+
+历史归档：[2026年11月计划](https://divinyan.com/planner/monthly/2026-11.html)。
 
 ## 历史单次安排（2026-11-07，仅当日）
 
@@ -190,7 +218,7 @@ HTML 使用轻色系，可切换日、周、月，点击时间块查看完整任
 
 当时内部目标为 **GAUGE 11-10、ResNet 11-11、Noisy Pairs 11-12**；已由上方 11-10 新安排取代，GAUGE 改为 11-11，Noisy Pairs 集中到 11-12。若实验未返回，先呈现已验证证据和诚实边界。正式 ICLR 作者讨论结束日期已于 11-09 再核对官网，仍为 **11-18 AoE**；16 日主要内容收敛、18 日 18:00 内部执行截止保留。
 
-## Deadline 与轻重缓急
+## 11月历史 Deadline 与轻重缓急
 
 以下顺序体现当前紧急程度。**正式 deadline、内部目标、待确认日期分开记录。** 新的注册或课程硬截止会改变优先级。
 
@@ -240,7 +268,7 @@ HTML 使用轻色系，可切换日、周、月，点击时间块查看完整任
 
 [UW 校历](https://www.washington.edu/students/reg/2627cal.html)：11-11 为 Veterans Day，仍保留已核实的 MS 讨论；11-26 Thanksgiving、11-27 Native American Heritage Day 不上课；本计划在 11-26 不排英语课和 Noble 组会，个人科研仍按 60/10 推进。未来例外以真实通知为准。
 
-## 本月阶段安排
+## 11月历史阶段安排
 
 | 阶段 | 主要交付 |
 | --- | --- |

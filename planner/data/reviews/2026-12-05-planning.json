@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-05",
+  "reportedAt": "2026-12-05T22:33:26Z",
+  "source": "chat",
+  "reportType": "rolling-month-replan",
+  "status": "processed",
+  "processedAt": "2026-12-05T22:33:26Z",
+  "rawNote": "帮我全部重新计划下。接下来五天，我要好好准备英语课的presentaton，然后未来一个月还要做ms-enhancement的项目，同时准备ICML的两篇投稿，同时准备SLE和ALE的项目。比重的重要性顺序是我说的顺序，英语课的presentaton，ms-enhancement的项目，ICML的两篇投稿，准备SLE和ALE的项目。琐事，包括处理phd工资不到位的事，SSN，选课的事情。这些是琐事。工资、SSN、选课只放行政窗口，这个琐事帮我放到精力没有那么高的时间段，最好是放晚上。",
+  "completed": null,
+  "inProgress": null,
+  "blockers": null,
+  "energy": null,
+  "sleep": null,
+  "activeSpeakingMinutes": null,
+  "nextActions": [
+    "12月5日下午先完成presentation中心信息、slides骨架和第一轮讲述。",
+    "五天内英语第一、MS第二、ICML第三；SLE/ALE不挤入前三，12月中旬开始轮换。",
+    "工资、SSN、选课常规只在21:40–22:30处理；周五放17:10–17:30，每次一个动作。"
+  ],
+  "planAdjustments": [
+    "新建2026-12-05至2027-01-04滚动计划；12月5–9日为presentation冲刺，12月9日为内部完成目标，官方展示/提交时间仍待Canvas核实。",
+    "未来一个月科研权重按MS-enhancement > ICML两篇 > SLE/ALE；每天最多两个科研主题，ICML两篇交替推进。",
+    "ICML官方日期已核实：摘要2027-01-14 23:59 AoE，全文2027-01-22 23:59 AoE；内部1月4日目标为两篇draft v0.7。",
+    "工资、SSN、选课常规安排在晚上21:40–22:30；周五因18:00后休息改为17:10–17:30。上午和下午高专注时间保留给presentation与科研。",
+    "11月13日之后至12月4日实际进度未知，不把旧计划自动标为完成；旧计划保留为历史。"
+  ]
+}

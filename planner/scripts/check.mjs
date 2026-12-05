@@ -95,7 +95,7 @@ for(const file of monthFiles){
   const speaking=es.reduce((n,e)=>n+(e.activeSpeakingMinutes||0),0);
   assert(speaking>=75&&speaking<=90,'Spoken English allocation '+date);
   assert.equal(speaking,day.planBudget.activeSpeakingMinutes,'Displayed speaking budget '+date);
-  assert(es.every(e=>!e.activeSpeakingMinutes||(e.project==='english'&&e.category==='english'&&e.activeSpeakingMinutes<=length(e))),'Do not count classes as spoken practice '+date);
+  assert(es.every(e=>!e.activeSpeakingMinutes||(['english','english-presentation'].includes(e.project)&&e.category==='english'&&e.activeSpeakingMinutes<=length(e))),'Do not count classes as spoken practice '+date);
   assert.equal(es.filter(e=>work(e)&&e.commitment!=='continuation').reduce((n,e)=>n+length(e),0),day.planBudget.coreMinutes,'Core budget '+date);
   assert.equal(es.filter(e=>e.commitment==='continuation').reduce((n,e)=>n+length(e),0),day.planBudget.continuationMinutes,'Continuation budget '+date);
   const research=es.filter(e=>['research','moe'].includes(e.category)),projects=new Set(research.map(e=>e.project)),dow=new Date(date+'T12:00:00Z').getUTCDay();
