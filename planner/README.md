@@ -71,6 +71,8 @@ UW官方校历显示：秋季最后教学日为 **2026年12月11日**，期末�
 
 **12月5日单次调整：** 用户约14:39确认今晚可工作到24:00，并要求先给ICML一个完整小时。当天从14:40起重排：14:40–15:40整理ICML，之后回到presentation与MS；工资材料放23:10–23:30，24:00停止工作，24:00–24:30睡前准备，约00:30入睡。其他日期作息不变。
 
+**12月6日单次调整：** 用户约14:00才开始工作，并要求沿用昨天主线但进一步增加presentation比重。今天从14:00开始，presentation安排五小时、主动开口90分钟；MS只留一小时，ICML只留40分钟。SSN放22:10–22:30，23:00睡；上午原计划归档且实际未知。
+
 ### 新日计划入口
 
 - 12月5–9日：[12/05](https://divinyan.com/planner/daily/2026-12-05.html) · [12/06](https://divinyan.com/planner/daily/2026-12-06.html) · [12/07](https://divinyan.com/planner/daily/2026-12-07.html) · [12/08](https://divinyan.com/planner/daily/2026-12-08.html) · [12/09](https://divinyan.com/planner/daily/2026-12-09.html)

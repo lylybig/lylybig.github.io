@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:40:00Z",
+  "updatedAt": "2026-12-06T22:02:11Z",
   "events": {
     "2026-11-07-1600-0": {
       "done": false,
@@ -194,6 +194,15 @@
       "processedAt": "2026-12-05T22:40:00Z",
       "reviewPath": "data/reviews/2026-12-05-planning.json",
       "planningNote": "已按最新优先级重做滚动计划；12月5日14:40–15:40先整理ICML，今晚单次工作到24:00，24:30睡；工资材料23:10–23:30。"
+    },
+    "2026-12-06": {
+      "status": "submitted",
+      "source": "chat",
+      "updatedAt": "2026-12-06T22:02:11Z",
+      "needsPlanning": false,
+      "processedAt": "2026-12-06T22:02:11Z",
+      "reviewPath": "data/reviews/2026-12-06-planning.json",
+      "planningNote": "约14:00才开始；presentation加权到五小时，MS一小时、ICML四十分钟，SSN放22:10。"
     }
   }
 }

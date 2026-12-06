@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-06",
+  "reportedAt": "2026-12-06T22:02:11Z",
+  "source": "chat-and-local-progress",
+  "reportType": "late-start-presentation-heavy-replan",
+  "status": "processed",
+  "processedAt": "2026-12-06T22:02:11Z",
+  "rawNote": "才开始工作，帮我整理下今天的工作计划。还是昨天的安排，你帮我把更多的比重放到英语课的presentatinon上。",
+  "completed": null,
+  "inProgress": null,
+  "blockers": null,
+  "energy": null,
+  "sleep": null,
+  "activeSpeakingMinutes": null,
+  "nextActions": [
+    "14:00先写presentation中心信息与故事线，随后做Slides v1和第一次计时彩排。",
+    "17:30完成完整彩排与Q&A，20:10按彩排反馈修订。",
+    "MS只留19:00–20:00，ICML只留21:20–22:00；22:10处理SSN并复盘。"
+  ],
+  "planAdjustments": [
+    "从14:00真实起点重排，上午原计划归档、实际未知，不追补过去时段。",
+    "Presentation加权到五小时和90分钟主动开口；MS缩到一小时，ICML缩到40分钟，仍保持每天最多两个科研主题。",
+    "SSN继续放22:10–22:30低精力窗口，22:30停止工作、23:00睡。",
+    "昨日实际成果、睡眠和口语分钟未报告，不自动转为完成，也不把全部未知任务叠到今天。"
+  ],
+  "historyPath": "data/reviews/history/2026-12-06-plan-before-late-start.json"
+}
