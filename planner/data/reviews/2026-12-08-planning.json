@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-08",
-  "reportedAt": "2026-12-08T23:15:00Z",
+  "reportedAt": "2026-12-08T23:10:00Z",
   "source": "chat",
   "reportType": "urgent-topics-afternoon-replan",
   "status": "processed",
-  "processedAt": "2026-12-08T23:15:00Z",
-  "rawNote": "今天是英语复习，ALE-bio, ALE-alignment，MoE PEFT, 还有ms-enhancement这几个topic比较急。",
+  "processedAt": "2026-12-08T23:10:00Z",
+  "rawNote": "今天是英语复习，ALE-bio, ALE-alignment，MoE PEFT, 还有ms-enhancement这几个topic比较急。 我晚上大概可能需要从5点钟空出3个小时的时间，到8点钟，我可能需要和朋友吃个饭",
   "completed": null,
   "inProgress": null,
   "blockers": null,
@@ -14,15 +14,15 @@
   "sleep": null,
   "activeSpeakingMinutes": null,
   "nextActions": [
-    "15:20先做两轮英语复习，累计主动开口75分钟。",
-    "17:40连续推进ALE-bio与ALE-alignment，形成状态、接口和唯一下一实验。",
-    "20:20处理MoE PEFT，21:30处理MS-enhancement；22:20只做10分钟行政与复盘。"
+    "15:20做英语主练；16:30用30分钟完成MoE PEFT最小配置卡。",
+    "17:00–20:00完整留给朋友晚饭/外出，不安排工作。",
+    "20:00英语复讲补足75分钟主动开口；20:40合并推进ALE；21:50完成MS最急状态卡。"
   ],
   "planAdjustments": [
-    "仅重排15:20以后；此前计划已归档，实际状态未知且不自动标完成。",
-    "英语仍是第一优先，安排两小时与75分钟主动开口。",
-    "ALE-bio和ALE-alignment合并为同一研究上下文；MoE PEFT、MS-enhancement各保留一块，因此仅12月8日使用三研究上下文例外。",
-    "行政继续放晚间低精力窗口，仅10分钟；23:00睡眠不后移。"
+    "仅重排15:20以后；此前计划和上一版下午安排均已归档，实际状态未知。",
+    "17:00–20:00保护为暂定朋友晚饭/外出；饭局取消时也不自动将其承诺为工作。",
+    "英语拆为饭前60分钟和饭后30分钟，主动开口仍为75分钟。",
+    "ALE合并为60分钟；MoE PEFT和MS-enhancement各压缩为30分钟最低可控交付；行政只留22:20–22:30。"
   ],
-  "historyPath": "data/reviews/history/2026-12-08-plan-before-urgent-topics.json"
+  "historyPath": "data/reviews/history/2026-12-08-plan-before-friend-dinner.json"
 }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T23:15:00Z",
+  "updatedAt": "2026-12-08T23:10:00Z",
   "events": {
     "2026-11-07-1600-0": {
       "done": false,
@@ -207,11 +207,11 @@
     "2026-12-08": {
       "status": "submitted",
       "source": "chat",
-      "updatedAt": "2026-12-08T23:15:00Z",
+      "updatedAt": "2026-12-08T23:10:00Z",
       "needsPlanning": false,
-      "processedAt": "2026-12-08T23:15:00Z",
+      "processedAt": "2026-12-08T23:10:00Z",
       "reviewPath": "data/reviews/2026-12-08-planning.json",
-      "planningNote": "15:20起：英语两小时/主动口语75分钟；ALE-bio与ALE-alignment连续；MoE PEFT一小时；MS 40分钟；22:20行政复盘。"
+      "planningNote": "17:00–20:00保护朋友晚饭；英语饭前/饭后累计主动口语75分钟；MoE PEFT 30分钟、ALE合并60分钟、MS 30分钟；22:20复盘。"
     }
   }
 }

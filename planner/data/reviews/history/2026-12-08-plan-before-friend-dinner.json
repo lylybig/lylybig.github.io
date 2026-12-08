@@ -1,0 +1,318 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-08",
+  "archivedAt": "2026-12-08T23:10:00Z",
+  "reason": "用户表示17:00–20:00可能需要和朋友吃饭，要求给晚饭/外出留出三小时。",
+  "day": {
+    "priorities": [
+      "英语复习：两轮完整练习，累计主动开口75分钟，留下录音和3个纠错点。",
+      "ALE-bio + ALE-alignment：形成同一主题的状态、接口和唯一下一实验。",
+      "MoE PEFT + MS-enhancement：各留下一个可执行配置/命令、判定标准或可复现阻塞。"
+    ],
+    "feedback": "用户15:00后确认今天的紧急主题；上午和中午实际完成情况未汇报。",
+    "note": "15:20起只排未来时间：英语第一；ALE-bio与ALE-alignment合并为一个连续研究主题；MoE PEFT和MS-enhancement各一块。",
+    "planBudget": {
+      "workMinutes": 350,
+      "fixedMinutes": 0,
+      "breakMinutes": 50,
+      "breakCount": 5,
+      "coreMinutes": 290,
+      "continuationMinutes": 60,
+      "activeSpeakingMinutes": 75
+    },
+    "focusWindows": [
+      {
+        "start": "17:40",
+        "end": "20:10",
+        "project": "ale",
+        "goal": "连续完成ALE-bio状态与ALE-alignment接口/下一实验。"
+      },
+      {
+        "start": "20:20",
+        "end": "21:20",
+        "project": "moe-peft",
+        "goal": "固定配置、baseline、变量、通过标准与下一命令。"
+      },
+      {
+        "start": "21:30",
+        "end": "22:10",
+        "project": "noble",
+        "goal": "核对MS最急判断并留下明日第一条命令。"
+      }
+    ],
+    "rhythm": "15:20开始；自主工作每60分钟休息10分钟。ALE两个子方向视作一个连续研究主题。",
+    "estimateReview": "22:20如实记录主动口语、科研产物、阻塞和明天入口；不把未知结果写成完成。",
+    "executionStart": "15:20",
+    "researchContextOverride": {
+      "appliesToDate": "2026-12-08",
+      "evidence": "user-confirmed",
+      "maxProjects": 3,
+      "replanFrom": "15:20",
+      "reason": "用户明确将ALE-bio/ALE-alignment、MoE PEFT和MS-enhancement列为今天较急的研究主题；ALE两项合并为同一项目上下文。"
+    },
+    "oneOffNote": "仅12月8日：15:20后同时保留ALE、MoE PEFT和MS三条研究线；每条只承诺最小可控产物，不据此放宽后续日期。",
+    "planHistory": {
+      "url": "data/reviews/history/2026-12-08-plan-before-urgent-topics.json",
+      "archivedAt": "2026-12-08T23:15:00Z",
+      "pastActualStatus": "未收到完成确认，不推断已执行"
+    }
+  },
+  "events": [
+    {
+      "id": "2026-12-08-urgent-1520-01-english-presentation",
+      "date": "2026-12-08",
+      "start": "15:20",
+      "end": "16:20",
+      "title": "英语复习 · 全流程首轮",
+      "category": "english",
+      "project": "english-presentation",
+      "status": "planned",
+      "evidence": "proposed",
+      "detail": "主动开口35分钟：完整讲一遍，回听后只记3个最影响理解或presentation表现的问题。",
+      "doneCriteria": "主动开口35分钟：完整讲一遍，回听后只记3个最影响理解或presentation表现的问题。",
+      "commitment": "core",
+      "activeSpeakingMinutes": 35,
+      "minimumOutcome": "主动开口35分钟：完整讲一遍，回听后只记3个最影响理解或presentation表现的问题。",
+      "estimate": {
+        "activeMinutes": 60,
+        "confidence": "按真实完成和开口分钟记录",
+        "machineWallMinutes": null
+      }
+    },
+    {
+      "id": "2026-12-08-urgent-1620-02-life",
+      "date": "2026-12-08",
+      "start": "16:20",
+      "end": "16:30",
+      "title": "休息 10 分钟",
+      "category": "break",
+      "project": "life",
+      "status": "planned",
+      "evidence": "proposed",
+      "detail": "起身、喝水、走动，不处理工作消息。",
+      "doneCriteria": "起身、喝水、走动，不处理工作消息。",
+      "commitment": "core"
+    },
+    {
+      "id": "2026-12-08-urgent-1630-03-english-presentation",
+      "date": "2026-12-08",
+      "start": "16:30",
+      "end": "17:30",
+      "title": "英语复习 · 纠错与复讲",
+      "category": "english",
+      "project": "english-presentation",
+      "status": "planned",
+      "evidence": "proposed",
+      "detail": "主动开口40分钟：围绕3个问题纠错、复讲并回答追问；保存一版更稳定的录音。",
+      "doneCriteria": "主动开口40分钟：围绕3个问题纠错、复讲并回答追问；保存一版更稳定的录音。",
+      "commitment": "core",
+      "activeSpeakingMinutes": 40,
+      "minimumOutcome": "主动开口40分钟：围绕3个问题纠错、复讲并回答追问；保存一版更稳定的录音。",
+      "estimate": {
+        "activeMinutes": 60,
+        "confidence": "按真实完成和开口分钟记录",
+        "machineWallMinutes": null
+      }
+    },
+    {
+      "id": "2026-12-08-urgent-1730-04-life",
+      "date": "2026-12-08",
+      "start": "17:30",
+      "end": "17:40",
+      "title": "休息 10 分钟",
+      "category": "break",
+      "project": "life",
+      "status": "planned",
+      "evidence": "proposed",
+      "detail": "起身、喝水、走动，不处理工作消息。",
+      "doneCriteria": "起身、喝水、走动，不处理工作消息。",
+      "commitment": "core"
+    },
+    {
+      "id": "2026-12-08-urgent-1740-05-ale",
+      "date": "2026-12-08",
+      "start": "17:40",
+      "end": "18:40",
+      "title": "ALE-bio · 状态与最小验证",
+      "category": "research",
+      "project": "ale",
+      "status": "planned",
+      "evidence": "proposed",
+      "detail": "写清当前假设、已有证据、最大缺口和一个最小可验证动作。",
+      "doneCriteria": "写清当前假设、已有证据、最大缺口和一个最小可验证动作。",
+      "commitment": "core",
+      "minimumOutcome": "写清当前假设、已有证据、最大缺口和一个最小可验证动作。",
+      "stretchOutcome": "完成最小交付后再继续同一问题；不自动扩成完整实验。",
+      "focusGroup": "2026-12-08-ale",
+      "dependsOn": "现有笔记、代码、数据或日志；材料不全时记录缺口、取得办法和回来后的第一步。",
+      "estimate": {
+        "activeMinutes": 60,
+        "confidence": "按15:20真实重排起点初估；晚间用实际分钟校准",
+        "machineWallMinutes": null
+      },
+      "resumeHint": "末尾2–3分钟记录当前文件/命令、卡点和下一步。"
+    },
+    {
+      "id": "2026-12-08-urgent-1840-06-life",
+      "date": "2026-12-08",
+      "start": "18:40",
+      "end": "19:10",
+      "title": "晚饭",
+      "category": "rest",
+      "project": "life",
+      "status": "planned",
+      "evidence": "proposed",
+      "detail": "完整用餐30分钟。",
+      "doneCriteria": "完整用餐30分钟。",
+      "commitment": "core"
+    },
+    {
+      "id": "2026-12-08-urgent-1910-07-ale",
+      "date": "2026-12-08",
+      "start": "19:10",
+      "end": "20:10",
+      "title": "ALE-alignment · 对齐与下一实验",
+      "category": "research",
+      "project": "ale",
+      "status": "planned",
+      "evidence": "proposed",
+      "detail": "接着ALE主题，写清alignment目标、评价方式、与bio线的接口，以及唯一下一实验。",
+      "doneCriteria": "接着ALE主题，写清alignment目标、评价方式、与bio线的接口，以及唯一下一实验。",
+      "commitment": "continuation",
+      "minimumOutcome": "接着ALE主题，写清alignment目标、评价方式、与bio线的接口，以及唯一下一实验。",
+      "stretchOutcome": "完成最小交付后再继续同一问题；不自动扩成完整实验。",
+      "focusGroup": "2026-12-08-ale",
+      "dependsOn": "现有笔记、代码、数据或日志；材料不全时记录缺口、取得办法和回来后的第一步。",
+      "estimate": {
+        "activeMinutes": 60,
+        "confidence": "按15:20真实重排起点初估；晚间用实际分钟校准",
+        "machineWallMinutes": null
+      },
+      "resumeHint": "末尾2–3分钟记录当前文件/命令、卡点和下一步。"
+    },
+    {
+      "id": "2026-12-08-urgent-2010-08-life",
+      "date": "2026-12-08",
+      "start": "20:10",
+      "end": "20:20",
+      "title": "休息 10 分钟",
+      "category": "break",
+      "project": "life",
+      "status": "planned",
+      "evidence": "proposed",
+      "detail": "起身、喝水、走动，不处理工作消息。",
+      "doneCriteria": "起身、喝水、走动，不处理工作消息。",
+      "commitment": "core"
+    },
+    {
+      "id": "2026-12-08-urgent-2020-09-moe-peft",
+      "date": "2026-12-08",
+      "start": "20:20",
+      "end": "21:20",
+      "title": "MoE PEFT · 配置与判定标准",
+      "category": "research",
+      "project": "moe-peft",
+      "status": "planned",
+      "evidence": "proposed",
+      "detail": "固定一个当前配置或方案，列出baseline、关键变量、通过标准和下一条可运行命令；若阻塞则留下可复现记录。",
+      "doneCriteria": "固定一个当前配置或方案，列出baseline、关键变量、通过标准和下一条可运行命令；若阻塞则留下可复现记录。",
+      "commitment": "core",
+      "minimumOutcome": "固定一个当前配置或方案，列出baseline、关键变量、通过标准和下一条可运行命令；若阻塞则留下可复现记录。",
+      "stretchOutcome": "完成最小交付后再继续同一问题；不自动扩成完整实验。",
+      "focusGroup": "2026-12-08-moe-peft",
+      "dependsOn": "现有笔记、代码、数据或日志；材料不全时记录缺口、取得办法和回来后的第一步。",
+      "estimate": {
+        "activeMinutes": 60,
+        "confidence": "按15:20真实重排起点初估；晚间用实际分钟校准",
+        "machineWallMinutes": null
+      },
+      "resumeHint": "末尾2–3分钟记录当前文件/命令、卡点和下一步。"
+    },
+    {
+      "id": "2026-12-08-urgent-2120-10-life",
+      "date": "2026-12-08",
+      "start": "21:20",
+      "end": "21:30",
+      "title": "休息 10 分钟",
+      "category": "break",
+      "project": "life",
+      "status": "planned",
+      "evidence": "proposed",
+      "detail": "起身、喝水、走动，不处理工作消息。",
+      "doneCriteria": "起身、喝水、走动，不处理工作消息。",
+      "commitment": "core"
+    },
+    {
+      "id": "2026-12-08-urgent-2130-11-noble",
+      "date": "2026-12-08",
+      "start": "21:30",
+      "end": "22:10",
+      "title": "MS-enhancement · 最急下一步",
+      "category": "research",
+      "project": "noble",
+      "status": "planned",
+      "evidence": "proposed",
+      "detail": "核对当前baseline/数据/指标，留下一个今晚可确认的判断，以及明天第一条命令或确切阻塞。",
+      "doneCriteria": "核对当前baseline/数据/指标，留下一个今晚可确认的判断，以及明天第一条命令或确切阻塞。",
+      "commitment": "core",
+      "minimumOutcome": "核对当前baseline/数据/指标，留下一个今晚可确认的判断，以及明天第一条命令或确切阻塞。",
+      "stretchOutcome": "完成最小交付后再继续同一问题；不自动扩成完整实验。",
+      "focusGroup": "2026-12-08-noble",
+      "dependsOn": "现有笔记、代码、数据或日志；材料不全时记录缺口、取得办法和回来后的第一步。",
+      "estimate": {
+        "activeMinutes": 40,
+        "confidence": "按15:20真实重排起点初估；晚间用实际分钟校准",
+        "machineWallMinutes": null
+      },
+      "resumeHint": "末尾2–3分钟记录当前文件/命令、卡点和下一步。"
+    },
+    {
+      "id": "2026-12-08-urgent-2210-12-life",
+      "date": "2026-12-08",
+      "start": "22:10",
+      "end": "22:20",
+      "title": "休息 10 分钟",
+      "category": "break",
+      "project": "life",
+      "status": "planned",
+      "evidence": "proposed",
+      "detail": "起身、喝水、走动，不处理工作消息。",
+      "doneCriteria": "起身、喝水、走动，不处理工作消息。",
+      "commitment": "core"
+    },
+    {
+      "id": "2026-12-08-urgent-2220-13-life",
+      "date": "2026-12-08",
+      "start": "22:20",
+      "end": "22:30",
+      "title": "行政窗口与晚间复盘",
+      "category": "admin",
+      "project": "life",
+      "status": "planned",
+      "evidence": "proposed",
+      "detail": "只做10分钟：记录今天真实完成、阻塞和明天入口；工资、SSN、选课仅处理确实到期的一步。",
+      "doneCriteria": "只做10分钟：记录今天真实完成、阻塞和明天入口；工资、SSN、选课仅处理确实到期的一步。",
+      "commitment": "core",
+      "minimumOutcome": "只做10分钟：记录今天真实完成、阻塞和明天入口；工资、SSN、选课仅处理确实到期的一步。",
+      "estimate": {
+        "activeMinutes": 10,
+        "confidence": "按真实完成和开口分钟记录",
+        "machineWallMinutes": null
+      }
+    },
+    {
+      "id": "2026-12-08-urgent-2230-14-life",
+      "date": "2026-12-08",
+      "start": "22:30",
+      "end": "23:00",
+      "title": "洗漱与睡前准备",
+      "category": "rest",
+      "project": "life",
+      "status": "planned",
+      "evidence": "proposed",
+      "detail": "停止工作，23:00入睡。",
+      "doneCriteria": "停止工作，23:00入睡。",
+      "commitment": "core"
+    }
+  ]
+}
