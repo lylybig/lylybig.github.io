@@ -238,6 +238,12 @@
       "focus": "在 MS-enhancement 与 ICML 之后轮换推进；先确认真实目标、现有证据和最小验证路径"
     },
     {
+      "id": "moe-peft",
+      "name": "MoE PEFT",
+      "type": "research",
+      "focus": "参数高效微调方向；先固定真实baseline、可比变量、资源预算和判定标准，再启动或扩展实验。"
+    },
+    {
       "id": "ale",
       "name": "ALE",
       "type": "research",
@@ -400,5 +406,6 @@
       "reason": "用户明确取消今日实例；未来周例保留。",
       "cancelledAt": "2026-11-10T19:12:17.087237Z"
     }
-  ]
+  ],
+  "updatedAt": "2026-12-08T23:15:00Z"
 }

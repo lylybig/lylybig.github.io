@@ -73,6 +73,8 @@ UW官方校历显示：秋季最后教学日为 **2026年12月11日**，期末�
 
 **12月6日单次调整：** 用户约14:00才开始工作，并要求沿用昨天主线但进一步增加presentation比重。今天从14:00开始，presentation安排五小时、主动开口90分钟；MS只留一小时，ICML只留40分钟。SSN放22:10–22:30，23:00睡；上午原计划归档且实际未知。
 
+**12月8日单次调整：** 用户在15:00后确认英语复习、ALE-bio、ALE-alignment、MoE PEFT和MS-enhancement今天都较急。计划仅从15:20向后重排：先做两小时英语复习并保留75分钟主动开口；ALE两个子方向作为一个连续上下文推进；随后各给MoE PEFT一小时、MS-enhancement四十分钟。22:20–22:30只做低精力行政与复盘，23:00睡；此前计划归档且实际未知。
+
 ### 新日计划入口
 
 - 12月5–9日：[12/05](https://divinyan.com/planner/daily/2026-12-05.html) · [12/06](https://divinyan.com/planner/daily/2026-12-06.html) · [12/07](https://divinyan.com/planner/daily/2026-12-07.html) · [12/08](https://divinyan.com/planner/daily/2026-12-08.html) · [12/09](https://divinyan.com/planner/daily/2026-12-09.html)

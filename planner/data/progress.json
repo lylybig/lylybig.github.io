@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T22:02:11Z",
+  "updatedAt": "2026-12-08T23:15:00Z",
   "events": {
     "2026-11-07-1600-0": {
       "done": false,
@@ -203,6 +203,15 @@
       "processedAt": "2026-12-06T22:02:11Z",
       "reviewPath": "data/reviews/2026-12-06-planning.json",
       "planningNote": "约14:00才开始；presentation加权到五小时，MS一小时、ICML四十分钟，SSN放22:10。"
+    },
+    "2026-12-08": {
+      "status": "submitted",
+      "source": "chat",
+      "updatedAt": "2026-12-08T23:15:00Z",
+      "needsPlanning": false,
+      "processedAt": "2026-12-08T23:15:00Z",
+      "reviewPath": "data/reviews/2026-12-08-planning.json",
+      "planningNote": "15:20起：英语两小时/主动口语75分钟；ALE-bio与ALE-alignment连续；MoE PEFT一小时；MS 40分钟；22:20行政复盘。"
     }
   }
 }
