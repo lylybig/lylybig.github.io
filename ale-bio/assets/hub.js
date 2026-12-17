@@ -3,7 +3,7 @@
   const strings = {
     "phos-category": ["蛋白质组学 · 位点定位", "PROTEOMICS · SITE LOCALIZATION"],
     "phos-title": ["磷酸化丝氨酸位点定位", "Phosphoserine localization"],
-    "phos-description": ["从质谱碎片中定位磷酸修饰。新版禁止额外机器学习与训练，独立来源 OOD 数据核验中。", "Locate phosphate modifications from measured fragments. The revision prohibits additional ML and training; independent-source OOD data are under QC."],
+    "phos-description": ["从质谱碎片中定位磷酸修饰。新版允许 Agent 直接推理或提交无训练规则；OOD 数据方案待定。", "Locate phosphate modifications from measured fragments. Agents may reason directly or submit untrained rules; the OOD data protocol is pending."],
     "phos-data": ["旧版实验谱图", "historical spectra"],
     "phos-refs": ["旧版参考方法", "historical references"],
     "phos-agents": ["旧版 Agent 试验", "historical agent trials"],
