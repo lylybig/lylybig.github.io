@@ -1,11 +1,18 @@
 (() => {
   "use strict";
   const strings = {
+    "phos-category": ["蛋白质组学 · 位点定位", "PROTEOMICS · SITE LOCALIZATION"],
+    "phos-title": ["磷酸化丝氨酸位点定位", "Phosphoserine localization"],
+    "phos-description": ["从质谱碎片中定位磷酸修饰，在低错误定位率下恢复更多正确位点。", "Locate phosphate modifications from measured fragments and recover more correct sites at low localization error rates."],
+    "phos-data": ["实验谱图", "experimental spectra"],
+    "phos-refs": ["参考方法", "reference methods"],
+    "phos-agents": ["新 Agent 试验", "fresh agent trials"],
+    "phos-caption": ["实测碎片 · 位点置信度 · 独立验证", "Measured fragments · Site confidence · Independent checks"],
     title: ["ALE Bio · 生物分子设计与评估", "ALE Bio · Biological Design & Evaluation"],
     skip: ["跳到内容", "Skip to content"],
     eyebrow: ["生物分子设计 · Agent 评估", "BIOLOGICAL DESIGN · AGENT EVALUATION"],
-    headline: ["让分子设计的结果，经得起独立检验。", "Molecular design, checked with independent evidence."],
-    intro: ["这里汇集 ALE Bio 的研究页面：从问题定义与数据来源，到基准方法、Agent 程序和可复核的评估记录。", "Explore ALE Bio research: problem definitions and data, measured baselines, agent-authored programs, and reproducible evaluation records."],
+    headline: ["让生物计算的结果，经得起独立检验。", "Biological computation, checked with independent evidence."],
+    intro: ["这里汇集 ALE Bio 的研究页面：从分子设计到蛋白质组学，展示问题、数据、参考方法与可复核的 Agent 评估。", "Explore ALE Bio research: problem definitions and data, measured baselines, agent-authored programs, and reproducible evaluation records."],
     research: ["研究页面", "Research pages"],
     status: ["开发阶段研究", "Development-stage research"],
     "task-category": ["分子连接设计", "MOLECULAR LINKING"],
@@ -43,6 +50,7 @@
     document.querySelectorAll("[data-brief]").forEach(link => {
       link.href = "linker-design.html?lang=" + language;
     });
+    document.querySelectorAll("[data-research]").forEach(link => { link.href = link.dataset.research + "?lang=" + language; });
     try { localStorage.setItem("ale-bio-language", language); } catch (_) {}
   }
   document.querySelectorAll("[data-language]").forEach(button => {
