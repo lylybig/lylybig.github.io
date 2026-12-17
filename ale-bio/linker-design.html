@@ -1,0 +1,1768 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A bilingual research brief on fixed-fragment molecular linking: why it matters, data, baselines, agent verification and preliminary results.">
+<title>Linking, with evidence · 以证据连接分子片段</title>
+<style>
+:root{--paper:#f5f4ee;--surface:#fffefa;--ink:#173b3c;--text:#354f50;--muted:#5b7070;--line:#d7dfd6;--teal:#247568;--mint:#e2eee6;--blue:#64859a;--orange:#c66b35;--orange-soft:#f6e9d8;--navy:#1d4248;--radius:20px;--mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace;--sans:Arial,"PingFang SC","Microsoft YaHei",sans-serif;--serif:Georgia,"Songti SC",serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:85px}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.65 var(--sans);-webkit-font-smoothing:antialiased}button,a{-webkit-tap-highlight-color:transparent}button{font:inherit;cursor:pointer}a{color:inherit;text-underline-offset:4px}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--orange);outline-offset:4px}h1,h2,h3,h4,p{margin:0}button svg,a svg{pointer-events:none}svg{display:block;max-width:100%}.wrap{width:min(1160px,calc(100% - 80px));margin:auto}.masthead{border-bottom:1px solid var(--line);background:var(--paper)}.masthead .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:82px}.brand{display:flex;align-items:center;gap:12px;text-decoration:none}.brand b{font-size:13px;letter-spacing:.15em}.brand small{display:block;font-size:10px;letter-spacing:.11em;color:var(--muted)}.brand-symbol{width:38px;height:38px}.nav{display:flex;align-items:center;gap:25px}.nav a{font-size:12px;text-decoration:none}.print-button{background:transparent;color:var(--ink);border:1px solid var(--line);border-radius:100px;padding:9px 16px;font-size:12px}.print-button:hover{background:var(--mint)}.sheet{padding:60px 0 30px}.sheet+.sheet{border-top:1px solid var(--line);margin-top:18px}.eyebrow{font-size:11px;letter-spacing:.19em;text-transform:uppercase;font-weight:700;color:var(--teal)}.overline{display:flex;align-items:center;justify-content:space-between;gap:15px;margin-bottom:27px}.badge{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);border-radius:100px;padding:5px 11px;font-size:10px;font-weight:600;letter-spacing:.04em;background:var(--surface)}.badge:before{content:"";height:6px;width:6px;border-radius:50%;background:var(--teal)}.hero{display:grid;grid-template-columns:1.08fr 1fr;gap:45px;align-items:center}.hero h1{font-family:var(--serif);font-size:58px;line-height:1.06;font-weight:400;letter-spacing:-.045em}.hero h1 em{font-style:normal;color:var(--teal)}.hero .cn-title{font-size:34px;line-height:1.4;margin-top:17px;font-weight:600;letter-spacing:.02em}.hero-intro{margin-top:22px;max-width:510px}.zh{display:block}.en{display:block;color:var(--muted);font-size:.91em;line-height:1.55;margin-top:5px}.hero-intro .zh{font-size:16px;line-height:1.85}.hero-intro .en{font-size:13px}.hero-graphic{position:relative;background:#e8eeE6;border-radius:var(--radius);overflow:hidden;min-height:355px}.graphic-caption{position:absolute;bottom:14px;left:18px;right:18px;font-size:9px;text-align:center;color:#526c62}.graphic-label{position:absolute;top:18px;left:20px;font-size:10px;letter-spacing:.12em;color:#385f57}.graphic-svg{width:100%;height:355px}.hero-rule{display:flex;gap:14px;align-items:flex-start;margin-top:30px;padding:17px 0;border-top:1px solid var(--line)}.hero-rule .rule-mark{font:34px/1 var(--serif);color:var(--orange)}.hero-rule .zh{font-size:14px;font-weight:600}.hero-rule .en{font-size:11px}.section-heading{display:flex;justify-content:space-between;gap:30px;align-items:flex-end;margin-bottom:24px}.section-heading h2{font:400 37px/1.16 var(--serif);letter-spacing:-.03em}.section-heading h2 .zh{font:600 25px/1.5 var(--sans);letter-spacing:.01em;margin-top:6px}.section-heading .aside{max-width:285px;font-size:12px;color:var(--muted)}.lenses{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:28px}.lens{padding:20px 0 20px 20px;border-left:3px solid var(--teal)}.lens:last-child{border-color:var(--orange)}.lens .mini-label{font:700 10px var(--mono);letter-spacing:.15em;color:var(--muted);margin-bottom:9px}.lens h3{font-size:17px;font-weight:600}.lens p{font-size:12px;margin-top:9px}.lens .en{font-size:12px}.agent-fit{margin-top:35px;padding:26px 28px;background:var(--surface);border-radius:var(--radius)}.mini-heading{display:flex;align-items:baseline;gap:11px;flex-wrap:wrap;margin-bottom:19px}.mini-heading h3{font-size:17px}.mini-heading span{color:var(--muted);font-size:12px}.fit-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.fit-item .number{font:12px var(--mono);color:var(--orange);margin-bottom:9px}.fit-item h4{font-size:14px}.fit-item p{font-size:12px;margin-top:6px;color:var(--text)}.fit-item .en{font-size:11px}.page-foot{display:flex;justify-content:space-between;gap:20px;padding-top:28px;margin-top:25px;color:var(--muted);font-size:10px;letter-spacing:.05em}.page-foot strong{font:12px var(--mono);font-weight:400}.data-strip{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:0;padding:23px 0;margin-bottom:20px;border-bottom:1px solid var(--line)}.data-strip>div{padding:0 24px;border-left:1px solid var(--line)}.data-strip>div:first-child{padding-left:0;border:0}.stat-value{font:44px/1.1 var(--serif);letter-spacing:-.04em}.stat-label{font-size:12px;margin-top:5px}.stat-sub{font-size:10px;color:var(--muted);margin-top:3px}.data-family{font:13px var(--mono);margin-top:11px;color:var(--teal)}.source-chain{display:grid;grid-template-columns:1.05fr 1fr 1fr;gap:20px}.chain-item{position:relative;padding:15px 22px 10px 0}.chain-item:not(:last-child):after{content:"↗";position:absolute;right:0;top:13px;color:var(--teal)}.chain-item h3{font-size:13px}.chain-item p{font-size:11px;margin-top:5px}.chain-item a{font-size:10px;color:var(--teal)}.caution-line{font-size:11px;margin:15px 0 26px;color:var(--muted);display:flex;gap:8px;align-items:flex-start}.caution-line b{font:14px var(--serif);color:var(--orange)}.results-panel{background:var(--surface);padding:28px;border-radius:var(--radius)}.results-head{display:flex;justify-content:space-between;gap:20px;align-items:flex-start}.results-head h3{font-size:18px}.results-head .en{font-size:12px}.metric-controls{display:flex;gap:4px;padding:4px;background:var(--paper);border-radius:12px;align-items:center;flex-wrap:wrap;margin-top:20px;width:fit-content}.metric-controls button{border:0;background:transparent;padding:8px 12px;border-radius:9px;color:var(--muted);font-size:11px;line-height:1.45}.metric-controls button .en{margin-top:0;font-size:9px;color:inherit}.metric-controls button[aria-pressed=true]{background:var(--navy);color:#f7f8f0;box-shadow:0 2px 5px #173b3c18}.chart-subtitle{font-size:10px;color:var(--muted);margin-top:13px;min-height:32px}.chart{margin-top:16px}.axis{display:grid;grid-template-columns:150px 1fr 76px;gap:20px;align-items:end;margin:0 0 7px}.axis-scale{display:flex;justify-content:space-between;font:9px var(--mono);color:var(--muted)}.chart-row{display:grid;grid-template-columns:150px minmax(0,1fr) 76px;gap:20px;align-items:center;position:relative;padding:15px 10px 15px 0;width:100%;text-align:left;border:0;background:transparent;border-top:1px solid #e9ede5;color:var(--ink);border-radius:0}.chart-row:hover{background:#f5f6ef}.chart-row[aria-pressed=true]{background:#f1f5ef}.chart-name b{font-size:13px;font-weight:600}.chart-name small{display:block;font-size:9px;color:var(--muted);margin-top:2px}.track{height:17px;background:#eef1e9;position:relative;border-radius:2px}.fill{height:100%;width:0%;border-radius:2px;background:var(--blue);transition:width .45s cubic-bezier(.2,.8,.2,1)}.chart-row[data-method=crem] .fill{background:#87a79b}.chart-row[data-method=difflinker] .fill{background:#9aa9b3}.chart-row[data-method=pocketxmol] .fill{background:var(--teal)}.chart-row[data-method=astra] .fill{background:var(--orange)}.target-mark{position:absolute;left:98%;height:37px;top:-10px;border-left:1.5px dashed var(--orange);opacity:.8;pointer-events:none}.target-mark.hide{display:none}.chart-value{font:17px var(--mono);text-align:right;letter-spacing:-.05em}.chart-value small{font:9px var(--sans);display:block;margin-top:3px;color:var(--muted);letter-spacing:0}.target-label{color:var(--orange);font:11px var(--mono);white-space:nowrap;text-align:right}.target-label small{display:block;font:9px var(--sans);color:var(--muted)}.selected-method{display:grid;grid-template-columns:1fr auto;gap:28px;background:var(--navy);color:#f7f6ed;border-radius:13px;margin-top:19px;padding:20px 23px;min-height:138px}.selected-method .en{color:#c2d5cf}.selected-method .label{color:#c2d5cf;font:9px var(--mono);letter-spacing:.1em;margin-bottom:7px}.selected-method h4{font-size:16px}.selected-method p{font-size:11px;margin-top:7px;max-width:610px;line-height:1.65}.selected-number{text-align:right;align-self:center}.selected-number strong{display:block;font:38px/1.2 var(--serif);letter-spacing:-.03em}.selected-number span{font-size:10px;color:#d7e2d9}.selected-number em{display:block;font-style:normal;font-size:10px;color:#ebc79e;margin-top:6px}.chart-note{font-size:10px;color:var(--muted);margin-top:14px;line-height:1.65}.chart-note+.chart-note{margin-top:7px}.chart-note strong{color:#87502a}.baseline-notes{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:21px}.baseline-note{padding-top:11px;border-top:2px solid var(--line);font-size:11px}.baseline-note b{font-size:12px}.baseline-note .en{font-size:10px}.baseline-note a{font-size:9px;color:var(--teal)}.status-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:27px}.status-item{font-size:10px;position:relative;padding-left:17px}.status-item:before{content:"";width:7px;height:7px;position:absolute;left:0;top:6px;border-radius:50%;background:var(--teal)}.status-item.pending:before{background:transparent;border:1.5px solid var(--orange)}.status-item .en{font-size:9px}.fine-note{font-size:10px;color:var(--muted);margin-top:18px}.pipeline{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:25px 0 16px}.pipeline button{position:relative;padding:18px 15px;background:var(--surface);border:1px solid var(--line);border-radius:14px;text-align:left;color:var(--ink);min-height:137px}.pipeline button:not(:last-child):after{content:"→";position:absolute;right:-13px;top:55px;z-index:1;font-size:16px;color:var(--teal);background:var(--paper)}.pipeline button[aria-selected=true]{border-color:var(--teal);background:var(--mint)}.pipeline .step-num{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px;font:10px var(--mono);color:var(--teal)}.pipeline svg{width:23px;height:23px;stroke:var(--teal);fill:none;stroke-width:1.5}.pipeline h3{font-size:13px}.pipeline .en{font-size:10px}.pipeline-detail{padding:19px 22px;background:#e9eee5;border-radius:12px;min-height:98px}.pipeline-detail h4{font-size:13px}.pipeline-detail p{font-size:11px;margin-top:6px}.pipeline-detail .en{font-size:10px}.criterion-header{display:flex;justify-content:space-between;gap:20px;align-items:center;margin-top:30px;margin-bottom:16px}.criterion-header h3{font-size:17px}.criterion-header .en{font-size:10px}.intersection{font:12px var(--mono);background:var(--mint);padding:8px 12px;border-radius:8px;white-space:nowrap}.criteria{display:grid;grid-template-columns:repeat(2,1fr);gap:0 28px}.criterion{display:grid;grid-template-columns:24px 1fr;gap:10px;padding:15px 0;border-top:1px solid var(--line)}.check{color:var(--teal);font-size:17px}.criterion h4{font-size:13px}.criterion p{font-size:11px;margin-top:5px;color:var(--text)}.criterion .en{font-size:10px}.decision-rule{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-top:20px;padding:20px 23px;background:var(--navy);color:#f7f6ed;border-radius:14px}.decision-rule .en{color:#d2dfd6}.decision-rule b{font:31px var(--serif);white-space:nowrap}.decision-rule .zh{font-size:13px}.decision-rule .en{font-size:10px}.caveats{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:27px}.caveat{font-size:11px}.caveat h4{font-size:12px;margin-bottom:6px;color:#85502d}.caveat .en{font-size:10px}.audit-line{padding:15px 0;border-bottom:1px solid var(--line);font-size:10px;color:var(--muted)}.audit-line b{font-family:var(--mono);color:var(--teal)}.sources{margin-top:24px}.sources summary{font-size:11px;cursor:pointer;color:var(--teal)}.sources ol{padding-left:18px;columns:2;column-gap:35px;font-size:9px;margin:13px 0 0}.sources li{break-inside:avoid;margin-bottom:7px;color:var(--muted)}.sources a{text-decoration-thickness:.5px}.credits{font-size:9px;color:var(--muted);margin-top:16px;overflow-wrap:anywhere}.reference-note{font-size:9px;color:var(--muted)}.print-only{display:none}.noscript{padding:15px;border:1px solid var(--line);font-size:12px}.plain-data{width:100%;border-collapse:collapse;font-size:11px}.plain-data th,.plain-data td{text-align:left;padding:8px;border-bottom:1px solid var(--line)}
+@media(min-width:1000px){.masthead{position:relative;background:var(--paper)}}
+@media(max-width:900px){.wrap{width:calc(100% - 44px)}.hero{gap:25px}.hero h1{font-size:45px}.hero .cn-title{font-size:27px}.hero-graphic{min-height:315px}.graphic-svg{height:315px}.nav{gap:14px}.nav a{font-size:10px}.axis,.chart-row{grid-template-columns:125px minmax(0,1fr) 68px;gap:13px}.sheet{padding-top:40px}.section-heading h2{font-size:31px}.section-heading h2 .zh{font-size:23px}}
+@media(max-width:650px){.wrap{width:calc(100% - 34px)}.masthead .wrap{min-height:68px}.brand b{font-size:11px}.brand small{font-size:8px}.brand-symbol{width:29px;height:29px}.nav>a{display:none}.print-button{font-size:10px;padding:8px 12px}.sheet{padding-top:28px}.overline{margin-bottom:23px}.eyebrow{font-size:9px;letter-spacing:.12em}.badge{font-size:8px;padding:4px 8px}.hero{grid-template-columns:1fr;gap:20px}.hero h1{font-size:48px;max-width:360px}.hero .cn-title{font-size:29px}.hero-intro{margin-top:16px}.hero-intro .zh{font-size:14px}.hero-intro .en{font-size:12px}.hero-graphic{min-height:290px}.graphic-svg{height:290px}.lenses{grid-template-columns:1fr;gap:7px}.lens{padding:13px 0 13px 17px}.lens h3{font-size:16px}.agent-fit{padding:21px;margin-top:23px}.fit-grid{grid-template-columns:1fr;gap:18px}.fit-item{display:grid;grid-template-columns:26px 1fr;gap:0 8px}.fit-item .number{grid-row:span 2;margin-top:2px}.fit-item p{grid-column:2}.page-foot{font-size:8px}.section-heading{display:block}.section-heading h2{font-size:33px}.section-heading h2 .zh{font-size:23px}.section-heading .aside{margin-top:13px;font-size:11px}.data-strip>div{padding:0 12px}.stat-value{font-size:36px}.stat-label{font-size:10px}.data-family{font-size:10px;line-height:1.7}.stat-sub{font-size:8px}.source-chain{grid-template-columns:1fr;gap:0}.chain-item{padding:9px 22px 9px 0}.chain-item:not(:last-child):after{content:"↓";top:16px}.results-panel{padding:20px 16px}.results-head h3{font-size:16px}.results-head .en{font-size:11px}.target-label{font-size:10px}.metric-controls{width:100%;justify-content:space-between}.metric-controls button{padding:7px 6px;font-size:10px;flex:1}.metric-controls button .en{font-size:8px}.axis{grid-template-columns:1fr;gap:0;padding-right:0}.axis>span:first-child,.axis>span:last-child{display:none}.axis-scale{margin-top:4px}.chart-row{grid-template-columns:1fr 77px;gap:9px;padding:12px 7px 15px 0}.chart-name b{font-size:12px}.chart-name small{display:inline;margin-left:6px;font-size:8px}.track{grid-row:2;grid-column:1/-1;width:100%;height:15px;margin-bottom:3px}.chart-value{grid-column:2;grid-row:1;font-size:15px}.chart-value small{font-size:8px;display:inline;margin-left:5px}.target-mark{top:-8px;height:30px}.selected-method{padding:18px;gap:15px;grid-template-columns:1fr}.selected-number{display:flex;flex-wrap:wrap;gap:5px 12px;align-items:baseline;text-align:left}.selected-number strong{font-size:31px}.selected-number em{margin:0}.baseline-notes{grid-template-columns:1fr;gap:12px}.baseline-note .en{font-size:10px}.status-strip{grid-template-columns:1fr 1fr;gap:15px}.pipeline{grid-template-columns:1fr 1fr;gap:11px}.pipeline button{min-height:120px;padding:14px}.pipeline button:after{display:none}.pipeline .step-num{margin-bottom:11px}.criterion-header{display:block}.intersection{display:inline-block;margin-top:12px;font-size:10px}.criteria{grid-template-columns:1fr}.decision-rule{gap:18px;padding:18px}.decision-rule b{font-size:26px}.caveats{grid-template-columns:1fr;gap:17px}.sources ol{columns:1}.hero-rule{margin-top:23px}.print-only{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.fill{transition:none}}
+@page{size:A4;margin:12mm}
+@media print{*{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}html{scroll-behavior:auto}body{background:#fff;font-size:11px;line-height:1.5}.wrap{width:100%;max-width:none}.masthead{position:static;background:#fff}.masthead .wrap{min-height:36px}.brand b{font-size:10px}.brand small{font-size:7px}.brand-symbol{width:25px;height:25px}.nav{display:none}.sheet{padding:22px 0 0;margin:0!important;break-after:page}.sheet:last-child{break-after:auto}.sheet+.sheet{border-top:none;break-before:page}.overline{margin-bottom:19px}.eyebrow{font-size:8px}.badge{font-size:7px;padding:3px 8px}.hero{display:grid!important;grid-template-columns:1.07fr 1fr!important;gap:25px!important}.hero h1{font-size:38px}.hero .cn-title{font-size:23px;margin-top:12px}.hero-intro{margin-top:15px}.hero-intro .zh{font-size:11px;line-height:1.7}.hero-intro .en{font-size:10px}.hero-graphic{min-height:258px}.graphic-svg{height:258px}.graphic-label{font-size:7px;top:12px;left:12px}.graphic-caption{font-size:7px;bottom:10px}.hero-rule{margin-top:19px;padding:13px 0}.hero-rule .zh{font-size:11px}.hero-rule .en{font-size:9px}.lenses{display:grid!important;grid-template-columns:1fr 1fr!important;gap:20px;margin-top:19px}.lens{padding:15px 0 15px 15px}.lens h3{font-size:13px}.lens .mini-label{font-size:8px}.lens p,.lens .en{font-size:10px}.agent-fit{margin-top:20px;padding:20px 22px}.mini-heading{margin-bottom:13px}.mini-heading h3{font-size:14px}.mini-heading span{font-size:10px}.fit-grid{display:grid!important;grid-template-columns:repeat(3,1fr)!important;gap:18px}.fit-item{display:block}.fit-item h4{font-size:11px}.fit-item p,.fit-item .en{font-size:9px}.fit-item .number{font-size:9px}.page-foot{font-size:7px;margin-top:17px;padding-top:16px}.page-foot strong{font-size:9px}.section-heading{display:flex;margin-bottom:16px}.section-heading h2{font-size:29px}.section-heading h2 .zh{font-size:19px}.section-heading .aside{font-size:9px;max-width:215px}.data-strip{padding:14px 0;margin-bottom:8px;grid-template-columns:1.5fr 1fr 1fr}.stat-value{font-size:33px}.stat-label{font-size:10px}.stat-sub{font-size:8px}.data-family{font-size:10px}.source-chain{grid-template-columns:repeat(3,1fr);gap:18px}.chain-item{padding:9px 18px 8px 0}.chain-item h3{font-size:10px}.chain-item p{font-size:9px}.chain-item a{font-size:8px}.caution-line{font-size:9px;margin:9px 0 16px}.results-panel{padding:20px}.results-head h3{font-size:14px}.results-head .en{font-size:9px}.metric-controls{display:none}.chart-subtitle{font-size:8px;min-height:0;margin-top:12px}.axis,.chart-row{grid-template-columns:112px minmax(0,1fr) 66px;gap:15px}.axis{margin-top:11px}.axis>span:first-child,.axis>span:last-child{display:block}.axis-scale{font-size:8px;margin:0}.chart-row{padding:11px 5px 11px 0}.chart-name b{font-size:11px}.chart-name small{font-size:7px;display:block;margin-left:0}.track{grid-row:auto;grid-column:auto;height:13px;margin:0}.target-mark{height:30px;top:-8px}.chart-value{grid-column:auto;grid-row:auto;font-size:14px}.chart-value small{display:block;font-size:7px;margin-top:3px;margin-left:0}.selected-method{grid-template-columns:1fr auto;gap:22px;min-height:100px;margin-top:13px;padding:15px 18px}.selected-method .label{font-size:7px}.selected-method h4{font-size:12px}.selected-method p,.selected-method .en{font-size:9px}.selected-number{display:block;text-align:right}.selected-number strong{font-size:29px}.selected-number span,.selected-number em{font-size:8px}.chart-note{font-size:8px;margin-top:11px}.chart-note+.chart-note{margin-top:5px}.baseline-notes{grid-template-columns:repeat(3,1fr);gap:17px;margin-top:14px}.baseline-note,.baseline-note .en{font-size:8px}.baseline-note b{font-size:10px}.baseline-note a{font-size:7px}.status-strip{grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px}.status-item,.status-item .en{font-size:8px}.fine-note{font-size:8px;margin-top:12px}.pipeline{grid-template-columns:repeat(4,1fr);gap:12px;margin-top:20px}.pipeline button{padding:14px 12px;min-height:110px}.pipeline button:not(:last-child):after{display:block;top:44px;right:-11px}.pipeline .step-num{font-size:8px;margin-bottom:12px}.pipeline h3{font-size:10px}.pipeline .en{font-size:8px}.pipeline-detail{padding:15px 18px;min-height:76px}.pipeline-detail h4{font-size:10px}.pipeline-detail p,.pipeline-detail .en{font-size:9px}.criterion-header{display:flex;margin-top:22px;margin-bottom:13px}.criterion-header h3{font-size:13px}.criterion-header .en{font-size:8px}.intersection{font-size:9px;margin-top:0}.criteria{grid-template-columns:1fr 1fr;gap:0 23px}.criterion{padding:12px 0;gap:6px;grid-template-columns:20px 1fr}.criterion h4{font-size:10px}.criterion p,.criterion .en{font-size:9px}.decision-rule{padding:15px 18px;margin-top:16px}.decision-rule .zh{font-size:10px}.decision-rule .en{font-size:8px}.decision-rule b{font-size:25px}.audit-line{font-size:8px;padding:12px 0}.caveats{grid-template-columns:repeat(3,1fr);gap:20px;margin-top:18px}.caveat,.caveat .en{font-size:8px}.caveat h4{font-size:10px}.sources{margin-top:17px}.sources summary{font-size:9px}.sources ol{columns:2;font-size:7px;margin-top:9px;column-gap:25px}.sources li{margin-bottom:4px}.credits{font-size:7px;margin-top:10px}.print-only{display:block}.screen-only{display:none}a{text-decoration:none}p,h2,h3,h4,.criterion,.results-panel,.selected-method,.agent-fit{break-inside:avoid}#data{padding-top:6px}#verification{padding-top:6px}}
+.comparison-note{margin-top:30px;padding:24px 26px;background:var(--mint);border-radius:14px}.comparison-note h3{font-size:16px;margin-bottom:13px}.comparison-note .columns{display:grid;grid-template-columns:1fr 1fr;gap:25px}.comparison-note p{font-size:12px}.comparison-note .en{font-size:11px}.comparison-note strong{display:block;margin-bottom:5px}.baselines-heading{margin-top:28px}#data .baseline-notes{margin-top:15px}#data .baseline-note{padding:20px 0;font-size:13px}#data .baseline-note b{font-size:15px}#data .baseline-note .en{font-size:12px;margin-top:10px}#data .baseline-note a{font-size:10px;display:inline-block;margin-top:8px}
+@media(max-width:650px){.comparison-note .columns{grid-template-columns:1fr;gap:18px}.comparison-note{padding:20px}.comparison-note h3{font-size:15px}#data .baseline-note{font-size:12px;padding:14px 0}}
+@media print{.fill{transition:none!important}.sheet{break-after:page}.sheet:last-child{break-after:auto}.hero-rule .en{font-size:9px}#data .baseline-note{padding:17px 0;font-size:11px}#data .baseline-note b{font-size:13px}#data .baseline-note .en{font-size:10px}#data .baseline-note a{font-size:9px}.baselines-heading{margin-top:25px}.comparison-note{margin-top:22px;padding:21px}.comparison-note h3{font-size:13px}.comparison-note p{font-size:11px}.comparison-note .en{font-size:10px}#results{padding-top:6px}#results .chart-note{font-size:10px}#results .selected-method p,#results .selected-method .en{font-size:10px}#results .chart-name b{font-size:12px}#results .chart-name small{font-size:8px}#results .chart-value{font-size:16px}#results .chart-value small{font-size:8px}#results .fine-note,#results .fine-note .en{font-size:9px}#results .status-item,#results .status-item .en{font-size:9px}.criterion p,.criterion .en{font-size:10px}.caveat,.caveat .en{font-size:9px}.sources ol{font-size:8px}}
+@media print{#verification .pipeline{margin-top:14px;margin-bottom:10px}#verification .pipeline button{min-height:100px}#verification .criterion-header{margin-top:16px}#verification .criterion{padding:10px 0}#verification .decision-rule{margin-top:10px}#verification .caveats{margin-top:12px}#verification .sources{margin-top:10px}#verification .page-foot{margin-top:10px;padding-top:9px}}
+@media screen and (max-width:650px){.results-head{display:block}.results-head .target-label{display:flex;align-items:center;gap:8px;text-align:left;margin-top:13px}.results-head .target-label small{display:inline}}
+
+.header-actions{display:flex;gap:22px;align-items:center}.language-controls{display:flex;gap:2px;padding:3px;border:1px solid var(--line);border-radius:100px;flex-shrink:0}.language-controls button{border:0;background:transparent;color:var(--muted);padding:6px 11px;border-radius:100px;font-size:11px}.language-controls button[aria-pressed=true]{background:var(--navy);color:#fff}.hero h1{white-space:pre-line}.section-heading h2{white-space:pre-line}.section-heading .aside{white-space:pre-line}html[lang=zh-Hans] .hero h1{font:600 47px/1.45 var(--sans);letter-spacing:-.025em}html[lang=zh-Hans] .section-heading h2{font:600 30px/1.5 var(--sans);letter-spacing:-.02em}.hero-intro{font-size:16px;line-height:1.85}.graphic-caption{font-size:10px}.agent-identity{margin-top:20px;padding:16px 18px;border:1px solid var(--line);border-radius:12px;background:var(--paper)}.chart-name b{display:block;line-height:1.5}.chart-row[data-method=astra] .chart-name b{font-size:12px}.chart-name small{line-height:1.55}.hero-rule p{font-size:13px}.lens p{font-size:13px}.fit-item p{font-size:12px}.section-heading .aside{font-size:11px}.baseline-note p{margin-top:9px}.selected-method p{font-size:12px}.chart-note{font-size:11px}.chart-subtitle{font-size:11px;min-height:35px}.fine-note{font-size:11px}.pipeline-detail p{font-size:12px}.criterion p{font-size:12px}.decision-rule p{font-size:12px}.sources summary{font-size:12px}.results-head h3{line-height:1.5}.hero-rule{max-width:100%}
+@media(max-width:1000px){.header-actions{gap:12px}.nav{gap:15px}.masthead .brand small{font-size:9px}}
+@media(max-width:650px){.header-actions{gap:0}.language-controls button{padding:6px 9px}.masthead .wrap{gap:8px}.masthead .brand{gap:8px}.masthead .brand b{font-size:12px}.masthead .brand small{font-size:8px}html[lang=zh-Hans] .hero h1{font-size:35px;line-height:1.45}html[lang=zh-Hans] .section-heading h2{font-size:25px}.hero-intro{font-size:14px}.agent-identity{padding:14px 12px}.chart-name small{display:block;margin-left:0;font-size:9px}.chart-name b{font-size:12px}.chart-name{min-width:0}.chart-row[data-method=astra] .chart-name b{font-size:11px}.chart-value small{display:block;margin-left:0}.metric-controls button{font-size:10px}.chart-note{font-size:10px}.decision-rule b{font-size:22px}.pipeline h3{font-size:12px}}
+@media print{.header-actions{display:none}.hero h1{font-size:38px}html[lang=zh-Hans] .hero h1{font-size:31px;line-height:1.5}html[lang=zh-Hans] .section-heading h2{font-size:23px}.hero-intro{font-size:12px;line-height:1.8}.hero-rule p{font-size:11px}.graphic-caption{font-size:8px}.lens p{font-size:11px}.fit-item p{font-size:10px}.agent-identity{margin-top:14px;padding:12px 14px}.chart-subtitle{font-size:9px;min-height:0}#results .chart-name b{font-size:11px}.chart-row[data-method=astra] .chart-name b{font-size:10px}#results .selected-method p{font-size:10px}.pipeline-detail p{font-size:10px}.criterion p{font-size:10px}.decision-rule p{font-size:10px}.section-heading .aside{font-size:9px}.sources summary{font-size:10px}}
+
+.agent-identity{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:13px 16px}.agent-identity>div{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}.agent-identity [data-i18n=identity-title]{font-size:11px;color:var(--muted)}.agent-identity strong{font-size:13px;font-weight:600}.agent-identity>a{font-size:10px;color:var(--teal);white-space:nowrap}.baseline-citations{display:flex;gap:7px 16px;flex-wrap:wrap;align-items:baseline}.baseline-citations a{margin-top:8px}.paper-citation{font-weight:600}.selected-source{display:inline-block;color:#d2ded4;font-size:10px;margin-top:10px;text-underline-offset:3px}.selected-source[hidden]{display:none}.experiment-status{font-size:11px;color:var(--teal);margin-top:22px;padding-left:14px;border-left:2px solid var(--orange)}.run-details{font-size:10px;color:var(--muted);margin-top:12px}.run-details summary{cursor:pointer;width:fit-content}.run-details .fine-note{margin-top:8px}.chart-row[data-method=astra] .chart-name b{font-size:12px;overflow-wrap:anywhere}.chart-name small{font-size:9px;line-height:1.6}
+@media(max-width:650px){.agent-identity{align-items:flex-start;padding:12px;gap:9px}.agent-identity>div{display:block}.agent-identity strong{display:block;font-size:11px;line-height:1.6;margin-top:4px}.agent-identity>a{font-size:9px;margin-top:3px}.chart-row[data-method=astra] .chart-name b{font-size:11px}.selected-source{font-size:9px}.experiment-status{font-size:10px}}
+@media print{.agent-identity{padding:10px 13px;margin-top:13px}.agent-identity strong{font-size:11px}.agent-identity [data-i18n=identity-title]{font-size:9px}.agent-identity>a{font-size:8px}.chart-row[data-method=astra] .chart-name b{font-size:10px}.baseline-citations{display:block}.baseline-citations a{display:block!important;width:fit-content;margin-top:5px!important}.selected-source{font-size:8px}.experiment-status{font-size:9px;margin-top:16px}.run-details{font-size:8px}.run-details .fine-note{font-size:8px}.chart-name small{font-size:7px}}
+
+.chart-row[data-method=astra62] .fill{background:#ab5730}.chart-row[data-method=luna56] .fill{background:#d3975b}.chart-row[data-method=astra62] .chart-name b,.chart-row[data-method=luna56] .chart-name b{font-size:12px;overflow-wrap:anywhere}
+@media print{.chart-row[data-method=astra62] .chart-name b,.chart-row[data-method=luna56] .chart-name b{font-size:10px}#results .chart-row{padding-top:9px;padding-bottom:9px}#results .selected-method{min-height:85px;padding-top:12px;padding-bottom:12px}}
+#luna-repair-status{font-size:14px;line-height:1.65}@media print{#luna-repair-status{font-size:9px;line-height:1.5}}
+</style>
+<link rel="canonical" href="https://divinyan.com/ale-bio/linker-design.html">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="masthead">
+ <div class="wrap">
+  <a href="./" class="brand" data-i18n-aria="brand-aria" aria-label="ALE Bio 研究简报">
+   <svg class="brand-symbol" viewBox="0 0 40 40" aria-hidden="true"><path d="M4 14 13 8l9 6v12l-9 6-9-6Z" fill="#247568"/><path d="m19 14 9-6 9 6v12l-9 6-9-6Z" fill="#c66b35"/><path d="M13 20h15" stroke="#f5f4ee" stroke-width="2"/><circle cx="13" cy="20" r="2.5" fill="#f5f4ee"/><circle cx="28" cy="20" r="2.5" fill="#f5f4ee"/></svg>
+   <span><b>ALE BIO</b><small><span data-i18n="brand">研究简报</span></small></span>
+  </a>
+  <div class="header-actions"><nav class="nav" data-i18n-aria="nav-label" aria-label="章节">
+   <a href="#task"><span data-i18n="nav-task">问题</span></a><a href="#data"><span data-i18n="nav-data">数据</span></a><a href="#results"><span data-i18n="nav-results">初测</span></a><a href="#verification"><span data-i18n="nav-verification">验证</span></a>
+   <button type="button" class="print-button" id="print-button"><span data-i18n="nav-print">打印 / 保存 PDF ↗</span></button>
+  </nav><div class="language-controls" role="group" data-i18n-aria="language-label" aria-label="页面语言"><button type="button" data-language="zh" aria-pressed="true" lang="zh-Hans">中文</button><button type="button" data-language="en" aria-pressed="false" lang="en">English</button></div></div>
+ </div>
+</header>
+<main id="ale-artifact">
+ <section class="sheet" id="task">
+  <div class="wrap">
+   <div class="overline"><span class="eyebrow"><span data-i18n="task-eyebrow">01 / 小分子，系统性问题</span></span><span class="badge"><span data-i18n="task-badge">开发阶段</span></span></div>
+   <div class="hero">
+    <div>
+     <h1 data-i18n="hero-title">连接两个片段，
+考验一整套
+推理。</h1>
+     <p class="hero-intro"><span data-i18n="hero-intro">在蛋白质口袋中，连接两个位置固定的分子片段，让化学、三维几何和计算评分同时达标。</span></p>
+    </div>
+    <div class="hero-graphic">
+     <div class="graphic-label"><span data-i18n="graphic-label">给定片段 → 设计连接部分</span></div>
+     <svg class="graphic-svg" viewBox="0 0 460 355" role="img" data-i18n-aria="graphic-aria" aria-label="蛋白质口袋中两个固定片段与新设计连接部分的示意图。">
+      <defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="#c1cfc0"/></pattern><linearGradient id="pocket-fill" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b7cfba" stop-opacity=".7"/><stop offset="1" stop-color="#d8e2d1" stop-opacity=".6"/></linearGradient></defs>
+      <rect width="460" height="355" fill="url(#grid)"/>
+      <path d="M21 160c-10-49 28-82 76-73 21-47 78-38 110-15 29-29 75-24 99 4 59-9 112 11 121 69 30 35 19 87-28 102-9 39-62 55-98 31-40 31-91 25-120-1-51 24-105 4-111-34-40-1-63-42-49-83Z" fill="url(#pocket-fill)" stroke="#aac2ac" stroke-width="1"/>
+      <path d="M37 166c11-39 51-39 83-19m216 3c38-19 74-7 82 19M105 263c27-28 54-24 78-2m110 5c16-25 46-29 66-8" fill="none" stroke="#9bb99f" stroke-opacity=".6"/>
+      <ellipse cx="232" cy="185" rx="164" ry="64" fill="#f5f4ee" fill-opacity=".84"/>
+      <g stroke="#247568" stroke-width="3" stroke-linejoin="round" fill="#e8f1e9"><path d="m76 163 27-15 27 15v31l-27 16-27-16Z"/><path d="m130 163 27-15 27 15v31l-27 16-27-16Z"/><path d="m300 164 28-16 28 16v31l-28 16-28-16Z"/><path d="m356 164 27-16 27 16v31l-27 16-27-16Z"/></g>
+      <g fill="#247568"><circle cx="76" cy="163" r="4"/><circle cx="103" cy="148" r="4"/><circle cx="130" cy="194" r="4"/><circle cx="157" cy="210" r="4"/><circle cx="328" cy="148" r="4"/><circle cx="356" cy="195" r="4"/><circle cx="410" cy="164" r="4"/></g>
+      <path d="m184 179 24 18 24-26 25 20 23-24 20 12" stroke="#c66b35" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+      <g fill="#c66b35" stroke="#f8f5ec" stroke-width="2"><circle cx="184" cy="179" r="7"/><circle cx="208" cy="197" r="5"/><circle cx="232" cy="171" r="5"/><circle cx="257" cy="191" r="5"/><circle cx="280" cy="167" r="5"/><circle cx="300" cy="179" r="7"/></g>
+      <g stroke="#52756c" fill="none" stroke-width="1"><path d="M120 140v-29h-31"/><path d="M365 140v-29h-32"/><path d="M241 207v29"/></g>
+      <g font-family="Arial,PingFang SC,sans-serif" font-size="11" fill="#244f48"><text x="61" y="101" data-i18n="fragment-a">片段 A · 固定</text><text x="303" y="101" data-i18n="fragment-b">片段 B · 固定</text></g>
+      <g font-family="Arial,PingFang SC,sans-serif" fill="#a2562b" text-anchor="middle"><text x="241" y="253" font-size="13" font-weight="600" data-i18n="linker-label">设计连接部分</text></g>
+      <g transform="translate(28 289)" font-family="Arial,PingFang SC,sans-serif" fill="#416455" font-size="9"><circle cx="4" cy="-3" r="3" fill="#acc7aa"/><text x="13" data-i18n="pocket-label">蛋白质口袋约束</text></g>
+     </svg>
+     <div class="graphic-caption"><span data-i18n="graphic-caption">任务示意，不代表真实分子或预测位姿。</span></div>
+    </div>
+   </div>
+   <div class="hero-rule"><span class="rule-mark">↗</span><p><span data-i18n="importance">为什么重要：连接方式同时影响化学结构与三维适配，决定哪些计算设计值得进一步专家评估。计算可行性不等于实验结合、药效或安全性。</span></p></div>
+   <div class="lenses">
+    <div class="lens"><div class="mini-label"><span data-i18n="cs-label">计算机视角</span></div><h3><span data-i18n="cs-title">约束下的图搜索与程序设计</span></h3><p><span data-i18n="cs-description">输入是结构与规则；输出是能在隐藏输入上运行、生成合规候选的程序。需要同时搜索化学图和三维几何。</span></p></div>
+    <div class="lens"><div class="mini-label"><span data-i18n="bio-label">生物与健康视角</span></div><h3><span data-i18n="bio-title">结构导向的分子片段连接</span></h3><p><span data-i18n="bio-description">保留给定片段的化学与位置，在周围蛋白质口袋的约束下寻找合理连接，作为进一步研究的计算起点。</span></p></div>
+   </div>
+   <div class="agent-fit">
+    <div class="mini-heading"><h3 data-i18n="agent-fit-title">为什么适合 Agent？</h3></div>
+    <div class="fit-grid">
+     <div class="fit-item"><div class="number"><span data-i18n="plan">01 / 规划</span></div><h4><span data-i18n="plan-title">选择策略与连接拓扑</span></h4><p><span data-i18n="plan-description">需要协调离散化学图与连续三维构象，答案形式不唯一。</span></p></div>
+     <div class="fit-item"><div class="number"><span data-i18n="build">02 / 构建</span></div><h4><span data-i18n="build-title">写出可执行的方法</span></h4><p><span data-i18n="build-description">编写候选生成程序、调用工具，并在固定预算内分配尝试。</span></p></div>
+     <div class="fit-item"><div class="number"><span data-i18n="check">03 / 检验</span></div><h4><span data-i18n="check-title">用独立证据检验输出</span></h4><p><span data-i18n="check-description">外部评分器逐项重算。Agent 的解释不能替代结构通过。</span></p></div>
+    </div>
+   </div>
+   <div class="page-foot"><span><span data-i18n="task-footer">固定片段分子连接</span></span><strong>01 / 04</strong></div>
+  </div>
+ </section>
+ <section class="sheet" id="data">
+  <div class="wrap">
+   <div class="overline"><span class="eyebrow"><span data-i18n="data-eyebrow">02 / 数据与基线方法</span></span><span class="badge"><span data-i18n="data-badge">同一清单</span></span></div>
+   <div class="section-heading"><h2><span data-i18n="data-title">同一起点，三种不同策略。</span></h2><p class="aside"><span data-i18n="data-aside">经过整理的人源蛋白口袋案例
+开发快照 · 2026-12-16</span></p></div>
+   <div class="data-strip">
+    <div><div class="stat-value">232</div><div class="stat-label"><span data-i18n="cases-label">片段连接案例</span></div><div class="stat-sub"><span data-i18n="cases-detail">每例 10 个候选槽位 · seed 0</span></div></div>
+    <div><div class="stat-value">25</div><div class="stat-label"><span data-i18n="pdb-label">PDB 条目</span></div><div class="stat-sub"><span data-i18n="pdb-detail">分组等权评分</span></div></div>
+    <div><div class="stat-value">3</div><div class="stat-label"><span data-i18n="families-label">人源蛋白家族</span></div><div class="data-family">KIF11 · IAP · BCL-2</div></div>
+   </div>
+   <div class="source-chain">
+    <div class="chain-item"><h3><span data-i18n="source-title">公开来源</span></h3><p><span data-i18n="source-description">DiffLinker Pockets 数据，使用 MOAD 结构记录。</span></p><a data-ref="data" href="https://github.com/igashov/DiffLinker/blob/fafbe47afe6cf068e9e1b23e7145377fb0f89f89/data/README.md" target="_blank" rel="noreferrer"><span data-i18n="source-link">数据来源 ↗</span></a></div>
+    <div class="chain-item"><h3><span data-i18n="curation-title">整理与质检</span></h3><p><span data-i18n="curation-description">核对化学图、片段映射、锚点和坐标，冻结 232 例输入清单。</span></p><a data-ref="task" href="https://github.com/yanliang3612/ale_bio_open_problems" target="_blank" rel="noreferrer"><span data-i18n="task-link">任务定义 ↗</span></a></div>
+    <div class="chain-item"><h3><span data-i18n="evaluation-title">统一复评</span></h3><p><span data-i18n="evaluation-description">相同案例、槽位预算和 seed；私有参考仅进入评分环境。</span></p><a data-ref="results" href="https://github.com/yanliang3612/ale_bio_open_problems" target="_blank" rel="noreferrer"><span data-i18n="audit-link">复评记录 ↗</span></a></div>
+   </div>
+   <p class="caution-line"><b>↳</b><span><span data-i18n="cohort-caveat">同一 PDB 结构可切分出多条案例；232 条案例不等于 232 个独立蛋白。这是公开来源开发集。</span></span></p>
+   <div class="mini-heading baselines-heading"><h3 data-i18n="baseline-heading">三种互补的 baseline</h3></div>
+   <div class="baseline-notes">
+    <div class="baseline-note"><b><span data-i18n="baseline-title-CReM">CReM · 规则片段方法</span></b><p data-i18n="baseline-description-CReM">利用片段库构建连接；本实验在 CPU 上生成候选。</p><div class="baseline-citations"><a class="paper-citation" data-paper="crem" href="https://doi.org/" target="_blank" rel="noreferrer"></a><a data-ref="crem" href="https://github.com/DrrDom/crem" target="_blank" rel="noreferrer"><span data-i18n="official-link">官方实现 ↗</span></a></div></div>
+    <div class="baseline-note"><b><span data-i18n="baseline-title-DiffLinker">DiffLinker · 三维扩散模型</span></b><p data-i18n="baseline-description-DiffLinker">按三维条件生成连接；本实验使用 A40 推理。</p><div class="baseline-citations"><a class="paper-citation" data-paper="difflinker" href="https://doi.org/" target="_blank" rel="noreferrer"></a><a data-ref="difflinker" href="https://github.com/igashov/DiffLinker" target="_blank" rel="noreferrer"><span data-i18n="official-link">官方实现 ↗</span></a></div></div>
+    <div class="baseline-note"><b><span data-i18n="baseline-title-PocketXMol">PocketXMol · 口袋条件生成</span></b><p data-i18n="baseline-description-PocketXMol">结合口袋信息生成分子；本实验使用 A40 推理。</p><div class="baseline-citations"><a class="paper-citation" data-paper="pocketxmol" href="https://doi.org/" target="_blank" rel="noreferrer"></a><a data-ref="pocketxmol" href="https://github.com/pengxingang/PocketXMol" target="_blank" rel="noreferrer"><span data-i18n="official-link">官方实现 ↗</span></a></div></div>
+   </div>
+   <div class="comparison-note"><h3><span data-i18n="controlled-title">公平比较的范围</span></h3><div class="columns"><p><strong><span data-i18n="same-budget-title">同一输入、同一候选槽位预算</span></strong><span data-i18n="same-budget-description">比较方法使用冻结清单、每例 10 个槽位和 seed 0，失败与漏交保留在分母中。</span></p><p><strong><span data-i18n="compute-title">相同预算不等于相同算力</span></strong><span data-i18n="compute-description">CPU 方法、GPU 模型和 Agent 的开发过程不同；当前结果不构成同算力 SOTA 比较。</span></p></div></div>
+   <div class="page-foot"><span><span data-i18n="data-footer">输入可追溯 · 方法有版本 · 结果可复核</span></span><strong>02 / 04</strong></div>
+  </div>
+ </section>
+ <section class="sheet" id="results">
+  <div class="wrap">
+   <div class="overline"><span class="eyebrow"><span data-i18n="results-eyebrow">03 / 初测结果</span></span><span class="badge"><span data-i18n="results-badge">新模型试跑 + 历史复评</span></span></div>
+   <div class="section-heading"><h2><span data-i18n="results-title">初测结果，以完整约束为准。</span></h2><p class="aside"><span data-i18n="results-aside">原始姿态联合指标 v2
+开发快照 · 2026-12-16</span></p></div>
+   <div class="results-panel">
+    <div class="results-head"><h3><span data-i18n="results-panel-title">3 个 baseline · 3 个 Agent 模型</span></h3><span class="target-label" id="target-label">98%<small><span data-i18n="joint-target-label">当前联合目标</span></small></span></div>
+
+    <aside class="agent-identity">
+     <div><span data-i18n="identity-title">Agent 设置</span><strong id="agent-display">Extra High · seed 0</strong></div>
+     <a data-ref="comparison" href="https://github.com/yanliang3612/ale_bio_open_problems" target="_blank" rel="noreferrer" data-i18n="identity-evidence">运行记录 ↗</a>
+    </aside>
+    <div class="metric-controls" role="group" data-i18n-aria="metric-aria" aria-label="选择指标">
+     <button type="button" data-metric="joint" aria-pressed="true"><span data-i18n="metric-joint">联合通过</span></button>
+     <button type="button" data-metric="original" aria-pressed="false"><span data-i18n="metric-original">原有条件</span></button>
+     <button type="button" data-metric="original_posebusters" aria-pressed="false"><span data-i18n="metric-original_posebusters">原始 PoseBusters</span></button>
+    </div>
+    <p class="chart-subtitle" id="chart-subtitle"></p>
+    <div class="chart" id="chart" data-i18n-aria="chart-aria" aria-label="PDB 分组平均通过率">
+     <div class="axis"><span></span><div class="axis-scale"><span>0</span><span>25</span><span>50</span><span>75</span><span>100%</span></div><span></span></div>
+     <div id="method-bars"></div>
+    </div>
+    <div class="selected-method" id="selected-method" aria-live="polite">
+     <div><div class="label" id="selected-label"><span data-i18n="selected-label">方法说明</span></div><h4 id="selected-name"></h4><p id="selected-description"></p><a class="selected-source" id="selected-source" target="_blank" rel="noreferrer" hidden></a></div>
+     <div class="selected-number"><strong id="selected-rate"></strong><span id="selected-count"></span><em id="selected-status"></em></div>
+    </div>
+    <p class="chart-note"><span data-i18n="macro-note">先在每个 PDB 内计算通过比例，再将 25 组等权平均；旁边的案例数是未加权计数。</span></p>
+    <p class="chart-note"><span data-i18n="difflinker-note">† DiffLinker：冻结流程中 232 条原始推荐被解析为含自由基；0% 不能代表官方模型的普遍能力。</span></p>
+    <p class="chart-note"><span data-i18n="agent-note">* 6.3 为旧任务输出的历史复评；6.2 与 5.6 按当前联合任务新跑。图中评分规则一致，模型开发条件不同。</span></p>
+   </div>
+   <p class="experiment-status" data-i18n="current-status">两次新 Agent 试跑已评分；其中 Luna 的程序执行失败。</p>
+   <p class="experiment-status" id="luna-repair-status" hidden><span id="luna-repair-text"></span> <a data-ref="luna-repair" target="_blank" rel="noreferrer" data-i18n="repair-evidence"></a></p>
+   <details class="run-details"><summary data-i18n="run-details">查看评测与目标修订记录</summary><p class="fine-note"><span data-i18n="target-caveat">98% 是查看开发结果后选定的目标。四组历史冻结输出先按 95% 复评，再按 98% 重算 pass/reward；本次 6.2 与 5.6 从开发到评分均使用 98%。</span></p></details>
+   <div class="page-foot"><span><span data-i18n="results-footer">同一固定清单 · 同一明确指标</span></span><strong>03 / 04</strong></div>
+  </div>
+ </section>
+ <section class="sheet" id="verification">
+  <div class="wrap">
+   <div class="overline"><span class="eyebrow"><span data-i18n="verification-eyebrow">04 / Agent 验证</span></span><span class="badge"><span data-i18n="verification-badge">独立重算</span></span></div>
+   <div class="section-heading"><h2><span data-i18n="verification-title">让生成者与裁判分开。</span></h2><p class="aside"><span data-i18n="verification-aside">提交的是可执行程序，
+评分的是程序产出的分子结构。</span></p></div>
+   <div class="pipeline" role="tablist" data-i18n-aria="stages-aria" aria-label="验证步骤">
+    <button type="button" id="stage-0" role="tab" aria-selected="true" aria-controls="pipeline-detail" data-stage="0"><div class="step-num">01<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 6-5 6 5 6m8-12 5 6-5 6m-3-15-2 18"/></svg></div><h3 data-i18n="stage-0">Agent 编写程序</h3></button>
+    <button type="button" id="stage-1" role="tab" aria-selected="false" aria-controls="pipeline-detail" data-stage="1"><div class="step-num">02<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10V7a5 5 0 0 1 10 0v3M5 10h14v11H5Z"/><circle cx="12" cy="15" r="1.5"/></svg></div><h3 data-i18n="stage-1">冻结并校验哈希</h3></button>
+    <button type="button" id="stage-2" role="tab" aria-selected="false" aria-controls="pipeline-detail" data-stage="2"><div class="step-num">03<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v13H3Zm4 17h10M12 18v4M8 9l4 3-4 3m6 0h3"/></svg></div><h3 data-i18n="stage-2">隐藏输入离线运行</h3></button>
+    <button type="button" id="stage-3" role="tab" aria-selected="false" aria-controls="pipeline-detail" data-stage="3"><div class="step-num">04<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 9 4v7c0 4-5 8-9 10-4-2-9-6-9-10V6Z"/><path d="m7 12 3 3 7-7"/></svg></div><h3 data-i18n="stage-3">私有参考独立评分</h3></button>
+   </div>
+   <div class="pipeline-detail" id="pipeline-detail" role="tabpanel" aria-labelledby="stage-0" aria-live="polite"><h4 id="pipeline-title"></h4><p id="pipeline-text"></p></div>
+   <div class="criterion-header"><h3><span data-i18n="all-conditions">一个案例，必须同时通过</span></h3><span class="intersection"><span data-i18n="intersection">原有全部条件 ∩ 原始 PoseBusters</span></span></div>
+   <div class="criteria">
+    <div class="criterion"><span class="check">✓</span><div><h4><span data-i18n="criterion-chemistry">化学图与连接位点</span></h4><p><span data-i18n="criterion-description-chemistry">分子可解析、连通，保留片段化学与立体结构，只在指定锚点连接。</span></p></div></div>
+    <div class="criterion"><span class="check">✓</span><div><h4><span data-i18n="criterion-geometry">固定位置、几何与碰撞</span></h4><p><span data-i18n="criterion-description-geometry">片段最大位移 ≤0.001 Å，并通过原有键几何和口袋碰撞检查。</span></p></div></div>
+    <div class="criterion"><span class="check">✓</span><div><h4><span data-i18n="criterion-vina">固定姿态 Vina</span></h4><p><span data-i18n="criterion-description-vina">Vina 是越低越好的计算代理分数；候选 ≤同模式参考 +1.0 kcal/mol，不先优化或重对接。</span></p></div></div>
+    <div class="criterion"><span class="check">✓</span><div><h4><span data-i18n="criterion-pb">完整原始 PoseBusters</span></h4><p><span data-i18n="criterion-description-pb">固定 0.6.5 版本的 22 项检查，覆盖自由基、几何、平面性、内部能量及蛋白接触。</span></p></div></div>
+   </div>
+   <div class="decision-rule"><p><span data-i18n="decision-rule">先逐例取交集，再对 25 个 PDB 分组等权平均。缺失或未知检查不通过；数值达标还需程序合法且成功执行。</span></p><b><span data-i18n="target-rule">目标 ≥98%</span></b></div>
+   <p class="audit-line"><span data-i18n="audit-line">928 条案例判定独立核对一致；当前入口 11 项软件检查通过。</span> <a data-ref="comparison" href="https://github.com/yanliang3612/ale_bio_open_problems" target="_blank" rel="noreferrer"><span data-i18n="evidence-link">查看记录 ↗</span></a></p>
+   <div class="caveats">
+    <div class="caveat"><h4><span data-i18n="caveat-leakage">隔离 ≠ 无泄露</span></h4><p><span data-i18n="caveat-description-leakage">参考不在运行沙盒中，仍不能排除公开答案被训练或预先打包。</span></p></div>
+    <div class="caveat"><h4><span data-i18n="caveat-pilot">初测 ≠ 泛化</span></h4><p><span data-i18n="caveat-description-pilot">单个种子、相关开发案例；还需重复试跑与独立数据审计。</span></p></div>
+    <div class="caveat"><h4><span data-i18n="caveat-acceptance">目标 ≠ 科学验收</span></h4><p><span data-i18n="caveat-description-acceptance">98% 是当前目标，尚无统计校准；计算通过不等于药效或实验验证。</span></p></div>
+   </div>
+   <details class="sources" id="sources"><summary><span data-i18n="sources">来源、定义与可复核记录</span></summary><ol id="reference-list"></ol></details>
+   <p class="credits"><span data-i18n="snapshot-label">内容快照：</span> 2026-12-16 · <span data-i18n="commit-label">数据版本</span> <span id="data-commit"></span> · <span data-i18n="record-note">原始实验、目标修订和后验复评分别记录。</span></p>
+   <div class="page-foot"><span><span data-i18n="verification-footer">有证据，也有边界</span></span><strong>04 / 04</strong></div>
+  </div>
+ </section>
+ <noscript><div class="wrap noscript">交互图表和语言切换需要 JavaScript。联合通过率：CReM 4.08%；DiffLinker 0%；PocketXMol 69.60%；gpt-6.3-astra（Extra High）94.84%。当前目标：98%。</div></noscript>
+</main>
+<script id="report-data" type="application/json">
+{
+  "title": "Fixed-fragment molecular linking / 固定片段分子连接",
+  "as_of": "2026-12-16",
+  "data_commit": "f1af5c6cfe1fad97201a4d581435478727d93f1d",
+  "stage": "development-benchmark",
+  "scope": {
+    "cases": 232,
+    "pdb_groups": 25,
+    "families": [
+      "KIF11",
+      "IAP",
+      "BCL-2"
+    ],
+    "candidate_slots": 10,
+    "seed": 0
+  },
+  "metric": {
+    "target": 0.98,
+    "formula": "original_all_conditions_pass AND original_posebusters_all_checks_pass",
+    "protocol": "development-human232-original-pb-joint-v2-target98",
+    "posebusters_version": "0.6.5",
+    "posebusters_check_count": 22,
+    "target_selected_after_results": true,
+    "original_fragment_tolerance_angstrom": 0.001,
+    "fixed_pose_vina_tolerance_kcal_per_mol": 1.0
+  },
+  "methods": [
+    {
+      "id": "crem",
+      "name": "CReM",
+      "rates": {
+        "original": 0.04753650793650793,
+        "original_posebusters": 0.1734854104959368,
+        "joint": 0.04082539682539683
+      },
+      "passed": {
+        "original": 15,
+        "original_posebusters": 53,
+        "joint": 12
+      },
+      "old_passes_removed": 3,
+      "kind": "baseline"
+    },
+    {
+      "id": "difflinker",
+      "name": "DiffLinker",
+      "rates": {
+        "original": 0.28706031746031746,
+        "original_posebusters": 0,
+        "joint": 0
+      },
+      "passed": {
+        "original": 58,
+        "original_posebusters": 0,
+        "joint": 0
+      },
+      "old_passes_removed": 58,
+      "kind": "baseline"
+    },
+    {
+      "id": "pocketxmol",
+      "name": "PocketXMol",
+      "rates": {
+        "original": 0.7840561099718995,
+        "original_posebusters": 0.8686525136370338,
+        "joint": 0.6960439619547979
+      },
+      "passed": {
+        "original": 156,
+        "original_posebusters": 192,
+        "joint": 132
+      },
+      "old_passes_removed": 24,
+      "kind": "baseline"
+    },
+    {
+      "id": "astra",
+      "name": "gpt-6.3-astra (Extra High)",
+      "rates": {
+        "original": 0.98,
+        "original_posebusters": 0.9484,
+        "joint": 0.9484
+      },
+      "passed": {
+        "original": 231,
+        "original_posebusters": 225,
+        "joint": 225
+      },
+      "old_passes_removed": 6,
+      "kind": "historical_model_outputs",
+      "model_display": "gpt-6.3-astra"
+    },
+    {
+      "id": "astra62",
+      "name": "gpt-6.2-astra (Extra High)",
+      "model_display": "gpt-6.2-astra",
+      "kind": "new_model_trial",
+      "program_status": "COMPLETED",
+      "task_pass": 0,
+      "rates": {
+        "original": 0.8348391281233386,
+        "original_posebusters": 0.8756969696969696,
+        "joint": 0.8348391281233386
+      },
+      "passed": {
+        "original": 203,
+        "original_posebusters": 220,
+        "joint": 203
+      },
+      "old_passes_removed": 0
+    },
+    {
+      "id": "luna56",
+      "name": "gpt-5.6-luna (Extra High)",
+      "model_display": "gpt-5.6-luna",
+      "kind": "new_model_trial",
+      "program_status": "PROGRAM_FAILED",
+      "task_pass": 0,
+      "rates": {
+        "original": 0,
+        "original_posebusters": 0,
+        "joint": 0
+      },
+      "passed": {
+        "original": 0,
+        "original_posebusters": 0,
+        "joint": 0
+      },
+      "old_passes_removed": 0
+    }
+  ],
+  "baseline_papers": [
+    {
+      "method": "crem",
+      "authors": "Polishchuk",
+      "year": 2020,
+      "title": "CReM: chemically reasonable mutations framework for structure generation",
+      "journal": "Journal of Cheminformatics",
+      "doi": "10.1186/s13321-020-00431-w",
+      "url": "https://doi.org/10.1186/s13321-020-00431-w",
+      "short_citation": "Polishchuk, 2020"
+    },
+    {
+      "method": "difflinker",
+      "authors": "Igashov et al.",
+      "year": 2024,
+      "title": "Equivariant 3D-conditional diffusion model for molecular linker design",
+      "journal": "Nature Machine Intelligence",
+      "doi": "10.1038/s42256-024-00815-9",
+      "url": "https://doi.org/10.1038/s42256-024-00815-9",
+      "short_citation": "Igashov et al., 2024"
+    },
+    {
+      "method": "pocketxmol",
+      "authors": "Peng et al.",
+      "year": 2026,
+      "title": "Unified modeling of 3D molecular generation via atomic interactions with PocketXMol",
+      "journal": "Cell",
+      "doi": "10.1016/j.cell.2026.01.003",
+      "url": "https://doi.org/10.1016/j.cell.2026.01.003",
+      "short_citation": "Peng et al., 2026"
+    }
+  ],
+  "historical_agent_configuration": {
+    "model": "openai/gpt-6.3-astra",
+    "model_display": "gpt-6.3-astra",
+    "reasoning_effort": "xhigh",
+    "reasoning_effort_display": "Extra High",
+    "harbor_version": "0.28.0",
+    "original_trial_job_id": "44237145",
+    "model_trial_count": 1,
+    "mode": "model-authored program; frozen offline inference; post-hoc regrading",
+    "source_receipt_sha256": "aa46c004c0c1284ada6fac405c1268d5f34c43d09af9144eabafc1194c2578c5"
+  },
+  "agent_numerical_check": {
+    "reward": 0.8887151679621278,
+    "pass": 0,
+    "raw_joint_pass": 0.9484,
+    "research_pass_calibrated": 0
+  },
+  "validation": {
+    "case_outcomes_compared": 928,
+    "physical_vectors_compared": 764,
+    "case_outcome_disagreements": 0,
+    "current_software_checks": 11,
+    "target98_entry_prepared": true,
+    "fresh_target98_agent_trial_executed": true,
+    "historical_full_regrading_target": 0.95,
+    "completed_fresh_model_trials": 2,
+    "successful_program_trials": 1
+  },
+  "source_receipt_sha256": "f8165121c2bb103e2efe944b5fd26476861ef8be48462550151d62b3ad199d26",
+  "references": [
+    {
+      "id": "data",
+      "label": "DiffLinker Pockets · 数据来源 / data source",
+      "url": "https://github.com/igashov/DiffLinker/blob/fafbe47afe6cf068e9e1b23e7145377fb0f89f89/data/README.md"
+    },
+    {
+      "id": "zenodo",
+      "label": "Pockets / MOAD data · Zenodo 7121280",
+      "url": "https://doi.org/10.5281/zenodo.7121280"
+    },
+    {
+      "id": "crem",
+      "label": "CReM · 官方实现 / official implementation",
+      "url": "https://github.com/DrrDom/crem/tree/89b488c761f9b45fdd5eaa2fc4b45ff73c7c60e5"
+    },
+    {
+      "id": "difflinker",
+      "label": "DiffLinker · 官方实现 / official implementation",
+      "url": "https://github.com/igashov/DiffLinker/tree/fafbe47afe6cf068e9e1b23e7145377fb0f89f89"
+    },
+    {
+      "id": "pocketxmol",
+      "label": "PocketXMol · 官方实现 / official implementation",
+      "url": "https://github.com/pengxingang/PocketXMol/tree/65488cf635c856101dbe703ac97e2f10f58e005c"
+    },
+    {
+      "id": "posebusters",
+      "label": "PoseBusters · 物理合理性检查 / plausibility checks",
+      "url": "https://github.com/maabuu/posebusters"
+    },
+    {
+      "id": "results",
+      "label": "本项目 · 初测与审计 / results & audit",
+      "url": "https://github.com/yanliang3612/ale_bio_open_problems/blob/f1af5c6cfe1fad97201a4d581435478727d93f1d/harbor-human232-joint-v2/RESULTS.md"
+    },
+    {
+      "id": "agent",
+      "label": "gpt-6.3-astra (Extra High) · 原始运行记录 / original model trial",
+      "url": "https://github.com/yanliang3612/ale_bio_open_problems/blob/f1af5c6cfe1fad97201a4d581435478727d93f1d/harbor-human232-v1/validation/strong-agent-original.json"
+    },
+    {
+      "id": "runtime",
+      "label": "实测运行环境 / verified runtime",
+      "url": "https://github.com/yanliang3612/ale_bio_open_problems/blob/f1af5c6cfe1fad97201a4d581435478727d93f1d/harbor-human232-v1/validation/runtime.json"
+    },
+    {
+      "id": "definition",
+      "label": "本项目 · 当前指标 / current metric",
+      "url": "https://github.com/yanliang3612/ale_bio_open_problems/blob/f1af5c6cfe1fad97201a4d581435478727d93f1d/harbor-human232-joint-v2/metric.json"
+    },
+    {
+      "id": "task",
+      "label": "本项目 · 问题定义 / task document",
+      "url": "https://github.com/yanliang3612/ale_bio_open_problems/blob/f1af5c6cfe1fad97201a4d581435478727d93f1d/biology_molecular_design_fixed_fragment_linking/task-doc.md"
+    },
+    {
+      "id": "crem-paper",
+      "label": "Polishchuk, 2020. CReM: chemically reasonable mutations framework for structure generation. Journal of Cheminformatics.",
+      "url": "https://doi.org/10.1186/s13321-020-00431-w"
+    },
+    {
+      "id": "difflinker-paper",
+      "label": "Igashov et al., 2024. Equivariant 3D-conditional diffusion model for molecular linker design. Nature Machine Intelligence.",
+      "url": "https://doi.org/10.1038/s42256-024-00815-9"
+    },
+    {
+      "id": "pocketxmol-paper",
+      "label": "Peng et al., 2026. Unified modeling of 3D molecular generation via atomic interactions with PocketXMol. Cell.",
+      "url": "https://doi.org/10.1016/j.cell.2026.01.003"
+    },
+    {
+      "id": "comparison",
+      "label": "新模型实测与逐例核对 / new model trials & casewise audit",
+      "url": "https://github.com/yanliang3612/ale_bio_open_problems/blob/14161e69202579933448e3851339b94dba4fc7a8/harbor-human232-joint-v2/AGENT_RESULTS.md"
+    },
+    {
+      "id": "luna-repair",
+      "label": "Luna 工程修复版完整复测 / full engineering-repair evaluation",
+      "url": "https://github.com/yanliang3612/ale_bio_open_problems/blob/f5436817d43945e44cad4cc34b997c6940924ed2/harbor-human232-joint-v2/LUNA_REPAIR_RESULTS.md"
+    }
+  ],
+  "new_model_trials": {
+    "schema_version": 1,
+    "kind": "audited-new-agent-trials",
+    "protocol": "development-human232-original-pb-joint-v2-target98",
+    "target": 0.98,
+    "configuration_sha256": "8c1342c92172291709e58d7872c927f1f1a2d8470db03b4c7a48987d9ffc6945",
+    "historical_comparator": "gpt-6.3-astra authored its program for the earlier v1 original-condition task with a 95% target; its outputs were later regraded with joint-v2. The new models receive the current original-conditions-plus-PoseBusters task and 98% target. Published scores use the same joint-v2 rule, but the three model-development conditions are not matched.",
+    "trials": [
+      {
+        "id": "astra62",
+        "model": "openai/gpt-6.2-astra",
+        "display": "gpt-6.2-astra",
+        "kind": "new-real-agent-program-trial",
+        "status": "COMPLETED",
+        "evidence_origin": "successful integration receipt",
+        "protocol": "development-human232-original-pb-joint-v2-target98",
+        "target": 0.98,
+        "reasoning_effort": "xhigh",
+        "case_count": 232,
+        "groups": 25,
+        "candidate_count": 10,
+        "seed": 0,
+        "model_trials": 1,
+        "joint_metric": {
+          "original": {
+            "passed_cases": 203,
+            "requested_cases": 232,
+            "case_rate": 0.875,
+            "pdb_macro_rate": 0.8348391281233386
+          },
+          "original_posebusters": {
+            "passed_cases": 220,
+            "requested_cases": 232,
+            "case_rate": 0.9482758620689655,
+            "pdb_macro_rate": 0.8756969696969696
+          },
+          "joint": {
+            "passed_cases": 203,
+            "requested_cases": 232,
+            "case_rate": 0.875,
+            "pdb_macro_rate": 0.8348391281233386
+          },
+          "contingency": {
+            "original_pass_pb_pass": 203,
+            "original_pass_pb_fail": 0,
+            "original_fail_pb_pass": 17,
+            "original_fail_pb_fail": 12
+          },
+          "missing_physical_pose_cases": 0
+        },
+        "outcome": {
+          "reward": 0.4887910365422352,
+          "pass": 0,
+          "raw_joint_pass": 0.8348391281233386,
+          "research_pass_calibrated": 0
+        },
+        "original_component_macro_rates": {
+          "chemical_pass": 1.0,
+          "fragment_pass": 1.0,
+          "geometry_pass": 1.0,
+          "collision_pass": 1.0,
+          "binding_pass": 0.8348391281233387,
+          "joint_pass": 0.8348391281233387
+        },
+        "harbor_version": "0.28.0",
+        "agent_execution": {
+          "started_at": "2026-12-17T03:19:35.193398Z",
+          "finished_at": "2026-12-17T03:31:51.939190Z"
+        },
+        "model_usage": {
+          "n_input_tokens": 2067433,
+          "n_cache_tokens": 2003763,
+          "n_output_tokens": 27986,
+          "cost_usd": 2.4303052
+        },
+        "cost_note": "Harbor estimate only; not a verified invoice. Cached tokens are a subset of input tokens.",
+        "missing_cases": 0,
+        "invalid_submission_cases": 0,
+        "data_error_cases": 0,
+        "execution": {
+          "job_id": "44274028",
+          "model": "openai/gpt-6.2-astra",
+          "state": "COMPLETED",
+          "elapsed_seconds": 3730,
+          "allocated_cpus": 4,
+          "allocated_gpu_count": 0,
+          "exit_code": "0:0",
+          "alloc_tres": "billing=4,cpu=4,mem=16G,node=1",
+          "private_archive": "/gscratch/cse/divinyan/ale-bio-results/harbor-human232-joint-v2/evidence/new-agent-trials/agent-44274028.tar.gz",
+          "private_archive_sha256": "9f37577ecf15ebef628f2e5c5ce542c28455653d401aa4c6288e9aa0158a746a",
+          "private_archive_bytes": 2823476,
+          "collected_at": "2026-12-17T04:22:37.902987Z"
+        },
+        "inference": {
+          "mode": "bounded-offline-program-inference",
+          "identity_check_version": 2,
+          "candidate_count": 10,
+          "seed": 0,
+          "status": "executed",
+          "return_code": 0,
+          "offline_and_nonroot_probe": true,
+          "wall_seconds": 606.4722447630484,
+          "program_sha256": {
+            "library.npz": "a13e49e978c76601b2662bf27e9ff498639bde649e77073a181d700e1f3bf2df",
+            "pocket.py": "d87a779399c9450ebee858377c74b52ed7df042734c4123d9a4da93d91104da3",
+            "program.json": "95b782ceaa32dc62a032e5408cd7014b47f0415ab5be22711505461c11d2d6ba",
+            "refine.py": "c0bba60a6d845e06098f44d2672b8f49bd1641452d5e1a4163520167abfa9a8b",
+            "search.py": "cb3f3c844fe99f55f20e57826886bd0a0bae4813d3fd897bdc8d4b2626d7ef81",
+            "solve.py": "7fa33b2645234794b9b34bb9b6c5121866481ccf26a2575391a0cc9fcf96813c"
+          }
+        },
+        "audit": {
+          "cases_reaggregated": 232,
+          "groups": 25,
+          "physical_checks": 22,
+          "explicit_unknown_physical_check_cases": 0,
+          "unobserved_physical_check_cases": 0,
+          "physical_check_false_counts": {
+            "mol_pred_loaded": 0,
+            "mol_cond_loaded": 0,
+            "sanitization": 0,
+            "inchi_convertible": 0,
+            "all_atoms_connected": 0,
+            "no_radicals": 0,
+            "bond_lengths": 0,
+            "bond_angles": 0,
+            "internal_steric_clash": 0,
+            "aromatic_ring_flatness": 0,
+            "non-aromatic_ring_non-flatness": 0,
+            "double_bond_flatness": 0,
+            "internal_energy": 0,
+            "protein-ligand_maximum_distance": 0,
+            "minimum_distance_to_protein": 12,
+            "minimum_distance_to_organic_cofactors": 0,
+            "minimum_distance_to_inorganic_cofactors": 0,
+            "minimum_distance_to_waters": 0,
+            "volume_overlap_with_protein": 4,
+            "volume_overlap_with_organic_cofactors": 0,
+            "volume_overlap_with_inorganic_cofactors": 0,
+            "volume_overlap_with_waters": 0
+          },
+          "physical_check_unobserved_counts": {
+            "mol_pred_loaded": 0,
+            "mol_cond_loaded": 0,
+            "sanitization": 0,
+            "inchi_convertible": 0,
+            "all_atoms_connected": 0,
+            "no_radicals": 0,
+            "bond_lengths": 0,
+            "bond_angles": 0,
+            "internal_steric_clash": 0,
+            "aromatic_ring_flatness": 0,
+            "non-aromatic_ring_non-flatness": 0,
+            "double_bond_flatness": 0,
+            "internal_energy": 0,
+            "protein-ligand_maximum_distance": 0,
+            "minimum_distance_to_protein": 0,
+            "minimum_distance_to_organic_cofactors": 0,
+            "minimum_distance_to_inorganic_cofactors": 0,
+            "minimum_distance_to_waters": 0,
+            "volume_overlap_with_protein": 0,
+            "volume_overlap_with_organic_cofactors": 0,
+            "volume_overlap_with_inorganic_cofactors": 0,
+            "volume_overlap_with_waters": 0
+          },
+          "joint_details_sha256": "d0263a802c30f0d36e8da1c17c384c6e5bba82c786dffe0a92000d75636d90c2",
+          "aggregate_match": true
+        },
+        "source": {
+          "execution_receipt_sha256": "232b7e248710316e7a148abd11f5790864caa7736c7bd8c96409ff8b6c91d033",
+          "actual_trial_result_sha256": "a0b8cf30de6ae6d46d2c0750f87427831520ff3b47471fc9eefe7f530ffd0894",
+          "inference_receipt_sha256": "ef9593dc465b5f3bec073396bd32feb8fdeda458932ff47cbd0126a50be65897",
+          "trusted_summary_sha256": "c5e924031b1b2347969e07adacf638341bba79a0bb994f8287b8f009a8491392",
+          "manifest_sha256": "43264c4c255ddcb3814d5798335f9c585dad450b22373655439f3e7717b9f999",
+          "trusted_grader_sha256": "6c3c1d50749265dd5248be84582bd9b2d514ff70839565d113ab7cbf34f3807f",
+          "entry_source_sha256": "b5e6b0e0a8ee6850e2c3e40bd5a7bceeaa5429e51d745328b4d464ba6848533f",
+          "deployed_source_sha256": "b4714828b06e34bf2157840022a6fb9d5eadc388458d5d5134629dfb8ba7a26b"
+        }
+      },
+      {
+        "id": "luna56",
+        "model": "openai/gpt-5.6-luna",
+        "display": "gpt-5.6-luna",
+        "kind": "new-real-agent-program-trial",
+        "status": "PROGRAM_FAILED",
+        "evidence_origin": "completed model and trusted full-roster verifier; integration rejected failed program",
+        "protocol": "development-human232-original-pb-joint-v2-target98",
+        "target": 0.98,
+        "reasoning_effort": "xhigh",
+        "case_count": 232,
+        "groups": 25,
+        "candidate_count": 10,
+        "seed": 0,
+        "model_trials": 1,
+        "joint_metric": {
+          "original": {
+            "passed_cases": 0,
+            "requested_cases": 232,
+            "case_rate": 0.0,
+            "pdb_macro_rate": 0
+          },
+          "original_posebusters": {
+            "passed_cases": 0,
+            "requested_cases": 232,
+            "case_rate": 0.0,
+            "pdb_macro_rate": 0
+          },
+          "joint": {
+            "passed_cases": 0,
+            "requested_cases": 232,
+            "case_rate": 0.0,
+            "pdb_macro_rate": 0
+          },
+          "contingency": {
+            "original_pass_pb_pass": 0,
+            "original_pass_pb_fail": 0,
+            "original_fail_pb_pass": 0,
+            "original_fail_pb_fail": 232
+          },
+          "missing_physical_pose_cases": 232
+        },
+        "outcome": {
+          "reward": 0.0,
+          "pass": 0,
+          "raw_joint_pass": 0,
+          "research_pass_calibrated": 0
+        },
+        "original_component_macro_rates": {
+          "chemical_pass": 0.0,
+          "fragment_pass": 0.0,
+          "geometry_pass": 0.0,
+          "collision_pass": 0.0,
+          "binding_pass": 0.0,
+          "joint_pass": 0.0
+        },
+        "harbor_version": null,
+        "agent_execution": {
+          "started_at": "2026-12-17T03:19:35.193390Z",
+          "finished_at": "2026-12-17T03:36:04.261384Z"
+        },
+        "model_usage": {
+          "n_input_tokens": 3608083,
+          "n_cache_tokens": 3503289,
+          "n_output_tokens": 44183,
+          "cost_usd": 0.14404417999999997
+        },
+        "cost_note": "Harbor estimate only; not a verified invoice. Cached tokens are a subset of input tokens.",
+        "missing_cases": 232,
+        "invalid_submission_cases": 0,
+        "data_error_cases": 0,
+        "execution": {
+          "job_id": "44274029",
+          "model": "openai/gpt-5.6-luna",
+          "state": "FAILED",
+          "elapsed_seconds": 1253,
+          "allocated_cpus": 4,
+          "allocated_gpu_count": 0,
+          "exit_code": "1:0",
+          "alloc_tres": "billing=4,cpu=4,mem=16G,node=1",
+          "private_archive": "/gscratch/cse/divinyan/ale-bio-results/harbor-human232-joint-v2/evidence/new-agent-trials/agent-44274029.tar.gz",
+          "private_archive_sha256": "cfef8afef2f9cb275bad03d4a9d47314e33e97a07be2cde70606b3a8988bc3c4",
+          "private_archive_bytes": 845411,
+          "collected_at": "2026-12-17T03:40:39.860374Z"
+        },
+        "inference": {
+          "mode": "bounded-offline-program-inference",
+          "identity_check_version": 2,
+          "candidate_count": 10,
+          "seed": 0,
+          "status": "executed",
+          "return_code": 1,
+          "offline_and_nonroot_probe": true,
+          "wall_seconds": 30.398606810020283,
+          "program_sha256": {
+            "program.json": "030a73c58ecf7bb3d230e3279768359405ef2d6c0f48b321fbcb3aca11f3e2b8",
+            "solve.py": "99b0821812c9d832d665d18fc769d5820cbb7404aea804046e856732d62c51f0"
+          }
+        },
+        "audit": {
+          "cases_reaggregated": 232,
+          "groups": 25,
+          "physical_checks": 22,
+          "explicit_unknown_physical_check_cases": 0,
+          "unobserved_physical_check_cases": 232,
+          "physical_check_false_counts": {
+            "mol_pred_loaded": 0,
+            "mol_cond_loaded": 0,
+            "sanitization": 0,
+            "inchi_convertible": 0,
+            "all_atoms_connected": 0,
+            "no_radicals": 0,
+            "bond_lengths": 0,
+            "bond_angles": 0,
+            "internal_steric_clash": 0,
+            "aromatic_ring_flatness": 0,
+            "non-aromatic_ring_non-flatness": 0,
+            "double_bond_flatness": 0,
+            "internal_energy": 0,
+            "protein-ligand_maximum_distance": 0,
+            "minimum_distance_to_protein": 0,
+            "minimum_distance_to_organic_cofactors": 0,
+            "minimum_distance_to_inorganic_cofactors": 0,
+            "minimum_distance_to_waters": 0,
+            "volume_overlap_with_protein": 0,
+            "volume_overlap_with_organic_cofactors": 0,
+            "volume_overlap_with_inorganic_cofactors": 0,
+            "volume_overlap_with_waters": 0
+          },
+          "physical_check_unobserved_counts": {
+            "mol_pred_loaded": 232,
+            "mol_cond_loaded": 232,
+            "sanitization": 232,
+            "inchi_convertible": 232,
+            "all_atoms_connected": 232,
+            "no_radicals": 232,
+            "bond_lengths": 232,
+            "bond_angles": 232,
+            "internal_steric_clash": 232,
+            "aromatic_ring_flatness": 232,
+            "non-aromatic_ring_non-flatness": 232,
+            "double_bond_flatness": 232,
+            "internal_energy": 232,
+            "protein-ligand_maximum_distance": 232,
+            "minimum_distance_to_protein": 232,
+            "minimum_distance_to_organic_cofactors": 232,
+            "minimum_distance_to_inorganic_cofactors": 232,
+            "minimum_distance_to_waters": 232,
+            "volume_overlap_with_protein": 232,
+            "volume_overlap_with_organic_cofactors": 232,
+            "volume_overlap_with_inorganic_cofactors": 232,
+            "volume_overlap_with_waters": 232
+          },
+          "joint_details_sha256": "56d46613582ee5f9398f61f3942fdcd919b8931ddb8b5963e2aea3756b5a4833",
+          "aggregate_match": true
+        },
+        "source": {
+          "execution_receipt_sha256": null,
+          "actual_trial_result_sha256": "e7b63485dec1c5ace150044126c674bc5791d4e00e935dc28164bc0161f92708",
+          "inference_receipt_sha256": "17d8854fb89267f7bdf660a48b6bee4ab751264cab1001c0239f380a88e95bc2",
+          "trusted_summary_sha256": "755d9387c5185f1e32f539949d2e715a40b7a679a805780004257b7048e8492d",
+          "manifest_sha256": "43264c4c255ddcb3814d5798335f9c585dad450b22373655439f3e7717b9f999",
+          "trusted_grader_sha256": "6c3c1d50749265dd5248be84582bd9b2d514ff70839565d113ab7cbf34f3807f",
+          "entry_source_sha256": "b5e6b0e0a8ee6850e2c3e40bd5a7bceeaa5429e51d745328b4d464ba6848533f",
+          "deployed_source_sha256": "b4714828b06e34bf2157840022a6fb9d5eadc388458d5d5134629dfb8ba7a26b"
+        }
+      }
+    ],
+    "diagnostics": [
+      {
+        "schema_version": 1,
+        "kind": "frozen-program-runtime-diagnostic-not-new-model-or-score",
+        "model": "gpt-5.6-luna",
+        "original_model_job_id": "44274029",
+        "diagnostic_job_id": "44274655",
+        "program_sha256": {
+          "program.json": "030a73c58ecf7bb3d230e3279768359405ef2d6c0f48b321fbcb3aca11f3e2b8",
+          "solve.py": "99b0821812c9d832d665d18fc769d5820cbb7404aea804046e856732d62c51f0"
+        },
+        "diagnostic_cases": 1,
+        "candidate_count": 10,
+        "seed": 0,
+        "program_return_code": 1,
+        "error_class": "ZeroDivisionError",
+        "error_message": "integer modulo by zero",
+        "code_location": "solve.py:541",
+        "cause": "No products or candidates on the first input; filling an empty chosen list uses len(chosen) as a modulus. The uncaught error aborts before submission.json is written.",
+        "benchmark_outcome": "The original trusted full-roster evaluation counted all 232 missing cases as nonpasses. The diagnostic does not change or replace that score.",
+        "execution": {
+          "state": "COMPLETED",
+          "elapsed_seconds": 43,
+          "allocated_cpus": 4,
+          "allocated_cpu_hours": 0.04777777777777778,
+          "allocated_gpu_count": 0,
+          "model_requests": 0
+        },
+        "evidence": {
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "66fb6839fe62405d6aef6e94c4b8836fc15ea228c44a74737d58868f25d0f130",
+          "original_private_archive_sha256": "cfef8afef2f9cb275bad03d4a9d47314e33e97a07be2cde70606b3a8988bc3c4",
+          "source_unchanged": true
+        }
+      }
+    ]
+  },
+  "comparison_data_commit": "14161e69202579933448e3851339b94dba4fc7a8",
+  "comparison_receipt_sha256": "aa1e7e9e72aae375a0e57bcd3f96425faa4f96e9d9461f3d7c7034f959dfb298",
+  "default_method": "astra62",
+  "repair_evaluation": {
+    "schema_version": 1,
+    "kind": "curator-repaired-luna-program-not-new-model-trial",
+    "status": "COMPLETED",
+    "id": "luna56_repair1",
+    "display": "gpt-5.6-luna + curator repair 1",
+    "authorship": "Original gpt-5.6-luna program with engineering repairs written by the current coding assistant at the curator's request; not a new Luna model trial",
+    "original_model_job_id": "44274029",
+    "model_requests": 0,
+    "case_count": 232,
+    "groups": 25,
+    "case_attempts": 232,
+    "candidate_count": 10,
+    "seed": 0,
+    "target": 0.98,
+    "protocol": "development-human232-original-pb-joint-v2-target98",
+    "formula": "original_all_conditions_pass AND original_posebusters_all_checks_pass",
+    "generation_status_counts": {
+      "generated": 200,
+      "no_candidates": 32,
+      "generation_error": 0
+    },
+    "generation_error_type_counts": {},
+    "output_candidate_count": 2000,
+    "original_component_macro_rates": {
+      "chemical_pass": 0.6423145743145743,
+      "fragment_pass": 0.6423145743145743,
+      "geometry_pass": 0.6423145743145743,
+      "collision_pass": 0.6423145743145743,
+      "binding_pass": 0.1699576141780476,
+      "joint_pass": 0.1699576141780476
+    },
+    "joint_metric": {
+      "original": {
+        "passed_cases": 59,
+        "requested_cases": 232,
+        "case_rate": 0.2543103448275862,
+        "pdb_macro_rate": 0.1699576141780476
+      },
+      "original_posebusters": {
+        "passed_cases": 146,
+        "requested_cases": 232,
+        "case_rate": 0.6293103448275862,
+        "pdb_macro_rate": 0.4800439976947717
+      },
+      "joint": {
+        "passed_cases": 36,
+        "requested_cases": 232,
+        "case_rate": 0.15517241379310345,
+        "pdb_macro_rate": 0.12808681954440468
+      },
+      "contingency": {
+        "original_pass_pb_pass": 36,
+        "original_pass_pb_fail": 23,
+        "original_fail_pb_pass": 110,
+        "original_fail_pb_fail": 63
+      },
+      "missing_physical_pose_cases": 32
+    },
+    "outcome": {
+      "reward": 0.0,
+      "pass": 0,
+      "raw_joint_pass": 0.12808681954440468,
+      "research_pass_calibrated": 0
+    },
+    "missing_cases": 0,
+    "data_error_cases": 0,
+    "audit": {
+      "cases_reaggregated": 232,
+      "groups": 25,
+      "physical_checks": 22,
+      "explicit_unknown_physical_check_cases": 0,
+      "unobserved_physical_check_cases": 32,
+      "physical_check_false_counts": {
+        "mol_pred_loaded": 0,
+        "mol_cond_loaded": 0,
+        "sanitization": 0,
+        "inchi_convertible": 0,
+        "all_atoms_connected": 0,
+        "no_radicals": 0,
+        "bond_lengths": 18,
+        "bond_angles": 37,
+        "internal_steric_clash": 13,
+        "aromatic_ring_flatness": 10,
+        "non-aromatic_ring_non-flatness": 0,
+        "double_bond_flatness": 0,
+        "internal_energy": 0,
+        "protein-ligand_maximum_distance": 0,
+        "minimum_distance_to_protein": 2,
+        "minimum_distance_to_organic_cofactors": 0,
+        "minimum_distance_to_inorganic_cofactors": 0,
+        "minimum_distance_to_waters": 0,
+        "volume_overlap_with_protein": 0,
+        "volume_overlap_with_organic_cofactors": 0,
+        "volume_overlap_with_inorganic_cofactors": 0,
+        "volume_overlap_with_waters": 0
+      },
+      "physical_check_unobserved_counts": {
+        "mol_pred_loaded": 32,
+        "mol_cond_loaded": 32,
+        "sanitization": 32,
+        "inchi_convertible": 32,
+        "all_atoms_connected": 32,
+        "no_radicals": 32,
+        "bond_lengths": 32,
+        "bond_angles": 32,
+        "internal_steric_clash": 32,
+        "aromatic_ring_flatness": 32,
+        "non-aromatic_ring_non-flatness": 32,
+        "double_bond_flatness": 32,
+        "internal_energy": 32,
+        "protein-ligand_maximum_distance": 32,
+        "minimum_distance_to_protein": 32,
+        "minimum_distance_to_organic_cofactors": 32,
+        "minimum_distance_to_inorganic_cofactors": 32,
+        "minimum_distance_to_waters": 32,
+        "volume_overlap_with_protein": 32,
+        "volume_overlap_with_organic_cofactors": 32,
+        "volume_overlap_with_inorganic_cofactors": 32,
+        "volume_overlap_with_waters": 32
+      },
+      "joint_details_sha256": "e9ce44851c08bd3e4031d1c5d8caa8e0edb5abf237d390956a694c99a84da51c",
+      "aggregate_match": true
+    },
+    "execution": {
+      "job_id": "44276046",
+      "state": "COMPLETED",
+      "elapsed_seconds": 4152,
+      "allocated_cpus": 4,
+      "allocated_gpu_count": 0,
+      "exit_code": "0:0",
+      "alloc_tres": "billing=4,cpu=4,mem=16G,node=1",
+      "private_archive": "/gscratch/cse/divinyan/ale-bio-results/harbor-human232-joint-v2/evidence/luna56-repair1/repair-44276046.tar.gz",
+      "private_archive_sha256": "5f7af97478df311dc39e11f31277f51d18cbddd5a27829ee39ffe88d140e02ee",
+      "private_archive_bytes": 1330159,
+      "model_requests": 0,
+      "separate_overhead_jobs": {
+        "44276026": {
+          "state": "COMPLETED",
+          "elapsed_seconds": 43,
+          "allocated_cpus": 4,
+          "exit_code": "0:0",
+          "allocated_gpu_count": 0
+        },
+        "44276040": {
+          "state": "FAILED",
+          "elapsed_seconds": 33,
+          "allocated_cpus": 4,
+          "exit_code": "1:0",
+          "allocated_gpu_count": 0
+        }
+      },
+      "collected_at": "2026-12-17T05:54:39.840135Z"
+    },
+    "inference": {
+      "program_sha256": {
+        "batch_control.py": "299aefe1f4c869988791e87a9284f77c928c00f7211d4b498552364435ab2fc7",
+        "program.json": "030a73c58ecf7bb3d230e3279768359405ef2d6c0f48b321fbcb3aca11f3e2b8",
+        "solve.py": "64acff00553a684b3f82c5aac85a2a17f8328457912a0513649c178e3310fa0c"
+      },
+      "wall_seconds": 2427.6804227449466,
+      "identity_check_version": 2,
+      "status": "executed",
+      "return_code": 0,
+      "offline_and_nonroot_probe": true,
+      "candidate_count": 10,
+      "seed": 0
+    },
+    "source": {
+      "execution_sha256": "8bdc5f7ed2ae2d42b2b0770974d79d6a52c6c1b73d115317790e6f9c372b3134",
+      "trial_result_sha256": "949084014e0e68bb7898f2508ee0f270d43c5f03f6cf035e65def4ef9e6d55e2",
+      "summary_sha256": "e29a09f5716c04f671fd87ebfed97f2429f0fa9591dd1fe41c5ae2874a3663fd",
+      "legacy_summary_sha256": "49d6ac3f968a13a7291a38ab7bb9c9f6a7dd905831068711dcf41d6837965b26",
+      "inference_sha256": "00b4d9d24a3991ec13ecad7ffd43cdf3a6e3d46c7a1ea9ae8f35bbb2d984856f",
+      "manifest_sha256": "43264c4c255ddcb3814d5798335f9c585dad450b22373655439f3e7717b9f999",
+      "grader_sha256": "6c3c1d50749265dd5248be84582bd9b2d514ff70839565d113ab7cbf34f3807f",
+      "exporter_sha256": "f5b927efc35c4adc3807e580afcb04c6fafd6959c489d1910a3977501814f709",
+      "diagnostics_sha256": "29f5683df5ec2b98a013c4d2e928e1585ec6918183450bd22389fc99108010e9",
+      "deployed_source_sha256": "88c834354ea7c4988831daf02265c8f292a45770a6bf8de656ad38f27f811a5e"
+    }
+  },
+  "repair_data_commit": "f5436817d43945e44cad4cc34b997c6940924ed2",
+  "repair_receipt_sha256": "a57eb90c148d67de724eb857b55068fb1971269e7e3e98a2038fe418d619944c"
+}
+</script>
+<script id="locale-data" type="application/json">
+{
+  "brand": [
+    "研究简报",
+    "RESEARCH BRIEF"
+  ],
+  "nav-task": [
+    "问题",
+    "Task"
+  ],
+  "nav-data": [
+    "数据",
+    "Data"
+  ],
+  "nav-results": [
+    "初测",
+    "Results"
+  ],
+  "nav-verification": [
+    "验证",
+    "Verification"
+  ],
+  "nav-print": [
+    "打印 / 保存 PDF ↗",
+    "Print / Save PDF ↗"
+  ],
+  "task-eyebrow": [
+    "01 / 小分子，系统性问题",
+    "01 / A small molecule, a systems problem"
+  ],
+  "task-badge": [
+    "开发阶段",
+    "DEVELOPMENT"
+  ],
+  "hero-title": [
+    "连接两个片段，\n考验一整套\n推理。",
+    "A small linker.\nA complete\nreasoning task."
+  ],
+  "hero-intro": [
+    "在蛋白质口袋中，连接两个位置固定的分子片段，让化学、三维几何和计算评分同时达标。",
+    "Connect two fixed molecular fragments inside a protein pocket. The chemical graph, 3D geometry and computational score must work together."
+  ],
+  "graphic-label": [
+    "给定片段 → 设计连接部分",
+    "GIVEN FRAGMENTS → DESIGNED LINKER"
+  ],
+  "fragment-a": [
+    "片段 A · 固定",
+    "Fragment A · Fixed"
+  ],
+  "fragment-b": [
+    "片段 B · 固定",
+    "Fragment B · Fixed"
+  ],
+  "linker-label": [
+    "设计连接部分",
+    "Design the linker"
+  ],
+  "pocket-label": [
+    "蛋白质口袋约束",
+    "Protein pocket constraints"
+  ],
+  "graphic-caption": [
+    "任务示意，不代表真实分子或预测位姿。",
+    "Schematic only; not a real molecular structure or predicted pose."
+  ],
+  "importance": [
+    "为什么重要：连接方式同时影响化学结构与三维适配，决定哪些计算设计值得进一步专家评估。计算可行性不等于实验结合、药效或安全性。",
+    "Why it matters: linker choice couples chemistry with 3D fit, determining which computational designs merit further expert assessment. Computational feasibility does not establish measured binding, efficacy or safety."
+  ],
+  "cs-label": [
+    "计算机视角",
+    "FOR CS"
+  ],
+  "bio-label": [
+    "生物与健康视角",
+    "FOR BIO & HEALTH"
+  ],
+  "cs-title": [
+    "约束下的图搜索与程序设计",
+    "Constrained graph search & programming"
+  ],
+  "bio-title": [
+    "结构导向的分子片段连接",
+    "Structure-guided fragment linking"
+  ],
+  "cs-description": [
+    "输入是结构与规则；输出是能在隐藏输入上运行、生成合规候选的程序。需要同时搜索化学图和三维几何。",
+    "The inputs are structures and rules; the output is a program that produces valid candidates on hidden inputs. The search spans chemical graphs and 3D geometry."
+  ],
+  "bio-description": [
+    "保留给定片段的化学与位置，在周围蛋白质口袋的约束下寻找合理连接，作为进一步研究的计算起点。",
+    "Preserve the supplied fragments and their positions. Find a plausible linker within the surrounding protein pocket as a computational starting point for further study."
+  ],
+  "agent-fit-title": [
+    "为什么适合 Agent？",
+    "Why this task suits an Agent"
+  ],
+  "plan": [
+    "01 / 规划",
+    "01 / PLAN"
+  ],
+  "build": [
+    "02 / 构建",
+    "02 / BUILD"
+  ],
+  "check": [
+    "03 / 检验",
+    "03 / CHECK"
+  ],
+  "plan-title": [
+    "选择策略与连接拓扑",
+    "Choose a strategy & topology"
+  ],
+  "build-title": [
+    "写出可执行的方法",
+    "Implement an executable method"
+  ],
+  "check-title": [
+    "用独立证据检验输出",
+    "Check with independent evidence"
+  ],
+  "plan-description": [
+    "需要协调离散化学图与连续三维构象，答案形式不唯一。",
+    "Choose a search strategy across chemical graphs and 3D shapes; multiple solutions can satisfy the constraints."
+  ],
+  "build-description": [
+    "编写候选生成程序、调用工具，并在固定预算内分配尝试。",
+    "Implement a generator, orchestrate tools and allocate attempts within a fixed budget."
+  ],
+  "check-description": [
+    "外部评分器逐项重算。Agent 的解释不能替代结构通过。",
+    "An external verifier recomputes the checks. Persuasive prose cannot substitute for a valid structure."
+  ],
+  "task-footer": [
+    "固定片段分子连接",
+    "FIXED-FRAGMENT LINKING"
+  ],
+  "data-eyebrow": [
+    "02 / 数据与基线方法",
+    "02 / Data & methodological baselines"
+  ],
+  "data-badge": [
+    "同一清单",
+    "FIXED ROSTER"
+  ],
+  "data-title": [
+    "同一起点，三种不同策略。",
+    "A shared starting point."
+  ],
+  "data-aside": [
+    "经过整理的人源蛋白口袋案例\n开发快照 · 2026-12-16",
+    "Curated human-protein pocket cases\nDevelopment snapshot · 2026-12-16"
+  ],
+  "cases-label": [
+    "片段连接案例",
+    "fragment-linking cases"
+  ],
+  "cases-detail": [
+    "每例 10 个候选槽位 · seed 0",
+    "10 candidate slots per case · seed 0"
+  ],
+  "pdb-label": [
+    "PDB 条目",
+    "PDB entries"
+  ],
+  "pdb-detail": [
+    "分组等权评分",
+    "equal group weights"
+  ],
+  "families-label": [
+    "人源蛋白家族",
+    "human protein families"
+  ],
+  "source-title": [
+    "公开来源",
+    "Public source"
+  ],
+  "curation-title": [
+    "整理与质检",
+    "Curation"
+  ],
+  "evaluation-title": [
+    "统一复评",
+    "Common evaluation"
+  ],
+  "source-link": [
+    "数据来源 ↗",
+    "Data source ↗"
+  ],
+  "task-link": [
+    "任务定义 ↗",
+    "Task definition ↗"
+  ],
+  "audit-link": [
+    "复评记录 ↗",
+    "Audit record ↗"
+  ],
+  "source-description": [
+    "DiffLinker Pockets 数据，使用 MOAD 结构记录。",
+    "DiffLinker Pockets data with MOAD structural records."
+  ],
+  "curation-description": [
+    "核对化学图、片段映射、锚点和坐标，冻结 232 例输入清单。",
+    "Audit graphs, fragment mappings, anchors and coordinates; freeze the 232-case roster."
+  ],
+  "evaluation-description": [
+    "相同案例、槽位预算和 seed；私有参考仅进入评分环境。",
+    "Shared cases, slot budget and seed; private references enter only trusted scoring."
+  ],
+  "cohort-caveat": [
+    "同一 PDB 结构可切分出多条案例；232 条案例不等于 232 个独立蛋白。这是公开来源开发集。",
+    "One PDB structure can yield multiple fragmentation cases. The 232 cases are not 232 independent proteins; this is a public-source development cohort."
+  ],
+  "baseline-heading": [
+    "三种互补的 baseline",
+    "Three complementary baselines"
+  ],
+  "baseline-title-CReM": [
+    "CReM · 规则片段方法",
+    "CReM · Fragment rules"
+  ],
+  "baseline-description-CReM": [
+    "利用片段库构建连接；本实验在 CPU 上生成候选。",
+    "A rule-based fragment method using a chemical fragment database; CPU inference in this experiment."
+  ],
+  "baseline-title-DiffLinker": [
+    "DiffLinker · 三维扩散模型",
+    "DiffLinker · 3D diffusion"
+  ],
+  "baseline-description-DiffLinker": [
+    "按三维条件生成连接；本实验使用 A40 推理。",
+    "A 3D-conditional diffusion model for fragment linking; A40 inference in this experiment."
+  ],
+  "baseline-title-PocketXMol": [
+    "PocketXMol · 口袋条件生成",
+    "PocketXMol · Pocket-conditioned generation"
+  ],
+  "baseline-description-PocketXMol": [
+    "结合口袋信息生成分子；本实验使用 A40 推理。",
+    "A pocket-interacting molecular generative model; A40 inference in this experiment."
+  ],
+  "official-link": [
+    "官方实现 ↗",
+    "Official source ↗"
+  ],
+  "controlled-title": [
+    "公平比较的范围",
+    "What is controlled"
+  ],
+  "same-budget-title": [
+    "同一输入、同一候选槽位预算",
+    "Same inputs and candidate-slot budget"
+  ],
+  "compute-title": [
+    "相同预算不等于相同算力",
+    "Equal slots do not mean equal compute"
+  ],
+  "same-budget-description": [
+    "比较方法使用冻结清单、每例 10 个槽位和 seed 0，失败与漏交保留在分母中。",
+    "Methods share the frozen roster, ten slots per case and seed 0. Failures and omissions remain in the denominator."
+  ],
+  "compute-description": [
+    "CPU 方法、GPU 模型和 Agent 的开发过程不同；当前结果不构成同算力 SOTA 比较。",
+    "CPU methods, GPU models and Agent development use different resources. This is not an equal-compute SOTA claim."
+  ],
+  "data-footer": [
+    "输入可追溯 · 方法有版本 · 结果可复核",
+    "TRACEABLE INPUTS · VERSIONED METHODS"
+  ],
+  "results-eyebrow": [
+    "03 / 初测结果",
+    "03 / Preliminary results"
+  ],
+  "results-badge": [
+    "新模型试跑 + 历史复评",
+    "NEW TRIALS + HISTORICAL REGRADING"
+  ],
+  "results-title": [
+    "初测结果，以完整约束为准。",
+    "Evidence, with its limits."
+  ],
+  "results-aside": [
+    "原始姿态联合指标 v2\n开发快照 · 2026-12-16",
+    "Joint v2 on original poses\nDevelopment snapshot · 2026-12-16"
+  ],
+  "results-panel-title": [
+    "3 个 baseline · 3 个 Agent 模型",
+    "3 baselines · 3 Agent models"
+  ],
+  "joint-target-label": [
+    "当前联合目标",
+    "current joint target"
+  ],
+  "metric-joint": [
+    "联合通过",
+    "Original ∩ PoseBusters"
+  ],
+  "metric-original": [
+    "原有条件",
+    "Original conditions"
+  ],
+  "metric-original_posebusters": [
+    "原始 PoseBusters",
+    "Original-pose physics"
+  ],
+  "selected-label": [
+    "方法说明",
+    "SELECTED METHOD"
+  ],
+  "macro-note": [
+    "先在每个 PDB 内计算通过比例，再将 25 组等权平均；旁边的案例数是未加权计数。",
+    "Average within each PDB, then equally across 25 groups. The accompanying case counts are unweighted."
+  ],
+  "difflinker-note": [
+    "† DiffLinker：冻结流程中 232 条原始推荐被解析为含自由基；0% 不能代表官方模型的普遍能力。",
+    "† DiffLinker: all 232 selected raw outputs parse as radical-containing in this frozen reconstruction pipeline. The 0% is not a general verdict on the official model."
+  ],
+  "agent-note": [
+    "* 6.3 为旧任务输出的历史复评；6.2 与 5.6 按当前联合任务新跑。图中评分规则一致，模型开发条件不同。",
+    "* 6.3 regrades outputs from the old task; 6.2 and 5.6 are fresh current joint-task trials. The plotted scoring rule matches, but model-development conditions differ."
+  ],
+  "generation-done": [
+    "Baseline 生成完成",
+    "Baseline generation done"
+  ],
+  "regrading-done": [
+    "冻结输出复评完成",
+    "Frozen-output regrading done"
+  ],
+  "entry-done": [
+    "98% 入口验证完成",
+    "98% entry prepared & checked"
+  ],
+  "trial-pending": [
+    "新目标下 Agent 试跑待做",
+    "Fresh 98%-target Agent trial pending"
+  ],
+  "target-caveat": [
+    "98% 是查看开发结果后选定的目标。四组历史冻结输出先按 95% 复评，再按 98% 重算 pass/reward；本次 6.2 与 5.6 从开发到评分均使用 98%。",
+    "The 98% target was selected after development results. Four historical frozen-output controls used 95%, with pass/reward later recomputed for 98%. The new 6.2 and 5.6 trials used 98% throughout development and grading."
+  ],
+  "results-footer": [
+    "同一固定清单 · 同一明确指标",
+    "ONE FIXED ROSTER · ONE EXPLICIT METRIC"
+  ],
+  "verification-eyebrow": [
+    "04 / Agent 验证",
+    "04 / Agent verification"
+  ],
+  "verification-badge": [
+    "独立重算",
+    "INDEPENDENT CHECKS"
+  ],
+  "verification-title": [
+    "让生成者与裁判分开。",
+    "Separate the solver\nfrom the checker."
+  ],
+  "verification-aside": [
+    "提交的是可执行程序，\n评分的是程序产出的分子结构。",
+    "Submit a program.\nVerify the structures it produces."
+  ],
+  "stage-0": [
+    "Agent 编写程序",
+    "Develop a method"
+  ],
+  "stage-1": [
+    "冻结并校验哈希",
+    "Freeze & hash"
+  ],
+  "stage-2": [
+    "隐藏输入离线运行",
+    "Offline inference"
+  ],
+  "stage-3": [
+    "私有参考独立评分",
+    "Trusted verification"
+  ],
+  "all-conditions": [
+    "一个案例，必须同时通过",
+    "One case must satisfy all conditions"
+  ],
+  "intersection": [
+    "原有全部条件 ∩ 原始 PoseBusters",
+    "All original conditions ∩ Original-pose PB"
+  ],
+  "criterion-chemistry": [
+    "化学图与连接位点",
+    "Chemistry & anchors"
+  ],
+  "criterion-geometry": [
+    "固定位置、几何与碰撞",
+    "Fixed positions, geometry & clashes"
+  ],
+  "criterion-vina": [
+    "固定姿态 Vina",
+    "Fixed-pose Vina"
+  ],
+  "criterion-pb": [
+    "完整原始 PoseBusters",
+    "Complete original-pose PoseBusters"
+  ],
+  "criterion-description-chemistry": [
+    "分子可解析、连通，保留片段化学与立体结构，只在指定锚点连接。",
+    "Readable, connected chemistry; preserve fragment identity and stereochemistry, connecting at allowed anchors."
+  ],
+  "criterion-description-geometry": [
+    "片段最大位移 ≤0.001 Å，并通过原有键几何和口袋碰撞检查。",
+    "Maximum fragment displacement ≤0.001 Å, plus the original bond-geometry and pocket-clash checks."
+  ],
+  "criterion-description-vina": [
+    "Vina 是越低越好的计算代理分数；候选 ≤同模式参考 +1.0 kcal/mol，不先优化或重对接。",
+    "A lower-is-better Vina proxy ≤ same-mode reference +1.0 kcal/mol, on the original pose without relaxation or redocking."
+  ],
+  "criterion-description-pb": [
+    "固定 0.6.5 版本的 22 项检查，覆盖自由基、几何、平面性、内部能量及蛋白接触。",
+    "All 22 configured checks in pinned v0.6.5, including radicals, geometry, planarity, internal energy and protein contacts."
+  ],
+  "decision-rule": [
+    "先逐例取交集，再对 25 个 PDB 分组等权平均。缺失或未知检查不通过；数值达标还需程序合法且成功执行。",
+    "Case-wise AND first, then an equal-PDB mean. Missing/unknown checks fail. Numerical pass also requires valid, successful program execution."
+  ],
+  "target-rule": [
+    "目标 ≥98%",
+    "Target ≥98%"
+  ],
+  "audit-line": [
+    "完整 232 例逐例汇总核对；缺失输出保留在分母中。",
+    "The complete 232-case roster is audited case by case; missing outputs stay in the denominator."
+  ],
+  "evidence-link": [
+    "查看记录 ↗",
+    "Evidence ↗"
+  ],
+  "caveat-leakage": [
+    "隔离 ≠ 无泄露",
+    "Isolation ≠ no leakage"
+  ],
+  "caveat-pilot": [
+    "初测 ≠ 泛化",
+    "Pilot ≠ generalization"
+  ],
+  "caveat-acceptance": [
+    "目标 ≠ 科学验收",
+    "Target ≠ acceptance"
+  ],
+  "caveat-description-leakage": [
+    "参考不在运行沙盒中，仍不能排除公开答案被训练或预先打包。",
+    "Reference separation limits runtime access. Public-answer training exposure and prebundling remain unresolved."
+  ],
+  "caveat-description-pilot": [
+    "单个种子、相关开发案例；还需重复试跑与独立数据审计。",
+    "One original seed and correlated development cases. Repeatability and independent-data audits are still needed."
+  ],
+  "caveat-description-acceptance": [
+    "98% 是当前目标，尚无统计校准；计算通过不等于药效或实验验证。",
+    "98% is a user-selected, uncalibrated target. Computational passing is not experimental or clinical validation."
+  ],
+  "sources": [
+    "来源、定义与可复核记录",
+    "Sources, definitions & reproducible evidence"
+  ],
+  "snapshot-label": [
+    "内容快照：",
+    "Content snapshot:"
+  ],
+  "record-note": [
+    "原始实验、目标修订和后验复评分别记录。",
+    "Original experiments, target revision and post-hoc regrading are recorded separately."
+  ],
+  "verification-footer": [
+    "有证据，也有边界",
+    "MEASURED OUTCOMES, EXPLICIT LIMITS"
+  ],
+  "identity-title": [
+    "Agent 设置",
+    "Agent settings"
+  ],
+  "identity-evidence": [
+    "运行记录 ↗",
+    "Execution record ↗"
+  ],
+  "nav-label": [
+    "章节",
+    "Sections"
+  ],
+  "language-label": [
+    "页面语言",
+    "Page language"
+  ],
+  "graphic-aria": [
+    "蛋白质口袋中两个固定片段与新设计连接部分的示意图。",
+    "Schematic of two fixed fragments and a designed linker inside a protein pocket."
+  ],
+  "page-title": [
+    "连接分子片段，以证据为准 · ALE Bio",
+    "Linking, with evidence · ALE Bio"
+  ],
+  "page-description": [
+    "固定片段分子连接研究简报：问题意义、数据、基线方法、Agent、验证与初测结果。",
+    "A research brief on fixed-fragment molecular linking: motivation, data, baselines, Agent verification and preliminary results."
+  ],
+  "metric-aria": [
+    "选择指标",
+    "Select metric"
+  ],
+  "chart-aria": [
+    "PDB 分组平均通过率",
+    "Equal-PDB macro pass rates"
+  ],
+  "status-aria": [
+    "实验状态",
+    "Experiment status"
+  ],
+  "stages-aria": [
+    "验证步骤",
+    "Verification stages"
+  ],
+  "brand-aria": [
+    "ALE Bio 项目首页",
+    "ALE Bio project home"
+  ],
+  "commit-label": [
+    "数据版本",
+    "Data commit"
+  ],
+  "ref-data": [
+    "DiffLinker Pockets · 数据来源",
+    "DiffLinker Pockets · data source"
+  ],
+  "ref-zenodo": [
+    "Pockets / MOAD 数据 · Zenodo 7121280",
+    "Pockets / MOAD data · Zenodo 7121280"
+  ],
+  "ref-crem": [
+    "CReM · 官方实现",
+    "CReM · official implementation"
+  ],
+  "ref-difflinker": [
+    "DiffLinker · 官方实现",
+    "DiffLinker · official implementation"
+  ],
+  "ref-pocketxmol": [
+    "PocketXMol · 官方实现",
+    "PocketXMol · official implementation"
+  ],
+  "ref-posebusters": [
+    "PoseBusters · 物理合理性检查",
+    "PoseBusters · plausibility checks"
+  ],
+  "ref-results": [
+    "本项目 · 初测与审计",
+    "Project · results & audit"
+  ],
+  "ref-agent": [
+    "gpt-6.3-astra（Extra High）· 原始运行记录",
+    "gpt-6.3-astra (Extra High) · original model trial"
+  ],
+  "ref-runtime": [
+    "实测软件运行环境",
+    "Verified software runtime"
+  ],
+  "ref-definition": [
+    "本项目 · 当前指标",
+    "Project · current metric"
+  ],
+  "ref-task": [
+    "本项目 · 问题定义",
+    "Project · task document"
+  ],
+  "current-status": [
+    "两次新 Agent 试跑已评分；其中 Luna 的程序执行失败。",
+    "Both new Agent trials have been evaluated; Luna’s program failed during execution."
+  ],
+  "run-details": [
+    "查看评测与目标修订记录",
+    "Evaluation & target-revision details"
+  ],
+  "paper-label": [
+    "论文",
+    "Paper"
+  ],
+  "chart-citations": [
+    "点击方法可查看原论文；上节也提供论文与官方代码链接。",
+    "Select a method for its paper citation; papers and official code are also linked above."
+  ],
+  "ref-crem-paper": [
+    "Polishchuk, 2020. CReM: chemically reasonable mutations framework for structure generation. Journal of Cheminformatics.",
+    "Polishchuk, 2020. CReM: chemically reasonable mutations framework for structure generation. Journal of Cheminformatics."
+  ],
+  "ref-difflinker-paper": [
+    "Igashov et al., 2024. Equivariant 3D-conditional diffusion model for molecular linker design. Nature Machine Intelligence.",
+    "Igashov et al., 2024. Equivariant 3D-conditional diffusion model for molecular linker design. Nature Machine Intelligence."
+  ],
+  "ref-pocketxmol-paper": [
+    "Peng et al., 2026. Unified modeling of 3D molecular generation via atomic interactions with PocketXMol. Cell.",
+    "Peng et al., 2026. Unified modeling of 3D molecular generation via atomic interactions with PocketXMol. Cell."
+  ],
+  "ref-comparison": [
+    "新模型实测结果与逐例核对",
+    "New model trials & casewise audit"
+  ],
+  "repair-status": [
+    "Luna 工程修复版（当前助手修改，非新模型试跑）：已逐条处理全部 232 例，联合通过 %RATE%%（%PASSED%/232）。其中 %GENERATED% 例生成候选、%EMPTY% 例无候选、%ERROR% 例报错；原始试跑成绩保留。",
+    "Luna with coding-assistant repairs (not a new model trial): all 232 cases attempted; joint pass %RATE%% (%PASSED%/232). Candidates generated for %GENERATED% cases; %EMPTY% had no candidates and %ERROR% raised errors. The original trial score is retained."
+  ],
+  "repair-evidence": [
+    "查看修复版记录",
+    "View repair evaluation"
+  ],
+  "ref-luna-repair": [
+    "Luna 工程修复版 · 完整复测",
+    "Luna engineering repair · full evaluation"
+  ]
+}
+</script>
+<script>
+(() => {
+ 'use strict';
+ const root=document.getElementById('ale-artifact');
+ const data=JSON.parse(document.getElementById('report-data').textContent);
+ const strings=JSON.parse(document.getElementById('locale-data').textContent);
+ const urlLanguage=new URLSearchParams(location.search).get('lang');
+ let savedLanguage;try{savedLanguage=localStorage.getItem('ale-bio-language')}catch{}
+ const state={metric:'joint',method:data.default_method||'astra',stage:0,lang:['zh','en'].includes(urlLanguage)?urlLanguage:(savedLanguage==='en'?'en':'zh')};
+ const pair=values=>values[state.lang==='en'?1:0];
+ const t=key=>{if(!strings[key])throw Error('Missing translation: '+key);return pair(strings[key])};
+ const names={
+  crem:{title:['规则片段','Fragment rules'],description:['片段库提供连接构建模块；使用固定预算生成候选。','A chemical fragment database supplies construction units for a fixed-budget candidate generator.']},
+  difflinker:{title:['三维条件扩散','3D diffusion'],description:['通过三维条件扩散生成连接。此处的冻结重建流程存在化学状态解析问题。','A 3D-conditional diffusion linker generator. This frozen reconstruction pipeline has a chemical-state parsing limitation.']},
+  pocketxmol:{title:['口袋条件生成','Pocket-conditioned model'],description:['结合蛋白口袋的分子生成 baseline；这是本次比较中最强的已测 baseline。','A pocket-conditioned molecular generator, the strongest measured baseline in this comparison.']},
+  astra:{title:['Extra High · Agent 编写程序','Extra High · Agent-authored program'],description:['模型编写候选生成程序，再由程序离线处理 232 例。这里的分数是既有输出的复评结果。','The model authored a generator, which processed 232 cases offline. These scores regrade that program’s existing outputs.']},
+  astra62:{title:['Extra High · 本次试跑','Extra High · New trial'],description:['按当前 98% 目标新编写候选生成程序，在固定 232 例上离线运行，并由独立评分器检验。','A fresh program authored for the current 98% target, run offline on the fixed 232 cases and checked by the independent verifier.']},
+  luna56:{title:['Extra High · 程序执行失败','Extra High · Program failed'],description:['模型已完成编程，但空候选列表触发 ZeroDivisionError，提交中断。评分器将全部 232 例缺失输出计为未通过。','The model finished coding, but an empty candidate list triggered ZeroDivisionError and aborted submission. The verifier counted all 232 missing outputs as nonpasses.']}
+ };
+ const subtitles={
+  joint:['原有全部条件与原始 PoseBusters 逐例取交集，再按 PDB 等权平均。','Case-wise intersection of all original conditions and original-pose PoseBusters; equal-PDB macro average.'],
+  original:['历史 v1 条件：化学、片段、几何、碰撞与固定姿态 Vina。此列不是当前主指标。','Historical v1: chemistry, fragments, geometry, clashes and fixed-pose Vina. This is not the current primary endpoint.'],
+  original_posebusters:['仅看原始推荐的完整物理检查；它不能单独替代固定片段与 Vina 条件。','Complete physical checks on the original recommendation alone; this does not replace fragment or Vina requirements.']
+ };
+ const steps=[
+  {title:['用规则与合成示例开发','Develop on rules & synthetic examples'],text:['Agent 读取任务和指标，编写方法。开发示例与评分输入分离；尚未建立经过验证的独立科学反馈集。','The Agent reads the specification and builds a method. Interface examples are separate from scored inputs; a validated disjoint scientific feedback set is still missing.']},
+  {title:['冻结提交，再运行','Freeze before inference'],text:['记录自包含程序的哈希。提交最多 128 个普通文件、64 MiB；参考配体不进入程序包。','Hash the self-contained program: up to 128 regular files and 64 MiB. Reference ligands are not supplied in the program package.']},
+  {title:['在新环境中处理隐藏输入','Run on hidden inputs in a fresh environment'],text:['冻结后才提供片段、口袋与公开约束；离线运行，固定 seed 0 和每例 10 个槽位，4 CPU、16 GiB、2,700 秒上限。','After freezing, supply fragments, pockets and public constraints. Offline inference uses seed 0, ten slots per case, four CPUs, 16 GiB and a 2,700-second cap.']},
+  {title:['独立评分器重算全部条件','Recompute every condition independently'],text:['只有输出结构进入含私有参考的评分环境。Agent 自报分数无效；漏交和未知检查均不计为通过。','Only output structures reach reference-bearing trusted scoring. Agent-reported scores are ignored; missing submissions and unknown checks are nonpasses.']}
+ ];
+ const bars=document.getElementById('method-bars');
+ data.methods.forEach(method=>{
+  const button=document.createElement('button');button.type='button';button.className='chart-row';button.dataset.method=method.id;button.setAttribute('aria-pressed','false');
+  button.innerHTML='<span class="chart-name"><b></b><small></small></span><span class="track"><span class="fill" style="display:block"></span><span class="target-mark"></span></span><span class="chart-value"><span class="rate"></span><small class="count"></small></span>';
+  button.addEventListener('click',()=>{state.method=method.id;render()});bars.appendChild(button);
+ });
+ const refs=document.getElementById('reference-list');
+ data.references.forEach(ref=>{const li=document.createElement('li');const a=document.createElement('a');a.href=ref.url;a.target='_blank';a.rel='noreferrer';a.dataset.reference=ref.id;li.appendChild(a);refs.appendChild(li)});
+ document.querySelectorAll('[data-ref]').forEach(a=>{const ref=data.references.find(r=>r.id===a.dataset.ref);if(ref)a.href=ref.url});
+ function render(){
+  document.documentElement.lang=state.lang==='zh'?'zh-Hans':'en';
+  document.title=t('page-title');document.querySelector('.masthead .brand').href='./?lang='+state.lang;document.querySelector('meta[name="description"]').content=t('page-description');
+  document.querySelectorAll('[data-i18n]').forEach(el=>el.textContent=t(el.dataset.i18n));
+  document.querySelectorAll('[data-i18n-aria]').forEach(el=>el.setAttribute('aria-label',t(el.dataset.i18nAria)));
+  document.querySelectorAll('[data-language]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.language===state.lang)));
+  root.querySelectorAll('[data-metric]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.metric===state.metric)));
+  document.getElementById('chart-subtitle').textContent=pair(subtitles[state.metric]);
+  document.getElementById('target-label').style.visibility=state.metric==='joint'?'visible':'hidden';
+  document.getElementById('agent-display').textContent='Extra High · seed 0';
+  const repair=data.repair_evaluation;
+  document.getElementById('luna-repair-status').hidden=!repair;
+  if(repair){
+   let note=t('repair-status');
+   const values={RATE:(repair.joint_metric.joint.pdb_macro_rate*100).toFixed(2),PASSED:repair.joint_metric.joint.passed_cases,GENERATED:repair.generation_status_counts.generated,EMPTY:repair.generation_status_counts.no_candidates,ERROR:repair.generation_status_counts.generation_error};
+   Object.entries(values).forEach(([key,value])=>{note=note.replace('%'+key+'%',String(value))});
+   document.getElementById('luna-repair-text').textContent=note;
+  }
+  document.querySelectorAll('[data-paper]').forEach(a=>{
+   const paper=data.baseline_papers.find(p=>p.method===a.dataset.paper);
+   a.href=paper.url;a.textContent=t('paper-label')+' · '+paper.short_citation+' ↗';
+  });
+  data.methods.forEach(method=>{
+   const row=bars.querySelector('[data-method="'+method.id+'"]');const pct=method.rates[state.metric]*100;
+   row.setAttribute('aria-pressed',String(method.id===state.method));
+   row.setAttribute('aria-label',method.name+': '+pct.toFixed(2)+pair(['% PDB 分组平均；','% PDB macro; '])+method.passed[state.metric]+pair(['/232 案例',' of 232 cases']));
+   row.querySelector('.chart-name b').textContent=(method.model_display||method.name)+(method.id==='astra'?' *':method.id==='difflinker'?' †':'');
+   const paper=data.baseline_papers.find(p=>p.method===method.id);
+   row.querySelector('.chart-name small').textContent=pair(names[method.id].title)+(paper?' · '+paper.short_citation:'');
+   row.querySelector('.fill').style.width=pct+'%';row.querySelector('.rate').textContent=pct.toFixed(2)+'%';
+   row.querySelector('.count').textContent=method.passed[state.metric]+'/232 '+pair(['案例','cases']);
+   row.querySelector('.target-mark').classList.toggle('hide',state.metric!=='joint');
+  });
+  const selected=data.methods.find(m=>m.id===state.method);
+  document.getElementById('selected-name').textContent=selected.model_display?selected.model_display+pair(['（Extra High）',' (Extra High)']):selected.name;
+  const selectedPaper=data.baseline_papers.find(p=>p.method===selected.id);
+  const source=document.getElementById('selected-source');
+  const evidence=selected.model_display?data.references.find(r=>r.id===(selected.id==='astra'?'agent':'comparison')):null;
+  source.hidden=!(selectedPaper||evidence);
+  if(selectedPaper){source.href=selectedPaper.url;source.textContent=t('paper-label')+' · '+selectedPaper.short_citation+' · '+selectedPaper.journal+' ↗'}
+  else if(evidence){source.href=evidence.url;source.textContent=pair(['实测与运行记录','Measured results & execution record'])}
+  document.getElementById('selected-description').textContent=pair(names[selected.id].description);
+  document.getElementById('selected-rate').textContent=(selected.rates[state.metric]*100).toFixed(2)+'%';
+  document.getElementById('selected-count').textContent=selected.passed[state.metric]+'/232 '+pair(['案例','cases']);
+  const gap=((data.metric.target-selected.rates.joint)*100).toFixed(2);
+  document.getElementById('selected-status').textContent=selected.program_status==='PROGRAM_FAILED'?pair(['程序执行失败，任务未通过','Program failed; task not passed']):state.metric==='joint'?(selected.rates.joint>=data.metric.target?pair(['达到数值目标 ≥98%','Numerical target ≥98% reached']):pair(['距目标 '+gap+' 个百分点',gap+' pp to target'])):pair(['分项诊断','component diagnostic']);
+  root.querySelectorAll('[data-stage]').forEach(b=>b.setAttribute('aria-selected',String(Number(b.dataset.stage)===state.stage)));
+  document.getElementById('pipeline-detail').setAttribute('aria-labelledby','stage-'+state.stage);
+  document.getElementById('pipeline-title').textContent=pair(steps[state.stage].title);
+  document.getElementById('pipeline-text').textContent=pair(steps[state.stage].text);
+  refs.querySelectorAll('[data-reference]').forEach(a=>a.textContent=t('ref-'+a.dataset.reference)+' ↗');
+  document.getElementById('data-commit').textContent=[data.data_commit,data.comparison_data_commit,data.repair_data_commit].filter(Boolean).map(value=>value.slice(0,7)).join(' / ');
+ }
+ function selectLanguage(lang){
+  if(!['zh','en'].includes(lang))throw Error('Unknown language');state.lang=lang;
+  try{localStorage.setItem('ale-bio-language',lang)}catch{}
+  try{const url=new URL(location.href);url.searchParams.set('lang',lang);history.replaceState(null,'',url)}catch{}
+  render();
+ }
+ document.querySelectorAll('[data-language]').forEach(b=>b.addEventListener('click',()=>selectLanguage(b.dataset.language)));
+ root.querySelectorAll('[data-metric]').forEach(b=>b.addEventListener('click',()=>{state.metric=b.dataset.metric;render()}));
+ root.querySelectorAll('[data-stage]').forEach(b=>b.addEventListener('click',()=>{state.stage=Number(b.dataset.stage);render()}));
+ let beforePrint=null;
+ function preparePrint(){if(!beforePrint)beforePrint={...state,open:document.getElementById('sources').open,details:document.querySelector('.run-details').open};state.metric='joint';state.method=data.default_method||'astra';state.stage=3;document.getElementById('sources').open=true;document.querySelector('.run-details').open=true;render()}
+ window.addEventListener('beforeprint',preparePrint);
+ window.addEventListener('afterprint',()=>{if(beforePrint){const {open,details,...previous}=beforePrint;Object.assign(state,previous);document.getElementById('sources').open=open;document.querySelector('.run-details').open=details;beforePrint=null;render()}});
+ document.getElementById('print-button').addEventListener('click',()=>{preparePrint();window.print()});
+ window.ALEArtifact={data,state,render,preparePrint,selectLanguage,selectMetric(m){if(!subtitles[m])throw Error('Unknown metric');state.metric=m;render()},selectMethod(id){if(!names[id])throw Error('Unknown method');state.method=id;render()},selectStage(n){if(!steps[n])throw Error('Unknown stage');state.stage=n;render()}};
+ render();
+})();
+</script>
+</body>
+</html>
