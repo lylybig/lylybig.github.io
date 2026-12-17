@@ -36,12 +36,13 @@ The hub and current research page share the `ale-bio-language` preference;
 
 The current brief and PDF exports come from the reviewed research repository:
 
-https://github.com/yanliang3612/ale_bio_open_problems/tree/dda07de1a888fb70ef4081ceae40903968524b90/visual-artifact
+https://github.com/yanliang3612/ale_bio_open_problems/tree/6293d8db22526f512e7556f024e4425a24c32a67/visual-artifact
 
 The embedded scientific data are unchanged. Hosting changes only add canonical
 URLs, the project favicon, and a language-preserving link back to this project
 hub. PDF files are copied without modifying their bytes.
 
-The brief distinguishes original model trials from the separate Luna
-engineering-repair evaluation. Update the research source and its evidence
+The chart displays the Luna replay as `gpt-5.6-luna ‡`, with repair provenance
+in a footnote; the failed original model trial remains in the evidence and
+experiment report. Model rows run from 5.6 through 6.2 to 6.3. Update the research source and its evidence
 first when changing experimental results, then refresh this deployed copy.

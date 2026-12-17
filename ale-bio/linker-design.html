@@ -29,9 +29,8 @@
 @media(max-width:650px){.agent-identity{align-items:flex-start;padding:12px;gap:9px}.agent-identity>div{display:block}.agent-identity strong{display:block;font-size:11px;line-height:1.6;margin-top:4px}.agent-identity>a{font-size:9px;margin-top:3px}.chart-row[data-method=astra] .chart-name b{font-size:11px}.selected-source{font-size:9px}.experiment-status{font-size:10px}}
 @media print{.agent-identity{padding:10px 13px;margin-top:13px}.agent-identity strong{font-size:11px}.agent-identity [data-i18n=identity-title]{font-size:9px}.agent-identity>a{font-size:8px}.chart-row[data-method=astra] .chart-name b{font-size:10px}.baseline-citations{display:block}.baseline-citations a{display:block!important;width:fit-content;margin-top:5px!important}.selected-source{font-size:8px}.experiment-status{font-size:9px;margin-top:16px}.run-details{font-size:8px}.run-details .fine-note{font-size:8px}.chart-name small{font-size:7px}}
 
-.chart-row[data-method=astra62] .fill{background:#ab5730}.chart-row[data-method=luna56] .fill{background:#d3975b}.chart-row[data-method=astra62] .chart-name b,.chart-row[data-method=luna56] .chart-name b{font-size:12px;overflow-wrap:anywhere}
-@media print{.chart-row[data-method=astra62] .chart-name b,.chart-row[data-method=luna56] .chart-name b{font-size:10px}#results .chart-row{padding-top:9px;padding-bottom:9px}#results .selected-method{min-height:85px;padding-top:12px;padding-bottom:12px}}
-#luna-repair-status{font-size:14px;line-height:1.65}@media print{#luna-repair-status{font-size:9px;line-height:1.5}}
+.chart-row[data-method=astra62] .fill{background:#ab5730}.chart-row[data-method=luna56_repair1] .fill{background:#d3975b}.chart-row[data-method=astra62] .chart-name b,.chart-row[data-method=luna56_repair1] .chart-name b{font-size:12px;overflow-wrap:anywhere}
+@media print{.chart-row[data-method=astra62] .chart-name b,.chart-row[data-method=luna56_repair1] .chart-name b{font-size:10px}#results .chart-row{padding-top:9px;padding-bottom:9px}#results .selected-method{min-height:85px;padding-top:12px;padding-bottom:12px}}
 </style>
 <link rel="canonical" href="https://divinyan.com/ale-bio/linker-design.html">
 <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
@@ -151,9 +150,8 @@
     <p class="chart-note"><span data-i18n="macro-note">先在每个 PDB 内计算通过比例，再将 25 组等权平均；旁边的案例数是未加权计数。</span></p>
     <p class="chart-note"><span data-i18n="difflinker-note">† DiffLinker：冻结流程中 232 条原始推荐被解析为含自由基；0% 不能代表官方模型的普遍能力。</span></p>
     <p class="chart-note"><span data-i18n="agent-note">* 6.3 为旧任务输出的历史复评；6.2 与 5.6 按当前联合任务新跑。图中评分规则一致，模型开发条件不同。</span></p>
+    <p class="chart-note" id="luna-repair-status" hidden><span id="luna-repair-text"></span> <a data-ref="luna-repair" target="_blank" rel="noreferrer" data-i18n="repair-evidence"></a></p>
    </div>
-   <p class="experiment-status" data-i18n="current-status">两次新 Agent 试跑已评分；其中 Luna 的程序执行失败。</p>
-   <p class="experiment-status" id="luna-repair-status" hidden><span id="luna-repair-text"></span> <a data-ref="luna-repair" target="_blank" rel="noreferrer" data-i18n="repair-evidence"></a></p>
    <details class="run-details"><summary data-i18n="run-details">查看评测与目标修订记录</summary><p class="fine-note"><span data-i18n="target-caveat">98% 是查看开发结果后选定的目标。四组历史冻结输出先按 95% 复评，再按 98% 重算 pass/reward；本次 6.2 与 5.6 从开发到评分均使用 98%。</span></p></details>
    <div class="page-foot"><span><span data-i18n="results-footer">同一固定清单 · 同一明确指标</span></span><strong>03 / 04</strong></div>
   </div>
@@ -1357,8 +1355,8 @@
     "† DiffLinker: all 232 selected raw outputs parse as radical-containing in this frozen reconstruction pipeline. The 0% is not a general verdict on the official model."
   ],
   "agent-note": [
-    "* 6.3 为旧任务输出的历史复评；6.2 与 5.6 按当前联合任务新跑。图中评分规则一致，模型开发条件不同。",
-    "* 6.3 regrades outputs from the old task; 6.2 and 5.6 are fresh current joint-task trials. The plotted scoring rule matches, but model-development conditions differ."
+    "* 6.3 为旧任务输出的历史复评，6.2 为当前任务新试跑，5.6 为修复后复测。评分规则一致，开发条件不同。",
+    "* 6.3 regrades historical outputs; 6.2 is a fresh current-task trial; 5.6 is a repaired-program replay. Scoring is shared, but development conditions differ."
   ],
   "generation-done": [
     "Baseline 生成完成",
@@ -1609,8 +1607,8 @@
     "Project · task document"
   ],
   "current-status": [
-    "两次新 Agent 试跑已评分；其中 Luna 的程序执行失败。",
-    "Both new Agent trials have been evaluated; Luna’s program failed during execution."
+    "Luna 行展示工程修复后的完整复测；原始程序失败记录保留在实验文档中。",
+    "The Luna row shows the full engineering-repair evaluation; the original program failure remains in the experiment record."
   ],
   "run-details": [
     "查看评测与目标修订记录",
@@ -1641,8 +1639,8 @@
     "New model trials & casewise audit"
   ],
   "repair-status": [
-    "Luna 工程修复版（当前助手修改，非新模型试跑）：已逐条处理全部 232 例，联合通过 %RATE%%（%PASSED%/232）。其中 %GENERATED% 例生成候选、%EMPTY% 例无候选、%ERROR% 例报错；原始试跑成绩保留。",
-    "Luna with coding-assistant repairs (not a new model trial): all 232 cases attempted; joint pass %RATE%% (%PASSED%/232). Candidates generated for %GENERATED% cases; %EMPTY% had no candidates and %ERROR% raised errors. The original trial score is retained."
+    "‡ Luna 为运行错误修复后的程序复测：当前助手修补了空候选处理、单例异常和进度保存，未再次调用模型。原始失败记录保留。",
+    "‡ Luna reports a program replay after runtime-error repairs. The current coding assistant fixed empty-candidate handling, per-case exceptions and checkpointing, without another model call. The original failed trial is retained."
   ],
   "repair-evidence": [
     "查看修复版记录",
@@ -1671,7 +1669,7 @@
   pocketxmol:{title:['口袋条件生成','Pocket-conditioned model'],description:['结合蛋白口袋的分子生成 baseline；这是本次比较中最强的已测 baseline。','A pocket-conditioned molecular generator, the strongest measured baseline in this comparison.']},
   astra:{title:['Extra High · Agent 编写程序','Extra High · Agent-authored program'],description:['模型编写候选生成程序，再由程序离线处理 232 例。这里的分数是既有输出的复评结果。','The model authored a generator, which processed 232 cases offline. These scores regrade that program’s existing outputs.']},
   astra62:{title:['Extra High · 本次试跑','Extra High · New trial'],description:['按当前 98% 目标新编写候选生成程序，在固定 232 例上离线运行，并由独立评分器检验。','A fresh program authored for the current 98% target, run offline on the fixed 232 cases and checked by the independent verifier.']},
-  luna56:{title:['Extra High · 程序执行失败','Extra High · Program failed'],description:['模型已完成编程，但空候选列表触发 ZeroDivisionError，提交中断。评分器将全部 232 例缺失输出计为未通过。','The model finished coding, but an empty candidate list triggered ZeroDivisionError and aborted submission. The verifier counted all 232 missing outputs as nonpasses.']}
+  luna56_repair1:{label:['gpt-5.6-luna','gpt-5.6-luna'],title:['Extra High','Extra High'],description:['全部 232 例已完成运行错误修复后的程序复测：200 例生成候选，32 例无候选；联合通过 36 例。修复范围与原始试跑记录见脚注和评估文档。','The program was evaluated on all 232 cases after runtime-error repairs: 200 generated candidates, 32 had none, and 36 passed jointly. See the footnote and evaluation record for the repair scope and original trial.']}
  };
  const subtitles={
   joint:['原有全部条件与原始 PoseBusters 逐例取交集，再按 PDB 等权平均。','Case-wise intersection of all original conditions and original-pose PoseBusters; equal-PDB macro average.'],
@@ -1684,8 +1682,18 @@
   {title:['在新环境中处理隐藏输入','Run on hidden inputs in a fresh environment'],text:['冻结后才提供片段、口袋与公开约束；离线运行，固定 seed 0 和每例 10 个槽位，4 CPU、16 GiB、2,700 秒上限。','After freezing, supply fragments, pockets and public constraints. Offline inference uses seed 0, ten slots per case, four CPUs, 16 GiB and a 2,700-second cap.']},
   {title:['独立评分器重算全部条件','Recompute every condition independently'],text:['只有输出结构进入含私有参考的评分环境。Agent 自报分数无效；漏交和未知检查均不计为通过。','Only output structures reach reference-bearing trusted scoring. Agent-reported scores are ignored; missing submissions and unknown checks are nonpasses.']}
  ];
+ const methods=data.methods.filter(method=>method.id!=='luna56');
+ if(data.repair_evaluation){
+  const repair=data.repair_evaluation;
+  methods.push({id:repair.id,name:repair.display,kind:repair.kind,
+   rates:Object.fromEntries(['original','original_posebusters','joint'].map(key=>[key,repair.joint_metric[key].pdb_macro_rate])),
+   passed:Object.fromEntries(['original','original_posebusters','joint'].map(key=>[key,repair.joint_metric[key].passed_cases]))});
+ }
+ const methodLabel=method=>names[method.id].label?pair(names[method.id].label):(method.model_display||method.name);
  const bars=document.getElementById('method-bars');
- data.methods.forEach(method=>{
+ const modelOrder=['luna56_repair1','astra62','astra'];
+ const chartMethods=[...methods.filter(method=>!modelOrder.includes(method.id)),...modelOrder.map(id=>methods.find(method=>method.id===id)).filter(Boolean)];
+ chartMethods.forEach(method=>{
   const button=document.createElement('button');button.type='button';button.className='chart-row';button.dataset.method=method.id;button.setAttribute('aria-pressed','false');
   button.innerHTML='<span class="chart-name"><b></b><small></small></span><span class="track"><span class="fill" style="display:block"></span><span class="target-mark"></span></span><span class="chart-value"><span class="rate"></span><small class="count"></small></span>';
   button.addEventListener('click',()=>{state.method=method.id;render()});bars.appendChild(button);
@@ -1706,31 +1714,28 @@
   const repair=data.repair_evaluation;
   document.getElementById('luna-repair-status').hidden=!repair;
   if(repair){
-   let note=t('repair-status');
-   const values={RATE:(repair.joint_metric.joint.pdb_macro_rate*100).toFixed(2),PASSED:repair.joint_metric.joint.passed_cases,GENERATED:repair.generation_status_counts.generated,EMPTY:repair.generation_status_counts.no_candidates,ERROR:repair.generation_status_counts.generation_error};
-   Object.entries(values).forEach(([key,value])=>{note=note.replace('%'+key+'%',String(value))});
-   document.getElementById('luna-repair-text').textContent=note;
+   document.getElementById('luna-repair-text').textContent=t('repair-status');
   }
   document.querySelectorAll('[data-paper]').forEach(a=>{
    const paper=data.baseline_papers.find(p=>p.method===a.dataset.paper);
    a.href=paper.url;a.textContent=t('paper-label')+' · '+paper.short_citation+' ↗';
   });
-  data.methods.forEach(method=>{
+  methods.forEach(method=>{
    const row=bars.querySelector('[data-method="'+method.id+'"]');const pct=method.rates[state.metric]*100;
    row.setAttribute('aria-pressed',String(method.id===state.method));
-   row.setAttribute('aria-label',method.name+': '+pct.toFixed(2)+pair(['% PDB 分组平均；','% PDB macro; '])+method.passed[state.metric]+pair(['/232 案例',' of 232 cases']));
-   row.querySelector('.chart-name b').textContent=(method.model_display||method.name)+(method.id==='astra'?' *':method.id==='difflinker'?' †':'');
+   row.setAttribute('aria-label',methodLabel(method)+': '+pct.toFixed(2)+pair(['% PDB 分组平均；','% PDB macro; '])+method.passed[state.metric]+pair(['/232 案例',' of 232 cases']));
+   row.querySelector('.chart-name b').textContent=methodLabel(method)+(method.id==='astra'?' *':method.id==='difflinker'?' †':method.id==='luna56_repair1'?' ‡':'');
    const paper=data.baseline_papers.find(p=>p.method===method.id);
    row.querySelector('.chart-name small').textContent=pair(names[method.id].title)+(paper?' · '+paper.short_citation:'');
    row.querySelector('.fill').style.width=pct+'%';row.querySelector('.rate').textContent=pct.toFixed(2)+'%';
    row.querySelector('.count').textContent=method.passed[state.metric]+'/232 '+pair(['案例','cases']);
    row.querySelector('.target-mark').classList.toggle('hide',state.metric!=='joint');
   });
-  const selected=data.methods.find(m=>m.id===state.method);
-  document.getElementById('selected-name').textContent=selected.model_display?selected.model_display+pair(['（Extra High）',' (Extra High)']):selected.name;
+  const selected=methods.find(m=>m.id===state.method);
+  document.getElementById('selected-name').textContent=selected.id==='luna56_repair1'?methodLabel(selected)+' ‡':selected.model_display?methodLabel(selected)+pair(['（Extra High）',' (Extra High)']):methodLabel(selected);
   const selectedPaper=data.baseline_papers.find(p=>p.method===selected.id);
   const source=document.getElementById('selected-source');
-  const evidence=selected.model_display?data.references.find(r=>r.id===(selected.id==='astra'?'agent':'comparison')):null;
+  const evidence=data.references.find(r=>r.id===(selected.id==='luna56_repair1'?'luna-repair':selected.id==='astra'?'agent':selected.model_display?'comparison':null));
   source.hidden=!(selectedPaper||evidence);
   if(selectedPaper){source.href=selectedPaper.url;source.textContent=t('paper-label')+' · '+selectedPaper.short_citation+' · '+selectedPaper.journal+' ↗'}
   else if(evidence){source.href=evidence.url;source.textContent=pair(['实测与运行记录','Measured results & execution record'])}
