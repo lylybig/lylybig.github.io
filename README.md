@@ -1,6 +1,6 @@
 # Liang Yan 的个人主页
 
-[个人主页](https://divinyan.com/) · [ALE Bio](https://divinyan.com/ale-bio/) · [科研计划中心](https://divinyan.com/planner/)
+[个人主页](https://divinyan.com/) · [ALE Bio](https://divinyan.com/ale-bio/) · [ALE Healthcare](https://divinyan.com/ale-healthcare/) · [科研计划中心](https://divinyan.com/planner/)
 
 科研秘书的全部计划、数据、复盘和维护脚本统一保存在 [planner/](planner/README.md)。
 
@@ -15,3 +15,11 @@
 - [项目首页](https://divinyan.com/ale-bio/)
 - [固定片段 Linker 设计研究页面](https://divinyan.com/ale-bio/linker-design.html)
 - [新增页面与维护说明](ale-bio/README.md)
+
+## ALE Healthcare
+
+- [项目首页](https://divinyan.com/ale-healthcare/)
+- [Spatial Gene Expression Prediction from Histology](https://divinyan.com/ale-healthcare/spatial-expression.html)
+- [公开评估记录](https://divinyan.com/ale-healthcare/evidence.html)
+
+研究展示页在 `ale-healthcare/`；大型任务包与数据包在 Google Drive 交付，不存入网站仓库。
