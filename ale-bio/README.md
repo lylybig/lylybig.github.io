@@ -4,12 +4,16 @@ Project home: https://divinyan.com/ale-bio/
 
 Current research page: https://divinyan.com/ale-bio/linker-design.html
 
+Macrocycle conformer search: https://divinyan.com/ale-bio/macrocycle-conformers.html
+
 ## Layout
 
 ```text
 ale-bio/
   index.html           Project overview and research-page directory
   linker-design.html   Current bilingual linker-design research brief
+  macrocycle-conformers.html  Bilingual macrocycle conformer-search brief
+  phosphoserine-localization.html  Bilingual phosphoserine-localization brief
   assets/              Hub styles, language controls and project logo
   downloads/           Reviewed Chinese, English and bilingual PDF exports
 ```
@@ -46,3 +50,14 @@ The chart displays the Luna replay as `gpt-5.6-luna ‡`, with repair provenance
 in a footnote; the failed original model trial remains in the evidence and
 experiment report. Model rows run from 5.6 through 6.2 to 6.3. Update the research source and its evidence
 first when changing experimental results, then refresh this deployed copy.
+
+## Macrocycle brief
+
+The macrocycle page comes from the reviewed `macrocycle-delivery-20261220`
+research brief. It reports the frozen 100-development / 200-test study with
+three baselines and three Agent-authored methods. Hosting only adds canonical
+metadata, the project favicon, a language-preserving link to this hub, and the
+shared `ale-bio-language` preference. Scientific data and results are unchanged.
+Coverage is continuous (higher is better), with no fixed percentage pass target.
+The page explicitly describes the remaining room for future Agents to improve.
+Large data, Harbor and experiment archives remain outside the website repository.

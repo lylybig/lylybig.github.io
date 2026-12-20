@@ -14,6 +14,7 @@
 
 - [项目首页](https://divinyan.com/ale-bio/)
 - [固定片段 Linker 设计研究页面](https://divinyan.com/ale-bio/linker-design.html)
+- [宏环构象搜索研究页面](https://divinyan.com/ale-bio/macrocycle-conformers.html)
 - [新增页面与维护说明](ale-bio/README.md)
 
 ## ALE Healthcare

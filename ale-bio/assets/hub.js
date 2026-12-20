@@ -1,6 +1,13 @@
 (() => {
   "use strict";
   const strings = {
+    "macro-category": ["宏环分子 · 构象搜索", "MACROCYCLES · CONFORMER SEARCH"],
+    "macro-title": ["宏环构象搜索", "Macrocycle conformer search"],
+    "macro-description": ["让 Agent 设计搜索方法，在固定计算预算内寻找更多低能三维构象。最佳试测覆盖率为 59.13%，未来 Agent 仍有明确的提升空间。", "Agents develop search methods to find more low-energy 3D conformers under a fixed compute budget. The best trial reaches 59.13% coverage, leaving clear room for future Agents to improve."],
+    "macro-dev": ["开发分子", "development molecules"],
+    "macro-test": ["留出测试分子", "held-out test molecules"],
+    "macro-methods": ["Baseline 与 Agent", "baselines + Agents"],
+    "macro-caption": ["搜索构象 · 物理计算 · 低能覆盖", "Conformer search · Physical calculations · Low-energy coverage"],
     "phos-category": ["蛋白质组学 · 位点定位", "PROTEOMICS · SITE LOCALIZATION"],
     "phos-title": ["磷酸化丝氨酸位点定位", "Phosphoserine localization"],
     "phos-description": ["从质谱碎片中定位磷酸修饰。新版允许 Agent 直接推理或提交无训练规则；OOD 数据方案待定。", "Locate phosphate modifications from measured fragments. Agents may reason directly or submit untrained rules; the OOD data protocol is pending."],
@@ -28,7 +35,7 @@
     "pdf-zh": ["中文 PDF", "Chinese PDF"],
     "pdf-en": ["英文 PDF", "English PDF"],
     "pdf-both": ["中英合并 PDF", "Bilingual PDF"],
-    scope: ["当前页面报告的是计算评估与开发集初测结果。问题定义、实验条件和结果限制均在研究页面中说明。", "The current brief reports computational evaluation on a development cohort. The research page explains the task, experimental conditions, and limits of the results."]
+    scope: ["各研究页面分别说明数据划分、实验条件和结果限制；计算覆盖率或评分不等同于实验结合能力或药物研发成功率。", "Each research brief explains its data split, experimental conditions and limits. Computational coverage or scores do not establish experimental binding or drug-discovery success."]
   };
   let language = new URL(location.href).searchParams.get("lang");
   if (!["zh", "en"].includes(language)) {
