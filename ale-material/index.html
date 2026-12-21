@@ -1,0 +1,29 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="ALE Materials：无序晶体设计任务、Agent原始三维结构与独立计算评估。">
+<link rel="canonical" href="https://divinyan.com/ale-material/">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<title>ALE Materials · 材料设计与Agent评估</title><style>
+*{box-sizing:border-box}body{background:#f5f4ee;color:#173b3c;font:17px/1.85 Arial,"PingFang SC",sans-serif;margin:0}
+.wrap{max-width:1080px;margin:auto;padding:0 25px}header{display:flex;justify-content:space-between;align-items:center;gap:25px;padding-top:28px!important}
+.brand{display:flex;align-items:center;gap:12px;font-size:15px;letter-spacing:.12em}.brand img{width:46px;height:46px}
+a{color:#247568;text-underline-offset:4px}h1,h2{font:400 46px/1.3 Georgia,"Songti SC",serif}h2{font-size:33px}
+main{padding-top:40px!important}.label{font-size:13px;color:#61756a;letter-spacing:.08em}.intro{max-width:850px;font-size:20px}
+.card{border:1px solid #ccd8cd;border-radius:18px;background:#fffefa;padding:32px;margin:35px 0}
+.stats{display:flex;gap:32px;flex-wrap:wrap;border-top:1px solid #ccd8cd;border-bottom:1px solid #ccd8cd;padding:20px 0;margin:25px 0}
+.stats div{min-width:130px}.stats strong{display:block;font-size:30px;font-weight:400}.stats small{font-size:14px;color:#61756a}
+.button{display:inline-block;background:#173b3c;color:#fff;padding:10px 22px;border-radius:24px;text-decoration:none}
+.links{display:flex;align-items:center;gap:22px;flex-wrap:wrap}.note{font-size:14px;color:#61756a}
+footer{border-top:1px solid #ccd8cd;padding:25px 0 35px;margin-top:40px;font-size:14px}
+@media(max-width:650px){h1{font-size:38px}h2{font-size:28px}.card{padding:23px}.intro{font-size:18px}.stats{gap:20px}}
+</style></head><body>
+<header class="wrap"><div class="brand"><img src="assets/logo.svg" alt=""><span>ALE MATERIALS</span></div><a href="../index_1.html">Liang Yan</a></header>
+<main class="wrap"><p class="label">材料设计 · 科学Agent · 独立评估</p><h1>ALE Materials</h1>
+<p class="intro">让材料建模的科学推理，落到可计算、可复现的三维结构。这里汇集任务定义、公开输入、Agent生成方法与原始计算结果。</p>
+<article class="card"><p class="label">DISORDERGEN-SD / 开发阶段研究</p><h2>无序晶体设计</h2>
+<p>给定化学组成与平均占位约束，让Agent自行设计晶格、原子坐标与元素排布，交付四份对称不等价的显式构型，并用固定的无序统计、能量、力和应力门槛验收。</p>
+<div class="stats"><div><strong>100</strong><small>本轮母结构任务</small></div><div><strong>1,200</strong><small>Agent原始显式构型</small></div><div><strong>3</strong><small>Extra High模型</small></div></div>
+<p>首轮三模型均通过结构与无序检查，物理联合通过为2/1,200份构型，完整4/4成功体系均为0。任务页提供具体指标、逐题结果、原始结构与可复现代码。</p>
+<div class="links"><a class="button" href="disordergen-sd/">打开任务与实验结果</a><a href="disordergen-sd/#task-io">输入与输出</a><a href="disordergen-sd/#task-metrics">固定达标条件</a></div></article>
+<p class="note">当前结果是冻结MatterSim势函数下的原样验收，不等同于稳定性或可合成性证明。固定参照的物理达标情况和协议边界在研究页面中单独说明。</p>
+</main><footer class="wrap">ALE Materials · Liang Yan</footer></body></html>

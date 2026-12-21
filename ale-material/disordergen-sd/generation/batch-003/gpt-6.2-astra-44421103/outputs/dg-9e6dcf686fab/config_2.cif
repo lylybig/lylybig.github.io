@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_LiZn4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   2.705000000000
+_cell_length_b   13.525000000000
+_cell_length_c   7.146817473533
+_cell_angle_alpha   139.198705722810
+_cell_angle_beta   67.759809763537
+_cell_angle_gamma   120.000000000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiZn4
+_chemical_formula_sum   'Li2 Zn8'
+_cell_volume   147.962634528432
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.002285329605  0.000901379800  0.999968119895  1
+  Zn  Zn1  1  0.008501631436  0.199453194007  0.990131353581  1
+  Zn  Zn2  1  0.003765058177  0.400829190759  0.998307918720  1
+  Zn  Zn3  1  0.994546593931  0.601562545349  0.009359769441  1
+  Zn  Zn4  1  0.991984747229  0.797704131587  0.002275581738  1
+  Zn  Zn5  1  0.662901608490  0.065837475908  0.501692081280  1
+  Zn  Zn6  1  0.658165035231  0.267213472660  0.509868646419  1
+  Li  Li7  1  0.664381337062  0.465765286867  0.500031880105  1
+  Zn  Zn8  1  0.674681919437  0.668962535080  0.497724418262  1
+  Zn  Zn9  1  0.672120072736  0.865104121318  0.490640230559  1

@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Cr4Sb1.33333333As2.66666667
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.18882065
+_cell_length_b   4.55215701
+_cell_length_c   9.05809923
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cr4Sb1.33333333As2.66666667
+_chemical_formula_sum   'Cr4 Sb1.33333333 As2.66666667'
+_cell_volume   131.48747968
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sb  Sb0  1  0.20128920  0.53136430  0.50698348  0.3333333333333333
+  As  As1  1  0.20128920  0.53136430  0.50698348  0.6666666666666666
+  Sb  Sb2  1  0.73246621  0.19662827  0.06361098  0.3333333333333333
+  As  As3  1  0.73246621  0.19662827  0.06361098  0.6666666666666666
+  Sb  Sb4  1  0.22095193  0.19781711  0.79742842  0.3333333333333333
+  As  As5  1  0.22095193  0.19781711  0.79742842  0.6666666666666666
+  Sb  Sb6  1  0.23733831  0.53371717  0.21720729  0.3333333333333333
+  As  As7  1  0.23733831  0.53371717  0.21720729  0.6666666666666666
+  Cr  Cr8  1  0.72607007  0.18686074  0.34161949  1.0
+  Cr  Cr9  1  0.75872923  0.81392372  0.65260984  1.0
+  Cr  Cr10  1  0.20451502  0.51489212  0.93573944  1.0
+  Cr  Cr11  1  0.22891910  0.86779461  0.35739687  1.0

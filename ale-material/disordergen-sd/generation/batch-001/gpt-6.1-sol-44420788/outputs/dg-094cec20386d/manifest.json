@@ -1,0 +1,428 @@
+{
+  "case_id": "dg-094cec20386d",
+  "method": "hcp (Ru,Nb) solid solution; fixed-count four-member pair-statistic occupation annealing",
+  "seed": 20261220,
+  "case_seed": 11850989455888947679,
+  "prototype": "hcp (Ru,Nb) solid solution",
+  "occupation_optimization": {
+    "steps": 1000,
+    "restart": 0,
+    "mean_tv": 1.9120507646322142e-16,
+    "max_tv": 2.991434260795561e-16,
+    "shells_A": [
+      2.716,
+      2.76,
+      3.873
+    ]
+  },
+  "physical_evaluation": {
+    "performed": false,
+    "reason": "No energy-query interface or trained potential used."
+  },
+  "configurations": [
+    {
+      "file": "config_1.cif",
+      "mapping": [
+        {
+          "parent_site_index": 0,
+          "cell_offset": [
+            0,
+            2,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 1,
+          "cell_offset": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 0,
+          "cell_offset": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 0,
+          "cell_offset": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 0,
+          "cell_offset": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 0,
+          "cell_offset": [
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 0,
+          "cell_offset": [
+            1,
+            2,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 1,
+          "cell_offset": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 1,
+          "cell_offset": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 1,
+          "cell_offset": [
+            0,
+            2,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 1,
+          "cell_offset": [
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 1,
+          "cell_offset": [
+            1,
+            2,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "file": "config_2.cif",
+      "mapping": [
+        {
+          "parent_site_index": 0,
+          "cell_offset": [
+            0,
+            2,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 1,
+          "cell_offset": [
+            0,
+            2,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 0,
+          "cell_offset": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 0,
+          "cell_offset": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 0,
+          "cell_offset": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 0,
+          "cell_offset": [
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 0,
+          "cell_offset": [
+            1,
+            2,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 1,
+          "cell_offset": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 1,
+          "cell_offset": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 1,
+          "cell_offset": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 1,
+          "cell_offset": [
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 1,
+          "cell_offset": [
+            1,
+            2,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "file": "config_3.cif",
+      "mapping": [
+        {
+          "parent_site_index": 0,
+          "cell_offset": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 1,
+          "cell_offset": [
+            0,
+            2,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 0,
+          "cell_offset": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 0,
+          "cell_offset": [
+            0,
+            2,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 0,
+          "cell_offset": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 0,
+          "cell_offset": [
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 0,
+          "cell_offset": [
+            1,
+            2,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 1,
+          "cell_offset": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 1,
+          "cell_offset": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 1,
+          "cell_offset": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 1,
+          "cell_offset": [
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 1,
+          "cell_offset": [
+            1,
+            2,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "file": "config_4.cif",
+      "mapping": [
+        {
+          "parent_site_index": 0,
+          "cell_offset": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 1,
+          "cell_offset": [
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 0,
+          "cell_offset": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 0,
+          "cell_offset": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 0,
+          "cell_offset": [
+            0,
+            2,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 0,
+          "cell_offset": [
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 0,
+          "cell_offset": [
+            1,
+            2,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 1,
+          "cell_offset": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 1,
+          "cell_offset": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 1,
+          "cell_offset": [
+            0,
+            2,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 1,
+          "cell_offset": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 1,
+          "cell_offset": [
+            1,
+            2,
+            0
+          ]
+        }
+      ]
+    }
+  ]
+}

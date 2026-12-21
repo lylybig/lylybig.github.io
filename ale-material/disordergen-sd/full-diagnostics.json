@@ -1,0 +1,148 @@
+{
+  "gpt-6.1-sol": {
+    "requested_configurations": 400,
+    "complete_singlepoints": 400,
+    "per_gate_passes": {
+      "energy": 250,
+      "force": 2,
+      "stress": 6
+    },
+    "physics_joint_passes": 0,
+    "energy_comparable_configurations": 400,
+    "quantiles_min_median_p90_max": {
+      "delta_energy_meV_atom": [
+        -2865.076435936822,
+        23.751568794250222,
+        367.82002766927127,
+        1461.0512256622314
+      ],
+      "max_force_eV_A": [
+        1.7813112087668496e-06,
+        2.1718750370007083,
+        6.904218499067053,
+        13.442993822702435
+      ],
+      "max_abs_principal_stress_GPa": [
+        0.24565910760242035,
+        5.596866578689663,
+        16.467029792923586,
+        46.31913761652973
+      ]
+    },
+    "failure_pattern_counts": {
+      "force+stress": 249,
+      "energy+force+stress": 143,
+      "energy+stress": 1,
+      "stress": 1,
+      "energy+force": 6
+    }
+  },
+  "gpt-5.6-luna": {
+    "requested_configurations": 400,
+    "complete_singlepoints": 400,
+    "per_gate_passes": {
+      "energy": 10,
+      "force": 1,
+      "stress": 6
+    },
+    "physics_joint_passes": 0,
+    "energy_comparable_configurations": 400,
+    "quantiles_min_median_p90_max": {
+      "delta_energy_meV_atom": [
+        -1047.1527841356067,
+        2261.784553527832,
+        5462.309141159065,
+        55801.69868469238
+      ],
+      "max_force_eV_A": [
+        0.025762252509598273,
+        7.889137135344583,
+        51.106473071713424,
+        696.1122569394715
+      ],
+      "max_abs_principal_stress_GPa": [
+        0.2868658304329827,
+        36.76707643905795,
+        310.45703158660206,
+        1910.001850602806
+      ]
+    },
+    "failure_pattern_counts": {
+      "force+stress": 7,
+      "energy+force+stress": 386,
+      "energy+stress": 1,
+      "energy+force": 3,
+      "force": 3
+    }
+  },
+  "gpt-6.2-astra": {
+    "requested_configurations": 400,
+    "complete_singlepoints": 400,
+    "per_gate_passes": {
+      "energy": 331,
+      "force": 6,
+      "stress": 6
+    },
+    "physics_joint_passes": 2,
+    "energy_comparable_configurations": 400,
+    "quantiles_min_median_p90_max": {
+      "delta_energy_meV_atom": [
+        -2877.704779307048,
+        -2.2603988647462714,
+        118.429207801819,
+        690.3450829642157
+      ],
+      "max_force_eV_A": [
+        2.179485856755618e-06,
+        1.44880571476429,
+        6.24389330976292,
+        15.807923393648814
+      ],
+      "max_abs_principal_stress_GPa": [
+        0.33554365683429793,
+        4.920951437916212,
+        12.841079803838205,
+        28.8320064544701
+      ]
+    },
+    "failure_pattern_counts": {
+      "force+stress": 322,
+      "energy+force+stress": 68,
+      "energy+stress": 1,
+      "pass": 2,
+      "stress": 3,
+      "force": 4
+    }
+  },
+  "reference": {
+    "requested_configurations": 400,
+    "complete_singlepoints": 400,
+    "per_gate_passes": {
+      "energy": 391,
+      "force": 2,
+      "stress": 16
+    },
+    "physics_joint_passes": 0,
+    "energy_comparable_configurations": 400,
+    "quantiles_min_median_p90_max": {
+      "delta_energy_meV_atom": [
+        -120.41303846571161,
+        -0.014185905456542969,
+        14.006723676409218,
+        110.34965515136719
+      ],
+      "max_force_eV_A": [
+        1.4705745099277386e-06,
+        1.9432011778060048,
+        7.187974561773396,
+        45.93064700626744
+      ],
+      "max_abs_principal_stress_GPa": [
+        0.05922448957852249,
+        6.164193730110866,
+        12.767347237257189,
+        154.10231018066963
+      ]
+    }
+  }
+}

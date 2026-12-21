@@ -1,0 +1,1441 @@
+{
+  "cases": [
+    {
+      "formula": "Fe3O12Sb3",
+      "num_average_sites": 18,
+      "occupancy_vectors": [
+        {
+          "Fe": "1/2",
+          "Sb": "1/2"
+        },
+        {
+          "Fe": "1/2",
+          "Sb": "1/2"
+        },
+        {
+          "Fe": "1/2",
+          "Sb": "1/2"
+        },
+        {
+          "Fe": "1/2",
+          "Sb": "1/2"
+        },
+        {
+          "Fe": "1/2",
+          "Sb": "1/2"
+        },
+        {
+          "Fe": "1/2",
+          "Sb": "1/2"
+        },
+        {
+          "O": "1"
+        },
+        {
+          "O": "1"
+        },
+        {
+          "O": "1"
+        },
+        {
+          "O": "1"
+        },
+        {
+          "O": "1"
+        },
+        {
+          "O": "1"
+        },
+        {
+          "O": "1"
+        },
+        {
+          "O": "1"
+        },
+        {
+          "O": "1"
+        },
+        {
+          "O": "1"
+        },
+        {
+          "O": "1"
+        },
+        {
+          "O": "1"
+        }
+      ],
+      "supercell_matrix": [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "explicit_atoms": 72,
+      "required_configurations": 4,
+      "case_id": "dg-09b43b875e38"
+    },
+    {
+      "formula": "Cr4Cu1.2Fe0.8S8",
+      "num_average_sites": 14,
+      "occupancy_vectors": [
+        {
+          "Cr": "1"
+        },
+        {
+          "Cr": "1"
+        },
+        {
+          "Cr": "1"
+        },
+        {
+          "Cr": "1"
+        },
+        {
+          "Cu": "3/5",
+          "Fe": "2/5"
+        },
+        {
+          "Cu": "3/5",
+          "Fe": "2/5"
+        },
+        {
+          "S": "1"
+        },
+        {
+          "S": "1"
+        },
+        {
+          "S": "1"
+        },
+        {
+          "S": "1"
+        },
+        {
+          "S": "1"
+        },
+        {
+          "S": "1"
+        },
+        {
+          "S": "1"
+        },
+        {
+          "S": "1"
+        }
+      ],
+      "supercell_matrix": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          5
+        ]
+      ],
+      "explicit_atoms": 70,
+      "required_configurations": 4,
+      "case_id": "dg-0ad2610d37ea"
+    },
+    {
+      "formula": "Ag2Cl2In4S6",
+      "num_average_sites": 14,
+      "occupancy_vectors": [
+        {
+          "Ag": "1"
+        },
+        {
+          "Ag": "1"
+        },
+        {
+          "Cl": "1/4",
+          "S": "3/4"
+        },
+        {
+          "Cl": "1/4",
+          "S": "3/4"
+        },
+        {
+          "Cl": "1/4",
+          "S": "3/4"
+        },
+        {
+          "Cl": "1/4",
+          "S": "3/4"
+        },
+        {
+          "Cl": "1/4",
+          "S": "3/4"
+        },
+        {
+          "Cl": "1/4",
+          "S": "3/4"
+        },
+        {
+          "Cl": "1/4",
+          "S": "3/4"
+        },
+        {
+          "Cl": "1/4",
+          "S": "3/4"
+        },
+        {
+          "In": "1"
+        },
+        {
+          "In": "1"
+        },
+        {
+          "In": "1"
+        },
+        {
+          "In": "1"
+        }
+      ],
+      "supercell_matrix": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          2
+        ]
+      ],
+      "explicit_atoms": 56,
+      "required_configurations": 4,
+      "case_id": "dg-0b73208b3988"
+    },
+    {
+      "formula": "Si1.25Sn0.75V6",
+      "num_average_sites": 8,
+      "occupancy_vectors": [
+        {
+          "Si": "5/8",
+          "Sn": "3/8"
+        },
+        {
+          "Si": "5/8",
+          "Sn": "3/8"
+        },
+        {
+          "V": "1"
+        },
+        {
+          "V": "1"
+        },
+        {
+          "V": "1"
+        },
+        {
+          "V": "1"
+        },
+        {
+          "V": "1"
+        },
+        {
+          "V": "1"
+        }
+      ],
+      "supercell_matrix": [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          2
+        ]
+      ],
+      "explicit_atoms": 64,
+      "required_configurations": 4,
+      "case_id": "dg-0d9cf0763d4e"
+    },
+    {
+      "formula": "Al1Cs1Fe3O12Si3",
+      "num_average_sites": 20,
+      "occupancy_vectors": [
+        {
+          "Al": "1/4",
+          "Si": "3/4"
+        },
+        {
+          "Al": "1/4",
+          "Si": "3/4"
+        },
+        {
+          "Al": "1/4",
+          "Si": "3/4"
+        },
+        {
+          "Al": "1/4",
+          "Si": "3/4"
+        },
+        {
+          "Cs": "1"
+        },
+        {
+          "Fe": "1"
+        },
+        {
+          "Fe": "1"
+        },
+        {
+          "Fe": "1"
+        },
+        {
+          "O": "1"
+        },
+        {
+          "O": "1"
+        },
+        {
+          "O": "1"
+        },
+        {
+          "O": "1"
+        },
+        {
+          "O": "1"
+        },
+        {
+          "O": "1"
+        },
+        {
+          "O": "1"
+        },
+        {
+          "O": "1"
+        },
+        {
+          "O": "1"
+        },
+        {
+          "O": "1"
+        },
+        {
+          "O": "1"
+        },
+        {
+          "O": "1"
+        }
+      ],
+      "supercell_matrix": [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "explicit_atoms": 80,
+      "required_configurations": 4,
+      "case_id": "dg-127714bf9aea"
+    },
+    {
+      "formula": "Ca0.5Si2Sr0.5",
+      "num_average_sites": 3,
+      "occupancy_vectors": [
+        {
+          "Ca": "1/2",
+          "Sr": "1/2"
+        },
+        {
+          "Si": "1"
+        },
+        {
+          "Si": "1"
+        }
+      ],
+      "supercell_matrix": [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          2
+        ]
+      ],
+      "explicit_atoms": 24,
+      "required_configurations": 4,
+      "case_id": "dg-223f51a46543"
+    },
+    {
+      "formula": "Cu1Fe0.5O2V0.5",
+      "num_average_sites": 4,
+      "occupancy_vectors": [
+        {
+          "Cu": "1"
+        },
+        {
+          "Fe": "1/2",
+          "V": "1/2"
+        },
+        {
+          "O": "1"
+        },
+        {
+          "O": "1"
+        }
+      ],
+      "supercell_matrix": [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          2
+        ]
+      ],
+      "explicit_atoms": 32,
+      "required_configurations": 4,
+      "case_id": "dg-61a413b530ab"
+    },
+    {
+      "formula": "Al1N7O2Si5Sr1",
+      "num_average_sites": 16,
+      "occupancy_vectors": [
+        {
+          "Al": "1/4",
+          "Si": "3/4"
+        },
+        {
+          "Al": "1/4",
+          "Si": "3/4"
+        },
+        {
+          "Al": "1/4",
+          "Si": "3/4"
+        },
+        {
+          "Al": "1/4",
+          "Si": "3/4"
+        },
+        {
+          "N": "1"
+        },
+        {
+          "N": "1"
+        },
+        {
+          "N": "1"
+        },
+        {
+          "N": "1"
+        },
+        {
+          "N": "1"
+        },
+        {
+          "N": "1"
+        },
+        {
+          "N": "1/2",
+          "O": "1/2"
+        },
+        {
+          "N": "1/2",
+          "O": "1/2"
+        },
+        {
+          "O": "1"
+        },
+        {
+          "Si": "1"
+        },
+        {
+          "Si": "1"
+        },
+        {
+          "Sr": "1"
+        }
+      ],
+      "supercell_matrix": [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          2
+        ]
+      ],
+      "explicit_atoms": 64,
+      "required_configurations": 4,
+      "case_id": "dg-72e283617bd8"
+    },
+    {
+      "formula": "Os1.2V0.8",
+      "num_average_sites": 2,
+      "occupancy_vectors": [
+        {
+          "Os": "3/5",
+          "V": "2/5"
+        },
+        {
+          "Os": "3/5",
+          "V": "2/5"
+        }
+      ],
+      "supercell_matrix": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          5,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "explicit_atoms": 10,
+      "required_configurations": 4,
+      "case_id": "dg-976213f0d251"
+    },
+    {
+      "formula": "Mg4O8V2",
+      "num_average_sites": 14,
+      "occupancy_vectors": [
+        {
+          "Mg": "1"
+        },
+        {
+          "Mg": "1"
+        },
+        {
+          "Mg": "1/2",
+          "V": "1/2"
+        },
+        {
+          "Mg": "1/2",
+          "V": "1/2"
+        },
+        {
+          "Mg": "1/2",
+          "V": "1/2"
+        },
+        {
+          "Mg": "1/2",
+          "V": "1/2"
+        },
+        {
+          "O": "1"
+        },
+        {
+          "O": "1"
+        },
+        {
+          "O": "1"
+        },
+        {
+          "O": "1"
+        },
+        {
+          "O": "1"
+        },
+        {
+          "O": "1"
+        },
+        {
+          "O": "1"
+        },
+        {
+          "O": "1"
+        }
+      ],
+      "supercell_matrix": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          3
+        ]
+      ],
+      "explicit_atoms": 84,
+      "required_configurations": 4,
+      "case_id": "dg-0bedcc751571"
+    },
+    {
+      "formula": "Mn2O6Sb1Sc1",
+      "num_average_sites": 10,
+      "occupancy_vectors": [
+        {
+          "Mn": "1"
+        },
+        {
+          "Mn": "1/8",
+          "Sc": "7/8"
+        },
+        {
+          "Mn": "7/8",
+          "Sc": "1/8"
+        },
+        {
+          "O": "1"
+        },
+        {
+          "O": "1"
+        },
+        {
+          "O": "1"
+        },
+        {
+          "O": "1"
+        },
+        {
+          "O": "1"
+        },
+        {
+          "O": "1"
+        },
+        {
+          "Sb": "1"
+        }
+      ],
+      "supercell_matrix": [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          2
+        ]
+      ],
+      "explicit_atoms": 80,
+      "required_configurations": 4,
+      "case_id": "dg-0c9e3e03d2ec"
+    },
+    {
+      "formula": "Cr0.5Mn0.5O3Sr1",
+      "num_average_sites": 5,
+      "occupancy_vectors": [
+        {
+          "Cr": "1/2",
+          "Mn": "1/2"
+        },
+        {
+          "O": "1"
+        },
+        {
+          "O": "1"
+        },
+        {
+          "O": "1"
+        },
+        {
+          "Sr": "1"
+        }
+      ],
+      "supercell_matrix": [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          2
+        ]
+      ],
+      "explicit_atoms": 40,
+      "required_configurations": 4,
+      "case_id": "dg-0d59d9e6ac2f"
+    },
+    {
+      "formula": "Co0.666666666667Nb1.33333333333O4",
+      "num_average_sites": 6,
+      "occupancy_vectors": [
+        {
+          "Co": "1/3",
+          "Nb": "2/3"
+        },
+        {
+          "Co": "1/3",
+          "Nb": "2/3"
+        },
+        {
+          "O": "1"
+        },
+        {
+          "O": "1"
+        },
+        {
+          "O": "1"
+        },
+        {
+          "O": "1"
+        }
+      ],
+      "supercell_matrix": [
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          2
+        ]
+      ],
+      "explicit_atoms": 36,
+      "required_configurations": 4,
+      "case_id": "dg-12d1ee389926"
+    },
+    {
+      "formula": "As1.33333333333Ba1Ni2O8V0.666666666667",
+      "num_average_sites": 13,
+      "occupancy_vectors": [
+        {
+          "As": "2/3",
+          "V": "1/3"
+        },
+        {
+          "As": "2/3",
+          "V": "1/3"
+        },
+        {
+          "Ba": "1"
+        },
+        {
+          "Ni": "1"
+        },
+        {
+          "Ni": "1"
+        },
+        {
+          "O": "1"
+        },
+        {
+          "O": "1"
+        },
+        {
+          "O": "1"
+        },
+        {
+          "O": "1"
+        },
+        {
+          "O": "1"
+        },
+        {
+          "O": "1"
+        },
+        {
+          "O": "1"
+        },
+        {
+          "O": "1"
+        }
+      ],
+      "supercell_matrix": [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "explicit_atoms": 78,
+      "required_configurations": 4,
+      "case_id": "dg-1686290a55e9"
+    },
+    {
+      "formula": "Bi0.5F2Tl0.5",
+      "num_average_sites": 3,
+      "occupancy_vectors": [
+        {
+          "Bi": "1/2",
+          "Tl": "1/2"
+        },
+        {
+          "F": "1"
+        },
+        {
+          "F": "1"
+        }
+      ],
+      "supercell_matrix": [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          2
+        ]
+      ],
+      "explicit_atoms": 24,
+      "required_configurations": 4,
+      "case_id": "dg-22a14cd0e9ba"
+    },
+    {
+      "formula": "Cr0.5Li1.16666666667Mn0.333333333333O2",
+      "num_average_sites": 4,
+      "occupancy_vectors": [
+        {
+          "Cr": "1/2",
+          "Li": "1/6",
+          "Mn": "1/3"
+        },
+        {
+          "Li": "1"
+        },
+        {
+          "O": "1"
+        },
+        {
+          "O": "1"
+        }
+      ],
+      "supercell_matrix": [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "explicit_atoms": 24,
+      "required_configurations": 4,
+      "case_id": "dg-63734860000f"
+    },
+    {
+      "formula": "Cl1N2Na1S1Zr2",
+      "num_average_sites": 7,
+      "occupancy_vectors": [
+        {
+          "Cl": "1/2",
+          "S": "1/2"
+        },
+        {
+          "Cl": "1/2",
+          "S": "1/2"
+        },
+        {
+          "N": "1"
+        },
+        {
+          "N": "1"
+        },
+        {
+          "Na": "1"
+        },
+        {
+          "Zr": "1"
+        },
+        {
+          "Zr": "1"
+        }
+      ],
+      "supercell_matrix": [
+        [
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "explicit_atoms": 56,
+      "required_configurations": 4,
+      "case_id": "dg-76d502400913"
+    },
+    {
+      "formula": "Li0.4Zn1.6",
+      "num_average_sites": 2,
+      "occupancy_vectors": [
+        {
+          "Li": "1/5",
+          "Zn": "4/5"
+        },
+        {
+          "Li": "1/5",
+          "Zn": "4/5"
+        }
+      ],
+      "supercell_matrix": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          5,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "explicit_atoms": 10,
+      "required_configurations": 4,
+      "case_id": "dg-9e6dcf686fab"
+    },
+    {
+      "formula": "Cs2Cu2F12Ga2",
+      "num_average_sites": 18,
+      "occupancy_vectors": [
+        {
+          "Cs": "1"
+        },
+        {
+          "Cs": "1"
+        },
+        {
+          "Cu": "1/2",
+          "Ga": "1/2"
+        },
+        {
+          "Cu": "1/2",
+          "Ga": "1/2"
+        },
+        {
+          "Cu": "1/2",
+          "Ga": "1/2"
+        },
+        {
+          "Cu": "1/2",
+          "Ga": "1/2"
+        },
+        {
+          "F": "1"
+        },
+        {
+          "F": "1"
+        },
+        {
+          "F": "1"
+        },
+        {
+          "F": "1"
+        },
+        {
+          "F": "1"
+        },
+        {
+          "F": "1"
+        },
+        {
+          "F": "1"
+        },
+        {
+          "F": "1"
+        },
+        {
+          "F": "1"
+        },
+        {
+          "F": "1"
+        },
+        {
+          "F": "1"
+        },
+        {
+          "F": "1"
+        }
+      ],
+      "supercell_matrix": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          2
+        ]
+      ],
+      "explicit_atoms": 72,
+      "required_configurations": 4,
+      "case_id": "dg-0ce0ae9a2f99"
+    },
+    {
+      "formula": "Cu1P1S4Zn1",
+      "num_average_sites": 7,
+      "occupancy_vectors": [
+        {
+          "Cu": "1/2",
+          "Zn": "1/2"
+        },
+        {
+          "Cu": "1/2",
+          "Zn": "1/2"
+        },
+        {
+          "P": "1"
+        },
+        {
+          "S": "1"
+        },
+        {
+          "S": "1"
+        },
+        {
+          "S": "1"
+        },
+        {
+          "S": "1"
+        }
+      ],
+      "supercell_matrix": [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          2
+        ]
+      ],
+      "explicit_atoms": 56,
+      "required_configurations": 4,
+      "case_id": "dg-0fd75eb24177"
+    },
+    {
+      "formula": "Fe7O10Si1",
+      "num_average_sites": 18,
+      "occupancy_vectors": [
+        {
+          "Fe": "1"
+        },
+        {
+          "Fe": "1"
+        },
+        {
+          "Fe": "1"
+        },
+        {
+          "Fe": "1"
+        },
+        {
+          "Fe": "1"
+        },
+        {
+          "Fe": "1"
+        },
+        {
+          "Fe": "1/2",
+          "Si": "1/2"
+        },
+        {
+          "Fe": "1/2",
+          "Si": "1/2"
+        },
+        {
+          "O": "1"
+        },
+        {
+          "O": "1"
+        },
+        {
+          "O": "1"
+        },
+        {
+          "O": "1"
+        },
+        {
+          "O": "1"
+        },
+        {
+          "O": "1"
+        },
+        {
+          "O": "1"
+        },
+        {
+          "O": "1"
+        },
+        {
+          "O": "1"
+        },
+        {
+          "O": "1"
+        }
+      ],
+      "supercell_matrix": [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "explicit_atoms": 72,
+      "required_configurations": 4,
+      "case_id": "dg-13f109efa193"
+    },
+    {
+      "formula": "Cs2F6Ni2O6W2",
+      "num_average_sites": 18,
+      "occupancy_vectors": [
+        {
+          "Cs": "1"
+        },
+        {
+          "Cs": "1"
+        },
+        {
+          "F": "1/2",
+          "O": "1/2"
+        },
+        {
+          "F": "1/2",
+          "O": "1/2"
+        },
+        {
+          "F": "1/2",
+          "O": "1/2"
+        },
+        {
+          "F": "1/2",
+          "O": "1/2"
+        },
+        {
+          "F": "1/2",
+          "O": "1/2"
+        },
+        {
+          "F": "1/2",
+          "O": "1/2"
+        },
+        {
+          "F": "1/2",
+          "O": "1/2"
+        },
+        {
+          "F": "1/2",
+          "O": "1/2"
+        },
+        {
+          "F": "1/2",
+          "O": "1/2"
+        },
+        {
+          "F": "1/2",
+          "O": "1/2"
+        },
+        {
+          "F": "1/2",
+          "O": "1/2"
+        },
+        {
+          "F": "1/2",
+          "O": "1/2"
+        },
+        {
+          "Ni": "1/2",
+          "W": "1/2"
+        },
+        {
+          "Ni": "1/2",
+          "W": "1/2"
+        },
+        {
+          "Ni": "1/2",
+          "W": "1/2"
+        },
+        {
+          "Ni": "1/2",
+          "W": "1/2"
+        }
+      ],
+      "supercell_matrix": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          2
+        ]
+      ],
+      "explicit_atoms": 72,
+      "required_configurations": 4,
+      "case_id": "dg-19ec6ec57b71"
+    },
+    {
+      "formula": "Ge3Li2Zn1",
+      "num_average_sites": 6,
+      "occupancy_vectors": [
+        {
+          "Ge": "3/4",
+          "Zn": "1/4"
+        },
+        {
+          "Ge": "3/4",
+          "Zn": "1/4"
+        },
+        {
+          "Ge": "3/4",
+          "Zn": "1/4"
+        },
+        {
+          "Ge": "3/4",
+          "Zn": "1/4"
+        },
+        {
+          "Li": "1"
+        },
+        {
+          "Li": "1"
+        }
+      ],
+      "supercell_matrix": [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          2
+        ]
+      ],
+      "explicit_atoms": 48,
+      "required_configurations": 4,
+      "case_id": "dg-1bd5c5bb7041"
+    },
+    {
+      "formula": "Mn1Pd1Te1",
+      "num_average_sites": 3,
+      "occupancy_vectors": [
+        {
+          "Mn": "1/2",
+          "Te": "1/2"
+        },
+        {
+          "Mn": "1/2",
+          "Te": "1/2"
+        },
+        {
+          "Pd": "1"
+        }
+      ],
+      "supercell_matrix": [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          2
+        ]
+      ],
+      "explicit_atoms": 24,
+      "required_configurations": 4,
+      "case_id": "dg-22bdff813260"
+    },
+    {
+      "formula": "Ag0.333333333333Pb0.333333333333Sb0.333333333333Se1",
+      "num_average_sites": 2,
+      "occupancy_vectors": [
+        {
+          "Ag": "1/3",
+          "Pb": "1/3",
+          "Sb": "1/3"
+        },
+        {
+          "Se": "1"
+        }
+      ],
+      "supercell_matrix": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          3
+        ]
+      ],
+      "explicit_atoms": 12,
+      "required_configurations": 4,
+      "case_id": "dg-6b5b16012f3c"
+    }
+  ]
+}

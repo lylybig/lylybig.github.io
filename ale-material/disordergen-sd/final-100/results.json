@@ -1,0 +1,74 @@
+{
+  "data_protocol": "DisorderGen-SD expanded-500-v0.1",
+  "parent_tasks": 100,
+  "requested_agent_configurations": 1200,
+  "fixed_reference_configurations": 400,
+  "models": [
+    {
+      "model": "gpt-6.1-sol",
+      "cases": 100,
+      "requested_configurations": 400,
+      "passing_configurations": 0,
+      "score": 0.0,
+      "fully_successful_cases": 0,
+      "full_case_success_rate": 0.0,
+      "structure_valid_cases": 100,
+      "disorder_valid_cases": 100,
+      "fully_conformant_cases": 100
+    },
+    {
+      "model": "gpt-5.6-luna",
+      "cases": 100,
+      "requested_configurations": 400,
+      "passing_configurations": 0,
+      "score": 0.0,
+      "fully_successful_cases": 0,
+      "full_case_success_rate": 0.0,
+      "structure_valid_cases": 100,
+      "disorder_valid_cases": 100,
+      "fully_conformant_cases": 100
+    },
+    {
+      "model": "gpt-6.2-astra",
+      "cases": 100,
+      "requested_configurations": 400,
+      "passing_configurations": 2,
+      "score": 0.5,
+      "fully_successful_cases": 0,
+      "full_case_success_rate": 0.0,
+      "structure_valid_cases": 100,
+      "disorder_valid_cases": 100,
+      "fully_conformant_cases": 100
+    }
+  ],
+  "batch_provenance": [
+    {
+      "batch": "batch-001",
+      "grading_job_id": "44421121",
+      "score_sha256": "cdd410b34fac40767c07dc25fe746ba5b9ab52fdf7a2d801cf1dafaa8694c276"
+    },
+    {
+      "batch": "batch-002",
+      "grading_job_id": "44421122",
+      "score_sha256": "cca0fff63b656069be3f84f2b68e7a3f2babc81a4eac72a8e39e85903f9e539f"
+    },
+    {
+      "batch": "batch-003",
+      "grading_job_id": "44421123",
+      "score_sha256": "d224a382a61be4726bdff937affc5651090dcda404618648552f95271f6f6bec"
+    },
+    {
+      "batch": "batch-004",
+      "grading_job_id": "44421124",
+      "score_sha256": "4a1b6e7274ece304565c9502910fe5425d6b1db99ae9b8e76af554704ae8af8b"
+    }
+  ],
+  "all_scores_from_original_delivered_structures": true,
+  "metric_preannounced": true,
+  "evaluator_relaxation": false,
+  "dft_performed": false,
+  "neural_network_training": false,
+  "generation_replicates_per_case_per_model": 1,
+  "score_rule": "100 * equal mean over all 100 requested cases of (joint-passing configurations / 4)",
+  "interpretation": "Raw fixed-potential acceptance; not proof of thermodynamic/dynamical stability or synthesizability."
+}

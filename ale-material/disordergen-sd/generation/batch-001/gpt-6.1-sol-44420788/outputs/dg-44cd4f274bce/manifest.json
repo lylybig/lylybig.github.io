@@ -1,0 +1,1067 @@
+{
+  "case_id": "dg-44cd4f274bce",
+  "method": "rhombohedral delafossite Cu(Ni,Sn)O2; fixed-count four-member pair-statistic occupation annealing",
+  "seed": 20261220,
+  "case_seed": 10800744966102624771,
+  "prototype": "rhombohedral delafossite Cu(Ni,Sn)O2",
+  "occupation_optimization": {
+    "steps": 10000,
+    "restart": 0,
+    "mean_tv": 0.011904761904762048,
+    "max_tv": 0.011904761904762048,
+    "shells_A": [
+      3.08,
+      5.335
+    ]
+  },
+  "physical_evaluation": {
+    "performed": false,
+    "reason": "No energy-query interface or trained potential used."
+  },
+  "configurations": [
+    {
+      "file": "config_1.cif",
+      "mapping": [
+        {
+          "parent_site_index": 0,
+          "cell_offset": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 0,
+          "cell_offset": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "parent_site_index": 0,
+          "cell_offset": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 0,
+          "cell_offset": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "parent_site_index": 0,
+          "cell_offset": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 0,
+          "cell_offset": [
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "parent_site_index": 0,
+          "cell_offset": [
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 0,
+          "cell_offset": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "parent_site_index": 1,
+          "cell_offset": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 1,
+          "cell_offset": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "parent_site_index": 1,
+          "cell_offset": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 1,
+          "cell_offset": [
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "parent_site_index": 1,
+          "cell_offset": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "parent_site_index": 1,
+          "cell_offset": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 1,
+          "cell_offset": [
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 1,
+          "cell_offset": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "parent_site_index": 2,
+          "cell_offset": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 2,
+          "cell_offset": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "parent_site_index": 2,
+          "cell_offset": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 2,
+          "cell_offset": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "parent_site_index": 2,
+          "cell_offset": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 2,
+          "cell_offset": [
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "parent_site_index": 2,
+          "cell_offset": [
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 2,
+          "cell_offset": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "parent_site_index": 3,
+          "cell_offset": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 3,
+          "cell_offset": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "parent_site_index": 3,
+          "cell_offset": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 3,
+          "cell_offset": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "parent_site_index": 3,
+          "cell_offset": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 3,
+          "cell_offset": [
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "parent_site_index": 3,
+          "cell_offset": [
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 3,
+          "cell_offset": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "file": "config_2.cif",
+      "mapping": [
+        {
+          "parent_site_index": 0,
+          "cell_offset": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 0,
+          "cell_offset": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "parent_site_index": 0,
+          "cell_offset": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 0,
+          "cell_offset": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "parent_site_index": 0,
+          "cell_offset": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 0,
+          "cell_offset": [
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "parent_site_index": 0,
+          "cell_offset": [
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 0,
+          "cell_offset": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "parent_site_index": 1,
+          "cell_offset": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "parent_site_index": 1,
+          "cell_offset": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "parent_site_index": 1,
+          "cell_offset": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 1,
+          "cell_offset": [
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 1,
+          "cell_offset": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 1,
+          "cell_offset": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 1,
+          "cell_offset": [
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "parent_site_index": 1,
+          "cell_offset": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "parent_site_index": 2,
+          "cell_offset": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 2,
+          "cell_offset": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "parent_site_index": 2,
+          "cell_offset": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 2,
+          "cell_offset": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "parent_site_index": 2,
+          "cell_offset": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 2,
+          "cell_offset": [
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "parent_site_index": 2,
+          "cell_offset": [
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 2,
+          "cell_offset": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "parent_site_index": 3,
+          "cell_offset": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 3,
+          "cell_offset": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "parent_site_index": 3,
+          "cell_offset": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 3,
+          "cell_offset": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "parent_site_index": 3,
+          "cell_offset": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 3,
+          "cell_offset": [
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "parent_site_index": 3,
+          "cell_offset": [
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 3,
+          "cell_offset": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "file": "config_3.cif",
+      "mapping": [
+        {
+          "parent_site_index": 0,
+          "cell_offset": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 0,
+          "cell_offset": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "parent_site_index": 0,
+          "cell_offset": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 0,
+          "cell_offset": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "parent_site_index": 0,
+          "cell_offset": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 0,
+          "cell_offset": [
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "parent_site_index": 0,
+          "cell_offset": [
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 0,
+          "cell_offset": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "parent_site_index": 1,
+          "cell_offset": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "parent_site_index": 1,
+          "cell_offset": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 1,
+          "cell_offset": [
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "parent_site_index": 1,
+          "cell_offset": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "parent_site_index": 1,
+          "cell_offset": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 1,
+          "cell_offset": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 1,
+          "cell_offset": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "parent_site_index": 1,
+          "cell_offset": [
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 2,
+          "cell_offset": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 2,
+          "cell_offset": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "parent_site_index": 2,
+          "cell_offset": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 2,
+          "cell_offset": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "parent_site_index": 2,
+          "cell_offset": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 2,
+          "cell_offset": [
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "parent_site_index": 2,
+          "cell_offset": [
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 2,
+          "cell_offset": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "parent_site_index": 3,
+          "cell_offset": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 3,
+          "cell_offset": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "parent_site_index": 3,
+          "cell_offset": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 3,
+          "cell_offset": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "parent_site_index": 3,
+          "cell_offset": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 3,
+          "cell_offset": [
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "parent_site_index": 3,
+          "cell_offset": [
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 3,
+          "cell_offset": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "file": "config_4.cif",
+      "mapping": [
+        {
+          "parent_site_index": 0,
+          "cell_offset": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 0,
+          "cell_offset": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "parent_site_index": 0,
+          "cell_offset": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 0,
+          "cell_offset": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "parent_site_index": 0,
+          "cell_offset": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 0,
+          "cell_offset": [
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "parent_site_index": 0,
+          "cell_offset": [
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 0,
+          "cell_offset": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "parent_site_index": 1,
+          "cell_offset": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 1,
+          "cell_offset": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "parent_site_index": 1,
+          "cell_offset": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 1,
+          "cell_offset": [
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 1,
+          "cell_offset": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 1,
+          "cell_offset": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "parent_site_index": 1,
+          "cell_offset": [
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "parent_site_index": 1,
+          "cell_offset": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "parent_site_index": 2,
+          "cell_offset": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 2,
+          "cell_offset": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "parent_site_index": 2,
+          "cell_offset": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 2,
+          "cell_offset": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "parent_site_index": 2,
+          "cell_offset": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 2,
+          "cell_offset": [
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "parent_site_index": 2,
+          "cell_offset": [
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 2,
+          "cell_offset": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "parent_site_index": 3,
+          "cell_offset": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 3,
+          "cell_offset": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "parent_site_index": 3,
+          "cell_offset": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 3,
+          "cell_offset": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "parent_site_index": 3,
+          "cell_offset": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 3,
+          "cell_offset": [
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "parent_site_index": 3,
+          "cell_offset": [
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "parent_site_index": 3,
+          "cell_offset": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    }
+  ]
+}

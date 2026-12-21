@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Cr4Fe0.8Cu1.2S8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.063996744054
+_cell_length_b   7.063996744054
+_cell_length_c   7.063996744054
+_cell_angle_alpha   60.000000000000
+_cell_angle_beta   60.000000000000
+_cell_angle_gamma   60.000000000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cr4Fe0.8Cu1.2S8
+_chemical_formula_sum   'Cr4 Fe0.8 Cu1.2 S8'
+_cell_volume   249.250749750000
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cr  Cr0  1  0.000000000000  0.500000000000  0.500000000000  1.0
+  Cr  Cr1  1  0.500000000000  0.000000000000  0.500000000000  1.0
+  Cr  Cr2  1  0.500000000000  0.500000000000  0.000000000000  1.0
+  Cr  Cr3  1  0.500000000000  0.500000000000  0.500000000000  1.0
+  Fe  Fe4  1  0.125000000000  0.125000000000  0.125000000000  0.4
+  Cu  Cu5  1  0.125000000000  0.125000000000  0.125000000000  0.6
+  Fe  Fe6  1  0.875000000000  0.875000000000  0.875000000000  0.4
+  Cu  Cu7  1  0.875000000000  0.875000000000  0.875000000000  0.6
+  S  S8  1  0.258000000000  0.258000000000  0.258000000000  1.0
+  S  S9  1  0.258000000000  0.258000000000  0.726000000000  1.0
+  S  S10  1  0.258000000000  0.726000000000  0.258000000000  1.0
+  S  S11  1  0.274000000000  0.742000000000  0.742000000000  1.0
+  S  S12  1  0.726000000000  0.258000000000  0.258000000000  1.0
+  S  S13  1  0.742000000000  0.274000000000  0.742000000000  1.0
+  S  S14  1  0.742000000000  0.742000000000  0.274000000000  1.0
+  S  S15  1  0.742000000000  0.742000000000  0.742000000000  1.0

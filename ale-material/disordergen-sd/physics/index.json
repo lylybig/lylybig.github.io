@@ -1,0 +1,26 @@
+{
+  "complete_agent_singlepoints": 1200,
+  "batches": [
+    {
+      "batch": "batch-001",
+      "file": "physics/batch-001/model-results.json",
+      "complete_agent_singlepoints": 300
+    },
+    {
+      "batch": "batch-002",
+      "file": "physics/batch-002/model-results.json",
+      "complete_agent_singlepoints": 300
+    },
+    {
+      "batch": "batch-003",
+      "file": "physics/batch-003/model-results.json",
+      "complete_agent_singlepoints": 300
+    },
+    {
+      "batch": "batch-004",
+      "file": "physics/batch-004/model-results.json",
+      "complete_agent_singlepoints": 300
+    }
+  ],
+  "scope": "Public model-output slice. Full force/stress arrays and actual parsed input structures are preserved; website paths are adjusted for this publication."
+}

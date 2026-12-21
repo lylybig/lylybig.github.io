@@ -1,0 +1,48 @@
+# generated using pymatgen
+data_TiNbSbO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.19954039
+_cell_length_b   4.94835486
+_cell_length_c   9.84647262
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   TiNbSbO6
+_chemical_formula_sum   'Ti2 Nb2 Sb2 O12'
+_cell_volume   253.34157712
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ti  Ti0  1  0.34774958  0.35719152  0.43379615  0.5
+  Nb  Nb1  1  0.34774958  0.35719152  0.43379615  0.5
+  Ti  Ti2  1  0.87520920  0.88189417  0.94455204  0.5
+  Nb  Nb3  1  0.87520920  0.88189417  0.94455204  0.5
+  Ti  Ti4  1  0.34804748  0.40485735  0.06815267  0.5
+  Nb  Nb5  1  0.34804748  0.40485735  0.06815267  0.5
+  Ti  Ti6  1  0.86773680  0.90709092  0.32409694  0.5
+  Nb  Nb7  1  0.86773680  0.90709092  0.32409694  0.5
+  O  O8  1  0.37542055  0.89071974  0.67800812  1.0
+  O  O9  1  0.86903204  0.39492345  0.68706786  1.0
+  O  O10  1  0.36011783  0.89767659  0.17479655  1.0
+  O  O11  1  0.90101929  0.40016234  0.18393481  1.0
+  O  O12  1  0.37756646  0.40294181  0.69683423  1.0
+  O  O13  1  0.40035616  0.86141301  0.45325214  1.0
+  O  O14  1  0.34564053  0.88038740  0.92500428  1.0
+  O  O15  1  0.88406207  0.40582733  0.43263954  1.0
+  O  O16  1  0.85529588  0.39317519  0.94467459  1.0
+  O  O17  1  0.87844209  0.87079853  0.57535214  1.0
+  O  O18  1  0.10407170  0.09669602  0.80625381  1.0
+  O  O19  1  0.14627705  0.60382189  0.80906230  1.0
+  Sb  Sb20  1  0.64925170  0.09774505  0.82638771  1.0
+  Sb  Sb21  1  0.63867889  0.63454512  0.82650290  1.0

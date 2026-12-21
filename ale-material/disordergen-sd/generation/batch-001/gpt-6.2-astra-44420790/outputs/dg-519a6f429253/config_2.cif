@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Li3FeIrO5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.0988253004
+_cell_length_b   25.4941265020
+_cell_length_c   9.7479255628
+_cell_angle_alpha   17.0793062692
+_cell_angle_beta   30.0415203110
+_cell_angle_gamma   34.1586125383
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li3FeIrO5
+_chemical_formula_sum   'Li6 Fe2 Ir2 O10'
+_cell_volume   186.3089973807
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  1.0000000000  0.0052335718  0.9869160705  1
+  Li  Li1  1  0.0000000000  0.1947664282  0.0130839295  1
+  Li  Li2  1  0.0000000000  0.4005191583  0.9987021041  1
+  Li  Li3  1  0.0000000000  0.6000000000  0.0000000000  1
+  Li  Li4  1  1.0000000000  0.7994808417  0.0012978959  1
+  Fe  Fe5  1  0.5000000000  0.0004226137  0.4989434658  1
+  Fe  Fe6  1  0.5000000000  0.1995773863  0.5010565342  1
+  Ir  Ir7  1  0.5000000000  0.4007494537  0.4981263658  1
+  Li  Li8  1  0.5000000000  0.6000000000  0.5000000000  1
+  Ir  Ir9  1  0.5000000000  0.7992505463  0.5018736342  1
+  O  O10  1  0.2431889308  0.9981239114  0.2441090480  1
+  O  O11  1  0.2431889308  0.2018760886  0.2347286049  1
+  O  O12  1  0.2330707864  0.3949544308  0.2607087334  1
+  O  O13  1  0.2574805656  0.6000000000  0.2349727260  1
+  O  O14  1  0.2330707864  0.8050455692  0.2354808877  1
+  O  O15  1  0.7568110692  0.9981239114  0.7652713951  1
+  O  O16  1  0.7568110692  0.2018760886  0.7558909520  1
+  O  O17  1  0.7669292136  0.3949544308  0.7645191123  1
+  O  O18  1  0.7425194344  0.6000000000  0.7650272740  1
+  O  O19  1  0.7669292136  0.8050455692  0.7392912666  1

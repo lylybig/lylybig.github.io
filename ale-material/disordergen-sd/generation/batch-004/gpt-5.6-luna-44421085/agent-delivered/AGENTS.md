@@ -1,0 +1,1 @@
+Follow INSTRUCTIONS.md, cases.json and METRIC.md. Work only under /work. Do not modify immutable task inputs or validator/metric files. Generate actual structures and reproducible code. Do not train neural networks, retrieve external structures, read credentials, call other models or delegate.

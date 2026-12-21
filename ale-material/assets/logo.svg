@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="ALE Materials crystal cell">
+<rect x="2" y="2" width="196" height="196" rx="28" fill="#f1f2e8"/>
+<g fill="none" stroke="#8ca99a" stroke-width="3" stroke-linejoin="round">
+<path d="M42 65 100 32 158 65 158 133 100 167 42 133Z"/>
+<path d="m42 65 58 34 58-34M100 99v68M42 133l58-34 58 34"/>
+<path d="M100 32v67" stroke-dasharray="5 6"/></g>
+<g fill="#173b3c"><circle cx="42" cy="65" r="9"/><circle cx="158" cy="65" r="9"/>
+<circle cx="100" cy="167" r="9"/><circle cx="100" cy="99" r="11"/></g>
+<g fill="#b97b4b"><circle cx="100" cy="32" r="9"/><circle cx="42" cy="133" r="9"/>
+<circle cx="158" cy="133" r="9"/></g></svg>

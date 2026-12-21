@@ -1,0 +1,31 @@
+# generated using pymatgen
+data_Sr1Si0.8Ge1.2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   1.26398532
+_cell_length_b   6.01461613
+_cell_length_c   5.98408508
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sr1Si0.8Ge1.2
+_chemical_formula_sum   'Sr1 Si0.8 Ge1.2'
+_cell_volume   45.49332755
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Si  Si0  1  0.55429563  0.51219061  0.49085982  0.4
+  Ge  Ge1  1  0.55429563  0.51219061  0.49085982  0.6
+  Si  Si2  1  0.50208134  0.09571620  0.10930690  0.4
+  Ge  Ge3  1  0.50208134  0.09571620  0.10930690  0.6
+  Sr  Sr4  1  0.53059385  0.71051337  0.89965882  1.0

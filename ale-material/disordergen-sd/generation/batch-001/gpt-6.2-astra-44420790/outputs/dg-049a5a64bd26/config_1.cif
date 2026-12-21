@@ -1,0 +1,41 @@
+# generated using pymatgen
+data_Sr5(Si2Ge3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   21.0000000000
+_cell_length_b   7.2746133918
+_cell_length_c   6.5222772097
+_cell_angle_alpha   56.1048844349
+_cell_angle_beta   130.0867613137
+_cell_angle_gamma   150.0000000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sr5(Si2Ge3)2
+_chemical_formula_sum   'Sr5 Si4 Ge6'
+_cell_volume   381.1533686640
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr  Sr0  1  0.9935181962  0.9882803135  0.9986700261  1
+  Sr  Sr1  1  0.1962817725  0.9907928806  0.9987789187  1
+  Sr  Sr2  1  0.4037182275  0.0092071194  0.0012210813  1
+  Sr  Sr3  1  0.6064818038  0.0117196865  0.0013299739  1
+  Sr  Sr4  1  0.8000000000  1.0000000000  0.0000000000  1
+  Ge  Ge5  1  0.0837505760  0.6620501806  0.4346191671  1
+  Ge  Ge6  1  0.2857426912  0.6649656074  0.4316951473  1
+  Ge  Ge7  1  0.4890507144  0.6742667510  0.4295660015  1
+  Si  Si8  1  0.6896950027  0.6716660161  0.4331297092  1
+  Si  Si9  1  0.8847610156  0.6603847782  0.4359899749  1
+  Ge  Ge10  1  0.1109492856  0.3257332490  0.5704339985  1
+  Ge  Ge11  1  0.3142573088  0.3350343926  0.5683048527  1
+  Ge  Ge12  1  0.5162494240  0.3379498194  0.5653808329  1
+  Si  Si13  1  0.7152389844  0.3396152218  0.5640100251  1
+  Si  Si14  1  0.9103049973  0.3283339839  0.5668702908  1

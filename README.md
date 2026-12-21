@@ -1,6 +1,6 @@
 # Liang Yan 的个人主页
 
-[个人主页](https://divinyan.com/) · [ALE Bio](https://divinyan.com/ale-bio/) · [ALE Healthcare](https://divinyan.com/ale-healthcare/) · [ALE Alignment](https://divinyan.com/ale-alignment/) · [科研计划中心](https://divinyan.com/planner/)
+[个人主页](https://divinyan.com/) · [ALE Bio](https://divinyan.com/ale-bio/) · [ALE Healthcare](https://divinyan.com/ale-healthcare/) · [ALE Alignment](https://divinyan.com/ale-alignment/) · [ALE Materials](https://divinyan.com/ale-material/) · [科研计划中心](https://divinyan.com/planner/)
 
 科研秘书的全部计划、数据、复盘和维护脚本统一保存在 [planner/](planner/README.md)。
 
@@ -28,3 +28,9 @@
 ## ALE Alignment
 
 - One Retest · 研究 Agent 能否教会语言模型独立审查实验结论？ [中文](https://divinyan.com/ale-alignment/one-retest.html) · [English](https://divinyan.com/ale-alignment/one-retest.html?lang=en)
+
+## ALE Materials
+
+- [项目首页](https://divinyan.com/ale-material/)
+- [无序晶体设计 · DisorderGen-SD](https://divinyan.com/ale-material/disordergen-sd/)
+- [页面与公开附件说明](ale-material/README.md)

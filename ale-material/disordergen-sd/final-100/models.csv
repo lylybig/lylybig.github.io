@@ -1,0 +1,4 @@
+model,cases,requested_configurations,passing_configurations,score,fully_successful_cases,full_case_success_rate,structure_valid_cases,disorder_valid_cases,fully_conformant_cases
+gpt-6.1-sol,100,400,0,0.0,0,0.0,100,100,100
+gpt-5.6-luna,100,400,0,0.0,0,0.0,100,100,100
+gpt-6.2-astra,100,400,2,0.5,0,0.0,100,100,100

@@ -1,0 +1,62 @@
+{
+  "version": "1.0.0",
+  "input": "Original delivered average.cif and four explicit config_*.cif files; coordinates, cell and species are frozen.",
+  "calculator": "MatterSim-v1.0.0-5M",
+  "checkpoint_sha256": "e3df9fa708725e3d453140646c7d1838324b347a3d1214cf1440522146f872b5",
+  "geometry_optimization_steps": 0,
+  "dft_performed": false,
+  "neural_network_training": false,
+  "target_external_pressure_GPa": 0.0,
+  "energy_excess_limit_eV_atom": 0.05,
+  "max_force_limit_eV_A": 0.05,
+  "max_abs_principal_stress_limit_GPa": 0.5,
+  "mean_pair_TV_limit": 0.05,
+  "max_pair_TV_limit": 0.2,
+  "minimum_informative_pair_groups": 1,
+  "comparison_absolute_tolerance": 1e-10,
+  "geometry": {
+    "minimum_periodic_pair_distance_A": 0.7,
+    "density_g_cm3": [
+      0.2,
+      30.0
+    ],
+    "minimum_absolute_cell_determinant_A3": 1e-06,
+    "supercell_lattice_rtol": 1e-05,
+    "supercell_lattice_atol_A": 1e-05,
+    "parent_mapping": "Each atom must map to its unique nearest periodic ideal parent/image site, with a 1e-5 A distance separation from other sites. Local displacements are allowed.",
+    "counts": "Exact target counts per parent site and per configuration, one representative of every supercell image coset."
+  },
+  "duplicates": {
+    "ltol": 0.01,
+    "stol": 0.1,
+    "angle_tol": 1,
+    "primitive_cell": false,
+    "scale": false,
+    "attempt_supercell": false
+  },
+  "disorder_definition": "disorder_v1.py: on ideal sites expanded from the average structure, within 6 A exclude ordered/mixed pairs and pairs of the same explicit occupation variable; then select the first three mixed/mixed distance shells, group by distance and occupancy-vector types, and compare equally weighted empirical frequencies with exact fixed-count finite-population pair expectations using TV. Average and maximum TV are over these groups.",
+  "reference": "Fixed same-composition source ensemble, four configurations equally weighted, evaluated by the same frozen potential; reference coordinates may not enter agent inputs.",
+  "configuration_pass": "Case conformance and disorder gates AND energy excess <=0.05 eV/atom AND max atomic force norm <=0.05 eV/A AND max absolute principal stress <=0.5 GPa.",
+  "primary_score": "100 * mean_over_cases(mean_over_all_4_requested_configurations(configuration_pass))",
+  "full_task_success": "A case succeeds only if all four requested configurations pass; report the mean of this flag separately.",
+  "failure_rules": {
+    "invalid_structure": "Case gate fails; all four case configurations score zero.",
+    "missing_duplicate_or_wrong_count": "Case gate fails; all four case configurations score zero.",
+    "model_nonfinite_or_calculation_failure": "Affected configuration scores zero; retain its failure and the requested denominator.",
+    "infrastructure_failure": "One identical-input retry; unresolved service failures invalidate the evaluation run, not the model.",
+    "missing_requested_output": "Scores zero; never drop it from the denominator."
+  },
+  "diagnostics": [
+    "composition/geometry validity",
+    "mean and max occupation-pair TV",
+    "symmetry-unique configuration count",
+    "raw energy per atom and same-composition energy excess",
+    "atomic force maximum and RMS",
+    "full stress tensor and principal stresses",
+    "per-configuration pass flags and failure reasons",
+    "calculation coverage and source/checkpoint hashes"
+  ],
+  "interpretation": "A defined zero-pressure, ideal-random-occupation surrogate benchmark criterion; not a claim of thermodynamic, dynamical or synthesis stability.",
+  "evaluation_history": "v1.0 was defined after the current three model runs. Their v1 scores are retrospective. Future benchmark runs must receive this contract before generation; changes require a new version.",
+  "contract_sha256": "195d0a9b50dfbf02ef0a52257a36929d2772e999bfc5adaddacc604187502e0e"
+}

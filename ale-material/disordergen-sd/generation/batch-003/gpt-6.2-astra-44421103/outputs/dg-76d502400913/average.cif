@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_NaZr2SN2Cl
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.680000000000
+_cell_length_b   3.680000000000
+_cell_length_c   9.257117982036
+_cell_angle_alpha   78.535194627464
+_cell_angle_beta   90.000000000000
+_cell_angle_gamma   120.000000000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NaZr2SN2Cl
+_chemical_formula_sum   'Na1 Zr2 S1 N2 Cl1'
+_cell_volume   105.669842478176
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  S  S0  1  0.098039215686  0.196078431373  0.705882352941  0.5
+  Cl  Cl1  1  0.098039215686  0.196078431373  0.705882352941  0.5
+  S  S2  1  0.901960784314  0.803921568627  0.294117647059  0.5
+  Cl  Cl3  1  0.901960784314  0.803921568627  0.294117647059  0.5
+  N  N4  1  0.378838327784  0.757676655568  0.863485016648  1.0
+  N  N5  1  0.621161672216  0.242323344432  0.136514983352  1.0
+  Na  Na6  1  0.500000000000  0.000000000000  0.500000000000  1.0
+  Zr  Zr7  1  0.701812800592  0.403625601184  0.894561598224  1.0
+  Zr  Zr8  1  0.298187199408  0.596374398816  0.105438401776  1.0

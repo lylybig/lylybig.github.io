@@ -1,0 +1,3 @@
+*.cif -text -diff
+*.extxyz -text -diff
+*.zip -text -diff

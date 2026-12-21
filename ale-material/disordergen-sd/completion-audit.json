@@ -1,0 +1,240 @@
+{
+  "status": "passed",
+  "parent_tasks": 100,
+  "requested_agent_configurations": 1200,
+  "available_original_explicit_configurations": 1200,
+  "fixed_references_verified": 400,
+  "all_300_model_case_denominators_verified": true,
+  "delivery_file_hashes_verified": 2216,
+  "physical_runs": [
+    {
+      "job_id": "44421121",
+      "batch": "batch-001",
+      "metadata_sha256": "7150fae62224ebbda392ae42eeab8d2d3d597662da8cbec3cf32652c85b6210e",
+      "raw_sha256": "663c23a50058f2e2ba30ab5935a505a88fa737696764e08938eee58b84b36466",
+      "points": 400,
+      "complete_points": 400,
+      "device": "cuda",
+      "cuda_device": "Quadro RTX 6000",
+      "versions": {
+        "mattersim": "1.2.0",
+        "torch": "2.5.1+cu121",
+        "ase": "3.26.0",
+        "numpy": "2.3.4",
+        "pymatgen": "2025.10.7"
+      },
+      "model_weights_sha256": "783c0014702882c28db5b061cc9ffaa3361c24bcc7b6f6a230148fb6929c8642"
+    },
+    {
+      "job_id": "44421122",
+      "batch": "batch-002",
+      "metadata_sha256": "d3b32f5bed9113570d47fe78c58586581d082d9562e8ff5510341958ea328bd6",
+      "raw_sha256": "cda5c0af6b697635f3803d067371cf9698c5a542f2722589f896d25b3a28f267",
+      "points": 400,
+      "complete_points": 400,
+      "device": "cuda",
+      "cuda_device": "Quadro RTX 6000",
+      "versions": {
+        "mattersim": "1.2.0",
+        "torch": "2.5.1+cu121",
+        "ase": "3.26.0",
+        "numpy": "2.3.4",
+        "pymatgen": "2025.10.7"
+      },
+      "model_weights_sha256": "783c0014702882c28db5b061cc9ffaa3361c24bcc7b6f6a230148fb6929c8642"
+    },
+    {
+      "job_id": "44421123",
+      "batch": "batch-003",
+      "metadata_sha256": "7e423021271f0eb9134a6df667d14df8a8a22f46d9f20faa1d9175a0055a67fa",
+      "raw_sha256": "f6e066c7e2c4e415883f56aac334ad7b112a51ee4c498e1f2397fee232f5a105",
+      "points": 400,
+      "complete_points": 400,
+      "device": "cuda",
+      "cuda_device": "Quadro RTX 6000",
+      "versions": {
+        "mattersim": "1.2.0",
+        "torch": "2.5.1+cu121",
+        "ase": "3.26.0",
+        "numpy": "2.3.4",
+        "pymatgen": "2025.10.7"
+      },
+      "model_weights_sha256": "783c0014702882c28db5b061cc9ffaa3361c24bcc7b6f6a230148fb6929c8642"
+    },
+    {
+      "job_id": "44421124",
+      "batch": "batch-004",
+      "metadata_sha256": "4ddde275bda6b646ee0979aacc61a6395f21c0dd43c22a60991d3d7743bb8796",
+      "raw_sha256": "488db2426689b75e5a631dc6aadd79a91ef6f0e9a5d613e6527899cf42be3172",
+      "points": 400,
+      "complete_points": 400,
+      "device": "cuda",
+      "cuda_device": "Quadro RTX 6000",
+      "versions": {
+        "mattersim": "1.2.0",
+        "torch": "2.5.1+cu121",
+        "ase": "3.26.0",
+        "numpy": "2.3.4",
+        "pymatgen": "2025.10.7"
+      },
+      "model_weights_sha256": "783c0014702882c28db5b061cc9ffaa3361c24bcc7b6f6a230148fb6929c8642"
+    }
+  ],
+  "native_runs": [
+    {
+      "model": "gpt-6.1-sol",
+      "batch": "batch-001",
+      "job_id": "44420788",
+      "model_returncode": 0,
+      "original_byte_reproduced": true,
+      "execution_sha256": "f69e7f263e6066f143803ed8d68df6adb2945fd6b182efc4bcc36011a26aebf2"
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "batch": "batch-002",
+      "job_id": "44421064",
+      "model_returncode": 0,
+      "original_byte_reproduced": true,
+      "execution_sha256": "b44042f697ebd874634b6e545a0257ccf6d41a0dd27866ff2dffb5081c6695a3"
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "batch": "batch-003",
+      "job_id": "44421065",
+      "model_returncode": 0,
+      "original_byte_reproduced": true,
+      "execution_sha256": "5e82b043a6abe35c59c89e35bd909b4112391f90fe64507942566cc39ba08489"
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "batch": "batch-004",
+      "job_id": "44421066",
+      "model_returncode": 0,
+      "original_byte_reproduced": true,
+      "execution_sha256": "f05622d0b7db770346ac77ba2d53e9f13183f0bf1c11b46b99a467e32b9b0dfe"
+    },
+    {
+      "model": "gpt-5.6-luna",
+      "batch": "batch-001",
+      "job_id": "44420789",
+      "model_returncode": 0,
+      "original_byte_reproduced": true,
+      "execution_sha256": "bcfb518bdff61bc7da1a58533a849e0712f8197d8373a19f3e7437f2e3ebb70f"
+    },
+    {
+      "model": "gpt-5.6-luna",
+      "batch": "batch-002",
+      "job_id": "44421083",
+      "model_returncode": 0,
+      "original_byte_reproduced": true,
+      "execution_sha256": "3054a64720f8f3c752f9a30ae857a9c18aa9fbfb221937f385615f75a84685fe"
+    },
+    {
+      "model": "gpt-5.6-luna",
+      "batch": "batch-003",
+      "job_id": "44421084",
+      "model_returncode": 0,
+      "original_byte_reproduced": true,
+      "execution_sha256": "cdc8e692af8c0204684d5abfb0e28a012ec28fba849adda458de9d68b354c681"
+    },
+    {
+      "model": "gpt-5.6-luna",
+      "batch": "batch-004",
+      "job_id": "44421085",
+      "model_returncode": 0,
+      "original_byte_reproduced": true,
+      "execution_sha256": "005bc3703a98e09f848ab9ca6d6ba88aca4c5894939c4735c46bca6c378d6f9d"
+    },
+    {
+      "model": "gpt-6.2-astra",
+      "batch": "batch-001",
+      "job_id": "44420790",
+      "model_returncode": 0,
+      "original_byte_reproduced": true,
+      "execution_sha256": "2fdfd6becdf8a69eefe6bf5a6a9baf7925bca48ac000591d01691eb73a386e0c"
+    },
+    {
+      "model": "gpt-6.2-astra",
+      "batch": "batch-002",
+      "job_id": "44421102",
+      "model_returncode": 0,
+      "original_byte_reproduced": true,
+      "execution_sha256": "61f42ee7d3062fab8e72f050627af646595711586824e2afe518154a51ffb1dd"
+    },
+    {
+      "model": "gpt-6.2-astra",
+      "batch": "batch-003",
+      "job_id": "44421103",
+      "model_returncode": 0,
+      "original_byte_reproduced": true,
+      "execution_sha256": "5c2eeeb47b3a10bb14a19033b542056c892adfca28b94d126b8ee5f2a548f00b"
+    },
+    {
+      "model": "gpt-6.2-astra",
+      "batch": "batch-004",
+      "job_id": "44421104",
+      "model_returncode": 0,
+      "original_byte_reproduced": true,
+      "execution_sha256": "0e22f5089a93fdd8227a144d021bb68468eb54be941002d1685f23bcc889c0f1"
+    }
+  ],
+  "original_geometry_and_model_weights_verified": true,
+  "actual_grading_input_manifests_and_cifs_verified": true,
+  "public_inputs_and_protected_protocol_unchanged": true,
+  "frozen_metric_sources_match_preannounced_inputs": true,
+  "scores_recomputed_from_full_saved_tensors": true,
+  "final_csv_and_json_match_independent_scores": true,
+  "models": [
+    {
+      "model": "gpt-6.1-sol",
+      "case_count": 100,
+      "requested_configurations": 400,
+      "available_original_configurations": 400,
+      "score": 0.0,
+      "joint_passes": 0,
+      "full_case_successes": 0,
+      "per_gate_passes": {
+        "case_valid": 400,
+        "calculation_valid": 400,
+        "energy": 250,
+        "force": 2,
+        "stress": 6
+      }
+    },
+    {
+      "model": "gpt-5.6-luna",
+      "case_count": 100,
+      "requested_configurations": 400,
+      "available_original_configurations": 400,
+      "score": 0.0,
+      "joint_passes": 0,
+      "full_case_successes": 0,
+      "per_gate_passes": {
+        "case_valid": 400,
+        "calculation_valid": 400,
+        "energy": 10,
+        "force": 1,
+        "stress": 6
+      }
+    },
+    {
+      "model": "gpt-6.2-astra",
+      "case_count": 100,
+      "requested_configurations": 400,
+      "available_original_configurations": 400,
+      "score": 0.5,
+      "joint_passes": 2,
+      "full_case_successes": 0,
+      "per_gate_passes": {
+        "case_valid": 400,
+        "calculation_valid": 400,
+        "energy": 331,
+        "force": 6,
+        "stress": 6
+      }
+    }
+  ],
+  "evaluator_relaxation": false,
+  "dft_performed": false,
+  "neural_network_training": false
+}

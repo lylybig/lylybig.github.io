@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_V2.66666667Ni1.33333333O6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.50101104
+_cell_length_b   2.85571393
+_cell_length_c   8.52365376
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   V2.66666667Ni1.33333333O6
+_chemical_formula_sum   'V2.66666667 Ni1.33333333 O6'
+_cell_volume   109.55963538
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  V  V0  1  0.47838996  0.26785126  0.48404081  0.6666666666666666
+  Ni  Ni1  1  0.47838996  0.26785126  0.48404081  0.3333333333333333
+  V  V2  1  0.14509147  0.70821785  0.06010197  0.6666666666666666
+  Ni  Ni3  1  0.14509147  0.70821785  0.06010197  0.3333333333333333
+  V  V4  1  0.84652444  0.24097769  0.77315122  0.6666666666666666
+  Ni  Ni5  1  0.84652444  0.24097769  0.77315122  0.3333333333333333
+  V  V6  1  0.19371433  0.78854349  0.36398100  0.6666666666666666
+  Ni  Ni7  1  0.19371433  0.78854349  0.36398100  0.3333333333333333
+  O  O8  1  0.50129188  0.28889953  0.21177735  1.0
+  O  O9  1  0.18874213  0.78461096  0.63274103  1.0
+  O  O10  1  0.48864370  0.21665316  0.91007405  1.0
+  O  O11  1  0.79856099  0.27208804  0.36996827  1.0
+  O  O12  1  0.86305752  0.21926278  0.07527673  1.0
+  O  O13  1  0.48872215  0.78081483  0.77567309  1.0

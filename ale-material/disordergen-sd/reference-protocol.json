@@ -1,0 +1,41 @@
+{
+  "case_count": 100,
+  "fixed_reference_configurations": 400,
+  "references_per_case": 4,
+  "role": "same-composition energy anchors and occupancy-feasibility witnesses, not certified positive physical controls",
+  "coordinates_and_case_to_source_mapping": "withheld",
+  "source_dataset": "DMFlow COD-SD-20",
+  "calculator": "MatterSim-v1.0.0-5M",
+  "checkpoint_sha256": "e3df9fa708725e3d453140646c7d1838324b347a3d1214cf1440522146f872b5",
+  "diagnostics": {
+    "requested_configurations": 400,
+    "complete_singlepoints": 400,
+    "per_gate_passes": {
+      "energy": 391,
+      "force": 2,
+      "stress": 16
+    },
+    "physics_joint_passes": 0,
+    "energy_comparable_configurations": 400,
+    "quantiles_min_median_p90_max": {
+      "delta_energy_meV_atom": [
+        -120.41303846571161,
+        -0.014185905456542969,
+        14.006723676409218,
+        110.34965515136719
+      ],
+      "max_force_eV_A": [
+        1.4705745099277386e-06,
+        1.9432011778060048,
+        7.187974561773396,
+        45.93064700626744
+      ],
+      "max_abs_principal_stress_GPa": [
+        0.05922448957852249,
+        6.164193730110866,
+        12.767347237257189,
+        154.10231018066963
+      ]
+    }
+  }
+}

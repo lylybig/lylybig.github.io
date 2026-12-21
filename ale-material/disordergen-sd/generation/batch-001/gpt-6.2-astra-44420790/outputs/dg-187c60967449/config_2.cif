@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Sn4Sb
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   22.2091197485
+_cell_length_b   6.3411197749
+_cell_length_c   5.8600000000
+_cell_angle_alpha   62.4796582232
+_cell_angle_beta   48.7276586020
+_cell_angle_gamma   28.0840454741
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sn4Sb
+_chemical_formula_sum   'Sn8 Sb2'
+_cell_volume   274.7167999992
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sb  Sb0  1  0.0015189345  0.9970277524  0.9976887875  1
+  Sn  Sn1  1  0.1999922518  0.0005444189  0.9997471611  1
+  Sn  Sn2  1  0.3998849735  0.0013608826  0.9996071251  1
+  Sn  Sn3  1  0.5979014989  0.0043446922  0.0030739067  1
+  Sn  Sn4  1  0.8007023413  0.9967222538  0.9998830197  1
+  Sn  Sn5  1  0.0500077482  0.7494555811  0.5002528389  1
+  Sb  Sb6  1  0.2484810655  0.7529722476  0.5023112125  1
+  Sn  Sn7  1  0.4492976587  0.7532777462  0.5001169803  1
+  Sn  Sn8  1  0.6520985011  0.7456553078  0.4969260933  1
+  Sn  Sn9  1  0.8501150265  0.7486391174  0.5003928749  1

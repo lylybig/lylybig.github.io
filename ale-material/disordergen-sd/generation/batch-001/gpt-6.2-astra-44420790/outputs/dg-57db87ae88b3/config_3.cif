@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_CoCu2GeSe4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.9341918304
+_cell_length_b   7.9341918304
+_cell_length_c   7.9341918304
+_cell_angle_alpha   88.7744685555
+_cell_angle_beta   119.2949795417
+_cell_angle_gamma   60.7050204583
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CoCu2GeSe4
+_chemical_formula_sum   'Co2 Cu4 Ge2 Se8'
+_cell_volume   356.8527900139
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Co  Co0  1  0.9994614542  0.9989442682  0.0010557318  1
+  Co  Co1  1  0.0019387650  0.9977919621  0.4997307271  1
+  Cu  Cu2  1  0.9980612350  0.5022080379  0.0002692729  1
+  Ge  Ge3  1  0.0005385458  0.5010557318  0.4989442682  1
+  Cu  Cu4  1  0.5024773108  0.9980800066  0.9999812284  1
+  Cu  Cu5  1  0.5000000000  0.9992323127  0.5013062331  1
+  Ge  Ge6  1  0.5000000000  0.5007676873  0.9986937669  1
+  Cu  Cu7  1  0.4975226892  0.5019199934  0.5000187716  1
+  Se  Se8  1  0.2486523083  0.1245536595  0.1239024642  1
+  Se  Se9  1  0.2415504769  0.1344078327  0.6211501223  1
+  Se  Se10  1  0.2557541397  0.6233294658  0.1211125791  1
+  Se  Se11  1  0.2486523083  0.6204044254  0.6311394510  1
+  Se  Se12  1  0.7457897367  0.1338508508  0.1232509806  1
+  Se  Se13  1  0.7528915681  0.1239966776  0.6260033224  1
+  Se  Se14  1  0.7498038153  0.6182660239  0.1317339761  1
+  Se  Se15  1  0.7569056467  0.6211910644  0.6217071042  1
