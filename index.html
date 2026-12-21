@@ -25,6 +25,17 @@
     .loading .shade, body.intro .shade { opacity:0 }
     .loading #scene { visibility:hidden }
     body.intro { overflow:hidden }
+    #starlight {
+      position:fixed; inset:0; margin:0; pointer-events:none; text-align:center;
+      font:500 min(3.08vw,2.55rem)/1.35 Cormorant,Georgia,serif; letter-spacing:.01em;
+      color:#fff2d9; text-shadow:0 1px 5px #05091e,0 0 .55em #ffe0ae55;
+      background:radial-gradient(ellipse 21em 3.4em at center,#050a208c,transparent);
+    }
+    #starlight:not([hidden]) { display:flex; align-items:center; justify-content:center; gap:.3em .25em }
+    @media(max-width:760px) {
+      #starlight { flex-direction:column; font-size:min(5.45vw,2rem);
+        background:radial-gradient(ellipse 12em 5em at center,#050a208c,transparent) }
+    }
     a { color:inherit; text-decoration:none; transition:color .25s }
     a:hover, button:hover { color:#ffe2aa }
     :focus-visible { outline:1px solid #ffdfa0; outline-offset:6px; border-radius:3px }
@@ -278,6 +289,9 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
   <div id="night" aria-hidden="true">
     <canvas id="sky"></canvas><canvas id="lights"></canvas><div class="shade"></div>
   </div>
+  <p id="starlight" hidden>
+    <span>Even starlight takes its time.</span> <span>Take yours. You deserve the very best.</span>
+  </p>
   <div class="controls">
     <button id="music" aria-label="Background music" type="button" aria-pressed="false">
       <span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
@@ -391,7 +405,8 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
   }
   let W, H, D, unit, horizon, small, twinkles, ripples, timeline;
   let start = 0, active = false, frameHandle = 0, hiddenAt = 0, ready = false;
-  const duration = 10.9;
+  const starlight = byId('starlight');
+  const messageStart = 10.4, duration = messageStart + 5.8;
   const colors = [
     '255,182,76', '255,226,161', '255,63,108', '255,124,182',
     '70,216,255','129,136,255','60,253,195','202,122,255','235,245,255','255,106,60'
@@ -758,7 +773,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
       let a=.28+.23*sin(s.phase+t*s.rate);
       star(light,s.x,s.y,s.r,s.c,a);
     }
-    if(!active) return;
+    if(!active || t>=messageStart) return;
     const meteor = (when,sx,sy,dist)=>{
       const u=(t-when)/1.05;
       if(u<0||u>1) return;
@@ -782,6 +797,12 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     if(!start)start=now;
     let t=(now-start)/1000;
     if(active&&t>=duration){ finish();return; }
+    if(active && t>=messageStart){
+      // Use the fireworks clock so the message also pauses in background tabs.
+      const fade=clamp(min(t-messageStart,duration-t)/1.1);
+      if(starlight.hidden) starlight.hidden=false;
+      starlight.style.opacity=fade*fade*(3-2*fade);
+    }
     if(active || now-last>75){ draw(t);last=now; }
     if(active||!reduced.matches)frameHandle=requestAnimationFrame(frame);
   }
@@ -797,6 +818,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
   function finish(){
     cancelAnimationFrame(frameHandle);
     active=false;
+    starlight.hidden=true;
     profile.inert=false;profile.classList.remove('showing');
     document.body.classList.remove('intro');
     scene.setAttribute('aria-label','Replay fireworks');
