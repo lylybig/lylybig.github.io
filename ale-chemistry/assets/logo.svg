@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="ALE Chemistry">
+<rect x="2" y="2" width="196" height="196" rx="28" fill="#e6f2ed"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M29 151 Q52 150 72 93 T113 60 Q128 72 139 113 T173 134" stroke="#8db8aa" stroke-width="5"/>
+<path d="M42 100 100 54 158 100" stroke="#155c57" stroke-width="6" stroke-dasharray="8 12"/>
+</g>
+<circle cx="42" cy="100" r="17" fill="#125550"/><circle cx="158" cy="100" r="17" fill="#258879"/>
+<circle cx="100" cy="54" r="15" fill="#c06b32" stroke="#e6f2ed" stroke-width="4"/>
+</svg>

@@ -1,0 +1,5 @@
+﻿model,algorithm,dev_pass,passed,n,pct,mean_calls,median_calls,mean_verifier_calls,calls_per_success,win,loss,delta_pp,lo_pp,hi_pp,mcnemar_p,shared_success,mean_calls_change_both,unique_pass,at_limit
+CI-NEB + Sella,neb,49,95,300,31.67,317.69,315.0,277.5,1003.2,0,0,0.0,0.0,0.0,1.0,95,0.0,9,46
+gpt-6.1-sol,sol,48,68,300,22.67,328.3,327.5,340.5,1448.4,15,42,-9.0,-14.0,-4.33,0.00046000500864878935,53,29.8,7,2
+gpt-5.6-luna,luna,54,84,300,28.0,258.11,255.5,278.8,921.8,21,32,-3.67,-8.33,1.0,0.16897782228771874,63,-62.2,7,7
+gpt-6.2-astra,astra,50,137,300,45.67,313.4,389.0,269.3,686.3,73,31,14.0,7.67,20.33,4.6569869697466e-05,64,-63.4,58,140
