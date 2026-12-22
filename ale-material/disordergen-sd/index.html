@@ -1,4 +1,5 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="canonical" href="https://divinyan.com/ale-material/disordergen-sd/"><meta name="description" content="DisorderGen-SD 无序晶体设计：任务定义、输入输出、固定物理门槛与100题Agent实验结果。"><link rel="icon" href="logo.svg" type="image/svg+xml"><title>无序晶体设计 · DisorderGen-SD · 100 题实验</title><style>:root{--ink:#173b3c;--paper:#f5f4ee;--line:#ccd8cd;--teal:#247568}*{box-sizing:border-box}body{max-width:1200px;margin:45px auto;padding:0 24px;background:var(--paper);color:var(--ink);font:16px/1.85 Arial,"PingFang SC",sans-serif}h1,h2{font-family:Georgia,"Songti SC",serif;font-weight:400;line-height:1.4}h1{font-size:42px;max-width:900px}h2{font-size:29px;margin-top:38px}a{color:var(--teal);text-underline-offset:4px}.label,small{font-size:13px;color:#5b7070}small{display:block}section{border-top:1px solid var(--line);margin-top:28px;padding-top:8px}.notice{padding:18px 22px;border-left:3px solid var(--teal);background:#e2eee6}.table{overflow-x:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th,td{text-align:right;padding:12px;border-bottom:1px solid var(--line);font-size:14px;vertical-align:top}th:first-child,td:nth-child(2){text-align:left}th{font-weight:500}td{min-width:85px}code{font-size:14px;overflow-wrap:anywhere}li{margin:8px 0}.methods{font-size:14px}input{padding:11px;border:1px solid var(--line);border-radius:8px;width:100%;font:inherit;background:#fffefa;color:var(--ink)}.cases{font-size:13px}.cases td:nth-child(2){min-width:180px;overflow-wrap:anywhere}.cases td:last-child{min-width:100px}.downloads{display:flex;gap:14px 25px;flex-wrap:wrap}.button{padding:10px 18px;background:var(--ink);color:white;border-radius:24px;text-decoration:none}footer{font-size:13px;color:#5b7070;margin-top:30px;padding-top:20px;border-top:1px solid var(--line)}@media(max-width:650px){body{margin:25px auto;padding:0 17px}h1{font-size:32px}h2{font-size:25px}th,td{padding:10px;font-size:13px}}@media print{input,.button{display:none}body{max-width:none;margin:0;font-size:11pt}.table{overflow:visible}th,td{font-size:9pt;padding:6px}.cases{break-before:page}}.task-intro strong{font-weight:500}
+.background-findings{margin:24px 0}.background-finding{padding:18px 0;border-bottom:1px solid var(--line)}.background-finding:first-child{padding-top:0}.background-finding h3{margin-bottom:8px}.background-finding p{margin:0;max-width:1000px}.task-intro .paper-cite{white-space:nowrap;font-size:.85em}.background-bridge{padding:18px 22px;background:#e8f0e9;border-radius:10px}.background-references{margin-top:26px;padding:20px 22px;border:1px solid var(--line);border-radius:11px;background:#fffefa}.paper-list{padding-left:24px;margin-bottom:0}.paper-list li{padding-left:5px;font-size:14px;line-height:1.8;margin:15px 0;overflow-wrap:anywhere}.paper-list li:last-child{margin-bottom:0}.paper-authors{color:#4b6663}.paper-venue{font-style:italic;color:#4b6663}@media(max-width:650px){.background-references,.background-bridge{padding:16px}.paper-list{padding-left:20px}}@media print{.background-finding,.paper-list li{break-inside:avoid}}
 .task-hero{padding:4px 0 18px}.task-hero h1{margin:17px 0 20px;max-width:1000px}.task-hero .hero-lead{font-size:21px;line-height:1.8;max-width:960px}.task-definition{max-width:1000px;color:#496563}.task-nav{display:flex;flex-wrap:wrap;gap:10px 24px;margin-top:23px;font-size:14px}.task-intro h3{font-size:19px;line-height:1.55;font-weight:500;margin:0 0 12px}.task-intro p{margin:12px 0}.impact-grid,.comparison-grid,.io-grid,.task-flow{display:grid;gap:16px;margin:21px 0}.impact-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.comparison-grid,.io-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.task-flow{grid-template-columns:repeat(4,minmax(0,1fr));counter-reset:task-step}.impact-card,.comparison-card,.io-card,.flow-card{padding:20px;border:1px solid var(--line);border-radius:13px;background:#fffefa}.impact-card p,.comparison-card p,.flow-card p{font-size:15px;color:#4b6663}.impact-card .label,.flow-card .label{display:block;margin-bottom:10px;letter-spacing:.08em}.comparison-card:last-child{background:#e8f0e9}.impact-line{font-family:Georgia,"Songti SC",serif;font-size:24px;line-height:1.65;margin:24px 0}.flow-card{padding:17px}.flow-card h3{font-size:17px}.flow-card p{margin-bottom:0}.io-card table{margin-top:10px}.task-intro th,.task-intro td{text-align:left}.task-intro .io-card th,.task-intro .io-card td{padding:11px 6px}.task-intro .io-card th{min-width:120px}.task-intro .io-card td{min-width:0}.task-intro .gate-table{min-width:790px}.task-intro .gate-table td:first-child{min-width:125px}.task-intro .gate-table td:nth-child(3){min-width:210px}.task-intro .gate-table td:last-child{min-width:155px}.formula{padding:17px 20px;background:#e8f0e9;border-radius:10px;font-size:18px;line-height:1.9;overflow-wrap:anywhere}.example-box{padding:19px 22px;border:1px dashed #a9bfae;border-radius:11px;background:#fbfcf8}.example-box p:last-child{margin-bottom:0}.task-intro details{margin:20px 0;border:1px solid var(--line);border-radius:11px;padding:14px 19px}.task-intro summary{cursor:pointer}.task-intro details li{font-size:14px}.rule-list{padding-left:24px}.rule-list li{padding-left:4px;margin:11px 0}.task-intro .fine-print{font-size:14px;color:#5b7070}.results-start{margin-top:46px;border-top:3px solid var(--teal);padding-top:24px}.results-start h2{margin-top:12px;font-size:34px}.results-start .notice{margin:23px 0}.protocol-links{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:14px;margin-top:20px}@media(max-width:850px){.impact-grid{grid-template-columns:1fr}.task-flow{grid-template-columns:repeat(2,minmax(0,1fr))}.impact-card{padding:18px}.impact-line{font-size:22px}}@media(max-width:650px){.comparison-grid,.io-grid,.task-flow{grid-template-columns:1fr}.task-hero .hero-lead{font-size:18px}.task-intro h3{font-size:18px}.formula{font-size:16px}.results-start h2{font-size:28px}.io-card{padding:16px}}@media print{.task-nav{display:none}.impact-grid,.task-flow{grid-template-columns:repeat(2,minmax(0,1fr))}.io-grid,.comparison-grid{grid-template-columns:1fr}.task-intro .gate-table{min-width:0}.task-hero .hero-lead{font-size:14pt}.impact-card,.flow-card,.comparison-card{break-inside:avoid}.task-intro details{display:block}.results-start{break-before:page}}
 </style></head><body><nav aria-label="网站导航" style="display:flex;justify-content:space-between;gap:20px;font-size:14px;margin-bottom:30px"><a href="https://divinyan.com/ale-material/">← ALE Materials</a><a href="https://divinyan.com/index_1.html">Liang Yan</a></nav><div class="task-intro">
   <header class="task-hero">
@@ -7,14 +8,14 @@
     <p class="hero-lead">给定化学组成和平均占位约束，让科学 Agent 自行设计晶格、原子坐标与元素排布，交付四份显式无序晶体，并用固定的统计与物理门槛直接验收。</p>
     <p class="task-definition"><em>DisorderGen-SD</em> 是本项目设计的<strong>替位无序晶体三维生成任务</strong>的工作名称，SD 指 Substitutional Disorder。这里的“无序”指周期晶体中部分位点由多种元素混占；目标是把分数占位的平均描述，落实为每个原子身份确定的周期构型。</p>
     <nav class="task-nav" aria-label="页面导航">
-      <a href="#task-impact">任务价值与难点</a><a href="#task-io">输入、输出与 Agent 工作</a><a href="#task-metrics">指标与达标条件</a><a href="#results">直接看 100 题结果 ↓</a>
+      <a href="#task-impact">任务价值与难点</a><a href="#task-background">研究背景与文献</a><a href="#task-io">输入、输出与 Agent 工作</a><a href="#task-metrics">指标与达标条件</a><a href="#results">直接看 100 题结果 ↓</a>
     </nav>
   </header>
 
   <section id="task-impact">
     <span class="label">WHY THIS TASK MATTERS</span>
     <h2>把材料建模的科学推理，变成可交付、可复现、可比较的能力。</h2>
-    <p class="impact-line">科学发现 Agent 的价值，要落在真正能送进计算程序的原子结构上。这道题把化学直觉、晶体学约束和算法执行放进同一次检验。</p>
+    <p class="impact-line">替位无序为材料设计增加了一个重要自由度：元素比例之外，还可以设计原子如何排布。已有研究把无序与相形成、离子输运和高硬度材料联系起来；本任务检验 Agent 能否为这类研究交付可信的原子级计算输入。<a class="paper-cite" href="#task-background">研究依据 ↓</a></p>
     <div class="impact-grid">
       <article class="impact-card"><span class="label">01 / 建模价值</span><h3>连接平均占位与原子级模拟</h3><p>一个“Ge/Si 各占一半”的平均位点，并没有给出任何一份具体的元素排布。本任务要求 Agent 生成完整显式超胞，为后续逐原子计算提供可检查的三维输入。</p></article>
       <article class="impact-card"><span class="label">02 / Agent 能力</span><h3>把知识写成生成算法</h3><p>Agent 必须选择结构原型或构造方案、安排位点与配位、实现占位搜索，并交付可复现的代码和 CIF。化学知识、空间推理与程序执行会共同决定最终结果。</p></article>
@@ -26,6 +27,45 @@
       <article class="comparison-card"><h3>替位无序：平均比例不是唯一结构</h3><p>同一平均位点有许多合法的元素排布。Agent 要在超胞中保住每个位点的精确计量，生成对称不等价的四份构型，匹配有限体系的占位统计，并处理不同局域环境带来的残余力和应力。</p></article>
     </div>
     <p class="notice">核心研究问题：在不训练新神经网络、不给能量查询接口的条件下，Agent 能否把化学与晶体学知识落实成生成程序，直接交付同时满足无序统计、低残余力和低应力要求的三维构型？这为研究结构构造、经典搜索、几何优化与工具使用策略提供了统一测试场。</p>
+  </section>
+
+  <section id="task-background" aria-labelledby="background-title">
+    <span class="label">TASK BACKGROUND / EVIDENCE FROM MATERIALS RESEARCH</span>
+    <h2 id="background-title">为什么要设计显式无序晶体？已有发现给出了具体理由。</h2>
+    <p>这里讨论的是晶格位点上元素混占的替位无序晶体。平均结构中的分数占位描述了元素出现的比例，却没有指定某个局部环境里究竟有哪些原子。要研究这些环境带来的能量、受力与输运差异，就需要把平均描述落实为可计算的显式构型。</p>
+
+    <div class="background-findings">
+      <article class="background-finding">
+        <h3>局部原子排布，会改变平均结构看不到的输运行为</h3>
+        <p>Ji 等在阳离子无序的富锂岩盐正极中发现，平均晶体结构不足以解释锂离子输运；衍射中不易辨认的阳离子短程有序，会控制局部扩散环境及其宏观连通性。<a class="paper-cite" href="https://www.nature.com/articles/s41467-019-08490-w" aria-label="文献 1：Ji 等，Nature Communications，2019">[1]</a> 更早的 Science 工作表明，富锂的阳离子无序氧化物仍可形成贯通的锂扩散通道，并实现较高可逆容量。<a class="paper-cite" href="https://doi.org/10.1126/science.1246432" aria-label="文献 4：Lee 等，Science，2014">[4]</a> 这些发现说明，同一平均占位约束下的具体原子邻接关系，具有功能材料层面的意义。</p>
+      </article>
+      <article class="background-finding">
+        <h3>无序可以成为稳定新物相的设计手段</h3>
+        <p>Rost 等通过五组分氧化物的实验与热力学分析，展示了构型熵驱动的多相—单相可逆转变，并对单相中阳离子分布的均匀性进行了表征。<a class="paper-cite" href="https://www.nature.com/articles/ncomms9485" aria-label="文献 2：Rost 等，Nature Communications，2015">[2]</a> 这为主动利用组分混占拓展晶体材料空间提供了实验依据，也说明材料设计需要考虑有限温度下的构型集合。</p>
+      </article>
+      <article class="background-finding">
+        <h3>多个显式构型的能量分布，已经用于指导材料发现</h3>
+        <p>Sarker 等从随机原子构型的计算能量分布构建“熵形成能力”描述符，预测五金属碳化物形成均匀高熵单相的能力，并用合成和表征验证。部分材料的硬度比混合定则估计值高出最高约 50%。<a class="paper-cite" href="https://www.nature.com/articles/s41467-018-07160-7" aria-label="文献 3：Sarker 等，Nature Communications，2018">[3]</a> 这给出了从构型计算走向实际材料发现的例子，也支持将多份构型作为建模交付，而不是仅提交一份平均结构。</p>
+      </article>
+      <article class="background-finding">
+        <h3>当前晶体生成研究，同样需要面对实验中的组分无序</h3>
+        <p>MatterGen 的 Nature 论文报道了生成候选的实验验证：合成得到的 TaCr₂O₆，是模型预测有序结构对应的组分无序版本。<a class="paper-cite" href="https://www.nature.com/articles/s41586-025-08628-5" aria-label="文献 5：Zeni 等，Nature，2025">[5]</a> 这个案例把晶体生成与无序材料联系起来，也提出了如何表征、比较和计算其显式原子排布的问题；它并不等同于直接生成本任务要求的四份无序构型。</p>
+      </article>
+    </div>
+
+    <p class="background-bridge">DisorderGen-SD 把这些需求中的基础一步做成可检验的任务：给定组成与平均占位约束，由 Agent 自行设计三维几何，交付四份对称不等价、计量与无序统计正确的显式构型，再检查原始交付的能量、力和应力。研究重点是 Agent 能否把材料知识落实成可复现的原子结构与生成程序，为后续材料模拟提供合格输入。</p>
+    <p class="fine-print">任务范围：当前版本以固定计量下的理想随机占位统计为目标，不预测真实材料的平衡短程有序。上述论文支撑显式构型建模的科学意义，并不直接验证本任务的四构型设定或具体评分阈值；冻结势函数单点达标也不能替代有限温度相稳定性、扩散、硬度或可合成性的验证。</p>
+
+    <div class="background-references" role="doc-bibliography" aria-labelledby="references-title">
+      <h3 id="references-title">参考文献与原文链接</h3>
+      <ol class="paper-list">
+        <li id="paper-1"><span class="paper-authors">Ji, H. et al.</span> <a href="https://www.nature.com/articles/s41467-019-08490-w">Hidden structural and chemical order controls lithium transport in cation-disordered oxides for rechargeable batteries.</a> <span class="paper-venue">Nature Communications 10, 592 (2019).</span></li>
+        <li id="paper-2"><span class="paper-authors">Rost, C. M. et al.</span> <a href="https://www.nature.com/articles/ncomms9485">Entropy-stabilized oxides.</a> <span class="paper-venue">Nature Communications 6, 8485 (2015).</span></li>
+        <li id="paper-3"><span class="paper-authors">Sarker, P. et al.</span> <a href="https://www.nature.com/articles/s41467-018-07160-7">High-entropy high-hardness metal carbides discovered by entropy descriptors.</a> <span class="paper-venue">Nature Communications 9, 4980 (2018).</span></li>
+        <li id="paper-4"><span class="paper-authors">Lee, J. et al.</span> <a href="https://doi.org/10.1126/science.1246432">Unlocking the Potential of Cation-Disordered Oxides for Rechargeable Lithium Batteries.</a> <span class="paper-venue">Science 343, 519–522 (2014).</span></li>
+        <li id="paper-5"><span class="paper-authors">Zeni, C. et al.</span> <a href="https://www.nature.com/articles/s41586-025-08628-5">A generative model for inorganic materials design.</a> <span class="paper-venue">Nature 639, 624–632 (2025).</span></li>
+      </ol>
+    </div>
   </section>
 
   <section id="task-io">

@@ -1,12 +1,12 @@
 {
   "scope": "public task page, original Agent structures/code, model single points and result summaries",
-  "source_report_sha256": "8b60c4c03798008a1a240ce7db609c68374494ae78e43debc5f428b1a614d8d4",
+  "source_report_sha256": "ce6d58a6e7119c698938acc93ae86581f753466c04809830fad52400d1c4c23c",
   "parent_tasks": 100,
   "original_agent_explicit_configurations": 1200,
   "hidden_reference_configurations": 400,
   "page": {
     "file": "index.html",
-    "sha256": "8636362731bff0b4d98c4aacdbb3640157f6fe027d8b324f87385193c020db42"
+    "sha256": "805737636b5fe75eb9e45bfb59283fdb2c87daa75185b15af8a5428f065fa92c"
   },
   "files_sha256": {
     "METRIC.md": "bf48c01ad5f9462b747e54e2ff768aa3625e6502a5cb29598a3f0bb9f9cce794",
