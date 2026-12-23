@@ -29,9 +29,9 @@ footer{border-top:1px solid #ccd8cd;padding:25px 0 35px;margin-top:40px;font-siz
 <p class="label">TRANSITION STATE SEARCH / 过渡态搜索</p>
 <h2>给定反应物和产物，找到连接两端的过渡态</h2>
 <p>每道题只提供原子一一对应的两端结构。程序最多查询 400 次能量与受力，交出一个候选构型。评测器独立检查受力和虚频，再沿反应路径向两侧追踪，确认它能否到达指定的反应物和产物。</p>
-<div class="stats"><div><strong>300</strong><small>反应</small></div><div><strong>6</strong><small>测试分组</small></div><div><strong>1,200</strong><small>搜索与验证</small></div></div>
-<p>三份 Agent 提交中，表现最好的算法通过 137 题（45.7%），经典 CI-NEB + Sella 基线通过 95 题（31.7%）。报告提供全部 300 题的三维结构，可逐题比较候选鞍点和双向路径端点。</p>
-<div class="links"><a class="button" href="transition-state-search/">打开任务与实验结果</a><a href="transition-state-search/#task-metrics">评分标准</a><a href="transition-state-search/#results">实验结果</a><a href="transition-state-search/#explore">三维结构</a></div>
+<div class="stats"><div><strong>300</strong><small>反应</small></div><div><strong>6</strong><small>测试分组</small></div><div><strong>1,200</strong><small>原始搜索与验证</small></div></div>
+<p>按原标准，Astra 通过 137 题，CI-NEB + Sella 通过 95 题。加入端点立体构型检查后，两者分别通过 109 题和 82 题。补充实验还关闭了 Astra 的镜像对齐，重新搜索全部 300 题。可逐题查看构型差异。</p>
+<div class="links"><a class="button" href="transition-state-search/">打开任务与实验结果</a><a href="transition-state-search/#task-metrics">评分标准</a><a href="transition-state-search/#results">实验结果</a><a href="transition-state-search/#stereo">立体复核与镜像消融</a><a href="transition-state-search/#explore">三维结构</a></div>
 </article>
 <p class="note">本轮结果适用于 GFN2-xTB 势能面上的小分子基元反应。测试集在算法开发阶段保密，现已公开供研究复核。后续盲测将另选反应。</p>
 </main><footer class="wrap">ALE Chemistry · Liang Yan</footer></body></html>
