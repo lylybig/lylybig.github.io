@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="232 个开发案例、25 个 PDB 分组。比较 Agent 编写的方法和 PocketXMol，说明历史结果与独立盲测的区别。">
+<meta name="description" content="在固定的 232 个案例上比较 Agent 编写的方法与 PocketXMol。联合通过率按 25 个 PDB 组等权平均。">
 <title>蛋白质口袋中的固定片段连接 · ALE Bio</title>
 <style>
 :root{--paper:#f5f4ee;--surface:#fffefa;--ink:#173b3c;--text:#354f50;--muted:#5b7070;--line:#d7dfd6;--teal:#247568;--mint:#e2eee6;--blue:#64859a;--orange:#c66b35;--orange-soft:#f6e9d8;--navy:#1d4248;--radius:20px;--mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace;--sans:Arial,"PingFang SC","Microsoft YaHei",sans-serif;--serif:Georgia,"Songti SC",serif}
@@ -75,12 +75,12 @@
 <main id="ale-artifact">
  <section class="sheet" id="task">
   <div class="wrap">
-   <div class="overline"><span class="eyebrow"><span data-i18n="task-eyebrow">01 / 研究问题</span></span><span class="badge"><span data-i18n="task-badge">开发评测</span></span></div>
+   <div class="overline"><span class="eyebrow"><span data-i18n="task-eyebrow">01 / 研究问题</span></span><span class="badge"><span data-i18n="task-badge">固定集评测</span></span></div>
    <div class="hero">
     <div>
      <h1 data-i18n="hero-title">蛋白质口袋中的
 固定片段连接</h1>
-     <p class="hero-intro"><span data-i18n="hero-intro">在相同计算预算下，Agent 编写的方法能否在未见过的蛋白质结构上超过 PocketXMol？</span></p>
+     <p class="hero-intro"><span data-i18n="hero-intro">在这 232 例上，Agent 编写的方法能否取得比 PocketXMol 更高的联合通过率？</span></p>
     </div>
     <div class="hero-graphic">
      <div class="graphic-label"><span data-i18n="graphic-label">给定片段 → 设计连接部分</span></div>
@@ -104,8 +104,8 @@
    </div>
    <div class="hero-rule"><span class="rule-mark">↗</span><p><span data-i18n="importance">两个片段的位置已经固定，难点在于找到同时满足化学和空间约束的连接方式。同一蛋白质结构可以产生几十道题。如果一个方法只在某一种结构上表现好，逐例平均就可能掩盖它在其他结构上的失误。</span></p></div>
    <div class="lenses">
-    <div class="lens"><div class="mini-label"><span data-i18n="cs-label">计算机视角</span></div><h3><span data-i18n="cs-title">一个程序能否适应不同输入？</span></h3><p><span data-i18n="cs-description">Agent 为一批案例编写同一个程序。我们逐组比较结果，看优势是否集中在少数结构上。</span></p></div>
-    <div class="lens"><div class="mini-label"><span data-i18n="bio-label">生物与健康视角</span></div><h3><span data-i18n="bio-title">同一结构里的案例彼此相关</span></h3><p><span data-i18n="bio-description">同一个口袋中的多个案例可能面临相似的空间限制。换一组蛋白质，才能进一步检验方法的适用范围。</span></p></div>
+    <div class="lens"><div class="mini-label"><span data-i18n="cs-label">计算机视角</span></div><h3><span data-i18n="cs-title">优势集中在少数结构上吗？</span></h3><p><span data-i18n="cs-description">Agent 为一批案例编写同一个程序。我们逐组比较结果，看优势是否集中在少数结构上。</span></p></div>
+    <div class="lens"><div class="mini-label"><span data-i18n="bio-label">生物与健康视角</span></div><h3><span data-i18n="bio-title">同一结构里的案例彼此相关</span></h3><p><span data-i18n="bio-description">同一个口袋中的多个案例可能面临相似的空间限制。按结构分组后，每组在总分中都占 4%。</span></p></div>
    </div>
    <div class="agent-fit">
     <div class="mini-heading"><h3 data-i18n="agent-fit-title">为什么适合 Agent？</h3></div>
@@ -121,17 +121,17 @@
  <section class="sheet" id="data">
   <div class="wrap">
    <div class="overline"><span class="eyebrow"><span data-i18n="data-eyebrow">02 / 数据与基线方法</span></span><span class="badge"><span data-i18n="data-badge">同一清单</span></span></div>
-   <div class="section-heading"><h2><span data-i18n="data-title">232 个案例，25 个蛋白质结构</span></h2><p class="aside"><span data-i18n="data-aside">公开来源的开发数据
-独立盲测尚未完成</span></p></div>
+   <div class="section-heading"><h2><span data-i18n="data-title">232 个案例，25 个蛋白质结构</span></h2><p class="aside"><span data-i18n="data-aside">固定评测集
+25 个分组等权计分</span></p></div>
    <div class="data-strip">
-    <div><div class="stat-value">232</div><div class="stat-label"><span data-i18n="cases-label">开发案例</span></div><div class="stat-sub"><span data-i18n="cases-detail">每例 10 个候选槽位 · seed 0</span></div></div>
+    <div><div class="stat-value">232</div><div class="stat-label"><span data-i18n="cases-label">评测案例</span></div><div class="stat-sub"><span data-i18n="cases-detail">每例 10 个候选槽位 · seed 0</span></div></div>
     <div><div class="stat-value">25</div><div class="stat-label"><span data-i18n="pdb-label">PDB 条目</span></div><div class="stat-sub"><span data-i18n="pdb-detail">每组权重 4%</span></div></div>
     <div><div class="stat-value">3</div><div class="stat-label"><span data-i18n="families-label">人源蛋白家族</span></div><div class="data-family">KIF11 · IAP · BCL-2</div></div>
    </div>
    <div class="source-chain">
     <div class="chain-item"><h3><span data-i18n="source-title">公开来源</span></h3><p><span data-i18n="source-description">DiffLinker Pockets 数据，使用 MOAD 结构记录。</span></p><a data-ref="data" href="https://github.com/igashov/DiffLinker/blob/fafbe47afe6cf068e9e1b23e7145377fb0f89f89/data/README.md" target="_blank" rel="noreferrer"><span data-i18n="source-link">数据来源 ↗</span></a></div>
     <div class="chain-item"><h3><span data-i18n="curation-title">分组方式</span></h3><p><span data-i18n="curation-description">每个 PDB 条目为一组，每组有 1 至 36 例。</span></p><a data-ref="task" href="https://github.com/yanliang3612/ale_bio_open_problems" target="_blank" rel="noreferrer"><span data-i18n="task-link">任务定义 ↗</span></a></div>
-    <div class="chain-item"><h3><span data-i18n="evaluation-title">开发评测</span></h3><p><span data-i18n="evaluation-description">各方法使用同一批案例。评分时保留所有缺交和失败记录。</span></p><a data-ref="results" href="https://github.com/yanliang3612/ale_bio_open_problems" target="_blank" rel="noreferrer"><span data-i18n="audit-link">复评记录 ↗</span></a></div>
+    <div class="chain-item"><h3><span data-i18n="evaluation-title">固定集评测</span></h3><p><span data-i18n="evaluation-description">各方法使用同一批案例。评分时保留所有缺交和失败记录。</span></p><a data-ref="results" href="https://github.com/yanliang3612/ale_bio_open_problems" target="_blank" rel="noreferrer"><span data-i18n="audit-link">复评记录 ↗</span></a></div>
    </div>
    <p class="caution-line"><b>↳</b><span><span data-i18n="cohort-caveat">这 232 例已多次用于评测。其中 32 例与来源数据的训练划分存在分子图重合，涉及 15 个 PDB 组。该标记无法判断 Agent 在预训练时见过哪些数据。</span></span></p>
    <div class="mini-heading baselines-heading"><h3 data-i18n="baseline-heading">三种互补的 baseline</h3></div>
@@ -141,16 +141,16 @@
     <div class="baseline-note"><b><span data-i18n="baseline-title-PocketXMol">PocketXMol · 口袋条件生成</span></b><p data-i18n="baseline-description-PocketXMol">结合口袋信息生成分子；本实验使用 A40 推理。</p><div class="baseline-citations"><a class="paper-citation" data-paper="pocketxmol" href="https://doi.org/" target="_blank" rel="noreferrer"></a><a data-ref="pocketxmol" href="https://github.com/pengxingang/PocketXMol" target="_blank" rel="noreferrer"><span data-i18n="official-link">官方实现 ↗</span></a></div></div>
    </div>
    <div class="comparison-note"><h3><span data-i18n="controlled-title">这次比较控制了哪些条件？</span></h3><div class="columns"><p><strong><span data-i18n="same-budget-title">相同的案例和候选数量上限</span></strong><span data-i18n="same-budget-description">比较方法使用冻结清单、每例 10 个槽位和 seed 0，失败与漏交保留在分母中。</span></p><p><strong><span data-i18n="compute-title">实际计算资源有差异</span></strong><span data-i18n="compute-description">历史试验使用的 CPU、GPU 和开发条件不同。相同算力下的比较仍待完成。</span></p></div></div>
-   <div class="page-foot"><span><span data-i18n="data-footer">开发集上的比较</span></span><strong>02 / 04</strong></div>
+   <div class="page-foot"><span><span data-i18n="data-footer">固定评测集上的比较</span></span><strong>02 / 04</strong></div>
   </div>
  </section>
  <section class="sheet" id="results">
   <div class="wrap">
-   <div class="overline"><span class="eyebrow"><span data-i18n="results-eyebrow">03 / 开发集结果</span></span><span class="badge"><span data-i18n="results-badge">历史输出复评</span></span></div>
+   <div class="overline"><span class="eyebrow"><span data-i18n="results-eyebrow">03 / 评测结果</span></span><span class="badge"><span data-i18n="results-badge">历史输出复评</span></span></div>
    <div class="section-heading"><h2><span data-i18n="results-title">优势来自哪些结构？</span></h2><p class="aside"><span data-i18n="results-aside">联合通过率 v2
 每个 PDB 组等权</span></p></div>
    <div class="results-panel">
-    <div class="results-head"><h3><span data-i18n="results-panel-title">3 个 baseline · 3 个 Agent 模型</span></h3><span class="target-label" id="target-label">98%<small><span data-i18n="joint-target-label">开发目标</span></small></span></div>
+    <div class="results-head"><h3><span data-i18n="results-panel-title">3 个 baseline · 3 个 Agent 模型</span></h3><span class="target-label" id="target-label">98%<small><span data-i18n="joint-target-label">评测目标</span></small></span></div>
 
     <aside class="agent-identity">
      <div><span data-i18n="identity-title">Agent 设置</span><strong id="agent-display">Extra High · seed 0</strong></div>
@@ -172,7 +172,7 @@
     </div>
     <p class="chart-note"><span data-i18n="macro-note">柱长表示 25 组通过率的平均值。以 6.3 的联合结果为例，225/232 按案例计算是 96.98%，按 PDB 组等权是 94.84%。</span></p>
     <p class="chart-note"><span data-i18n="difflinker-note">† DiffLinker：冻结流程中 232 条原始推荐被解析为含自由基；0% 不能代表官方模型的普遍能力。</span></p>
-    <p class="chart-note"><span data-i18n="agent-note">* 6.3 的程序按旧版规则开发，本页按 v2 重评其历史输出。6.2 的程序按 v2 开发。两者的成绩无法确定模型在新数据上的排名。</span></p>
+    <p class="chart-note"><span data-i18n="agent-note">* 6.3 的程序按旧版规则开发，本页按 v2 重评其历史输出。6.2 的程序按 v2 开发。两次开发条件不同，分数仅反映这两个程序在本题上的表现。</span></p>
     <p class="chart-note" id="luna-repair-status" hidden><span id="luna-repair-text"></span> <a data-ref="luna-repair" target="_blank" rel="noreferrer" data-i18n="repair-evidence"></a></p>
    </div>
    <aside id="paired" aria-labelledby="paired-title">
@@ -181,7 +181,7 @@
     <ul class="paired-counts"><li><b>16</b> <span data-i18n="pair-win"></span></li><li><b>8</b> <span data-i18n="pair-tie"></span></li><li><b>1</b> <span data-i18n="pair-loss"></span></li></ul>
     <p data-i18n="pair-explain"></p>
    </aside>
-   <details class="run-details"><summary data-i18n="run-details">98% 目标和 7 个失败案例如何解读？</summary><p class="fine-note"><span data-i18n="target-caveat">98% 是看到开发结果后选定的目标。每次去掉一个 PDB 组重算，6.3 的联合得分在 94.6% 至 98.8% 之间，25 次中只有 1 次达到目标。完整开发集的分数仍为 94.84%。7 个已知失败案例只用于分析失误，不计作新盲测。</span></p></details>
+   <details class="run-details"><summary data-i18n="run-details">98% 目标和 7 个失败案例如何解读？</summary><p class="fine-note"><span data-i18n="target-caveat">98% 是看到初测结果后选定的目标。每次去掉一个 PDB 组重算，6.3 的联合得分在 94.6% 至 98.8% 之间，25 次中只有 1 次达到目标。全部 232 例的分数仍为 94.84%。7 个失败案例全部计入总分。</span></p></details>
    <div class="page-foot"><span><span data-i18n="results-footer">7 个已知失败案例仅用于误差分析</span></span><strong>03 / 04</strong></div>
   </div>
  </section>
@@ -189,7 +189,7 @@
   <div class="wrap">
    <div class="overline"><span class="eyebrow"><span data-i18n="verification-eyebrow">04 / Agent 验证</span></span><span class="badge"><span data-i18n="verification-badge">独立评分</span></span></div>
    <div class="section-heading"><h2><span data-i18n="verification-title">如何验证结果？</span></h2><p class="aside"><span data-i18n="verification-aside">程序输出由评分器复核
-新结构上的表现仍待验证</span></p></div>
+漏交与失败均计入总分</span></p></div>
    <div class="pipeline" role="tablist" data-i18n-aria="stages-aria" aria-label="验证步骤">
     <button type="button" id="stage-0" role="tab" aria-selected="true" aria-controls="pipeline-detail" data-stage="0"><div class="step-num">01<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 6-5 6 5 6m8-12 5 6-5 6m-3-15-2 18"/></svg></div><h3 data-i18n="stage-0">Agent 编写程序</h3></button>
     <button type="button" id="stage-1" role="tab" aria-selected="false" aria-controls="pipeline-detail" data-stage="1"><div class="step-num">02<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10V7a5 5 0 0 1 10 0v3M5 10h14v11H5Z"/><circle cx="12" cy="15" r="1.5"/></svg></div><h3 data-i18n="stage-1">冻结并校验哈希</h3></button>
@@ -204,19 +204,19 @@
     <div class="criterion"><span class="check">✓</span><div><h4><span data-i18n="criterion-vina">固定姿态 Vina</span></h4><p><span data-i18n="criterion-description-vina">Vina 是越低越好的计算代理分数；候选 ≤同模式参考 +1.0 kcal/mol，不先优化或重对接。</span></p></div></div>
     <div class="criterion"><span class="check">✓</span><div><h4><span data-i18n="criterion-pb">完整原始 PoseBusters</span></h4><p><span data-i18n="criterion-description-pb">固定 0.6.5 版本的 22 项检查，覆盖自由基、几何、平面性、内部能量及蛋白接触。</span></p></div></div>
    </div>
-   <div class="decision-rule"><p><span data-i18n="decision-rule">先逐例取交集，再对 25 个 PDB 分组等权平均。缺失或未知检查不通过；数值达标还需程序合法且成功执行。</span></p><b><span data-i18n="target-rule">开发目标 ≥98%</span></b></div>
+   <div class="decision-rule"><p><span data-i18n="decision-rule">先逐例取交集，再对 25 个 PDB 分组等权平均。缺失或未知检查不通过；数值达标还需程序合法且成功执行。</span></p><b><span data-i18n="target-rule">评测目标 ≥98%</span></b></div>
    <p class="audit-line"><span data-i18n="audit-line">已核对 232 例的历史评分。最终版尚缺新一轮 Agent 全流程试验。</span> <a data-ref="comparison" href="https://github.com/yanliang3612/ale_bio_open_problems" target="_blank" rel="noreferrer"><span data-i18n="evidence-link">查看记录 ↗</span></a></p>
    <div class="caveats">
-    <div class="caveat"><h4><span data-i18n="caveat-leakage">数据独立性</span></h4><p><span data-i18n="caveat-description-leakage">评分参考与程序隔离。由于原始数据公开，仍无法排除既往接触。</span></p></div>
-    <div class="caveat"><h4><span data-i18n="caveat-pilot">下一步验证</span></h4><p><span data-i18n="caveat-description-pilot">在独立审核的新结构上，以相同计算预算重复比较，报告各组的得分差异。</span></p></div>
-    <div class="caveat"><h4><span data-i18n="caveat-acceptance">目标仍待审定</span></h4><p><span data-i18n="caveat-description-acceptance">98% 是事后选定的开发目标。完整开发集上还没有经过验证的合规方法达标。</span></p></div>
+    <div class="caveat"><h4><span data-i18n="caveat-leakage">数据来源</span></h4><p><span data-i18n="caveat-description-leakage">评分参考与程序隔离。由于原始数据公开，仍无法排除既往接触。</span></p></div>
+    <div class="caveat"><h4><span data-i18n="caveat-pilot">下一步验证</span></h4><p><span data-i18n="caveat-description-pilot">在同一批 232 例上按统一计算预算重复比较，报告各组的得分差异。</span></p></div>
+    <div class="caveat"><h4><span data-i18n="caveat-acceptance">目标仍待审定</span></h4><p><span data-i18n="caveat-description-acceptance">98% 是事后选定的评测目标。全部 232 例上还没有经过验证的合规方法达标。</span></p></div>
    </div>
    <details class="sources" id="sources"><summary><span data-i18n="sources">来源、定义与可复核记录</span></summary><ol id="reference-list"></ol></details>
    <p class="credits"><span data-i18n="snapshot-label">原始试验快照</span> 2026-12-16 · <span data-i18n="commit-label">数据版本</span> <span id="data-commit"></span> · <span data-i18n="record-note">原始试验和后续复评分开记录。</span></p>
    <div class="page-foot"><span><span data-i18n="verification-footer">结果限于计算评测，尚无实验验证。</span></span><strong>04 / 04</strong></div>
   </div>
  </section>
- <noscript><div class="wrap noscript">交互图表与语言切换需要 JavaScript。历史开发集按 PDB 组等权的联合通过率为 6.3 的 94.84% 和 PocketXMol 的 69.60%。独立盲测尚未完成。</div></noscript>
+ <noscript><div class="wrap noscript">交互图表与语言切换需要 JavaScript。全部 232 例按 PDB 组等权的联合通过率为 6.3 的 94.84% 和 PocketXMol 的 69.60%。</div></noscript>
 </main>
 <script id="report-data" type="application/json">
 {
@@ -1096,16 +1096,16 @@
     "01 / Research question"
   ],
   "task-badge": [
-    "开发评测",
-    "Development study"
+    "固定集评测",
+    "Fixed benchmark"
   ],
   "hero-title": [
     "蛋白质口袋中的\n固定片段连接",
     "Linking Fixed Fragments in Protein Pockets"
   ],
   "hero-intro": [
-    "在相同计算预算下，Agent 编写的方法能否在未见过的蛋白质结构上超过 PocketXMol？",
-    "Can an agent-written method outperform PocketXMol on unseen protein structures under the same compute budget?"
+    "在这 232 例上，Agent 编写的方法能否取得比 PocketXMol 更高的联合通过率？",
+    "Can an agent-written method beat PocketXMol’s joint pass rate on these 232 cases?"
   ],
   "graphic-label": [
     "给定片段 → 设计连接部分",
@@ -1144,8 +1144,8 @@
     "FOR BIO & HEALTH"
   ],
   "cs-title": [
-    "一个程序能否适应不同输入？",
-    "Does the program generalize?"
+    "优势集中在少数结构上吗？",
+    "Do a few structures account for the gain?"
   ],
   "bio-title": [
     "同一结构里的案例彼此相关",
@@ -1156,8 +1156,8 @@
     "An agent writes one program for the whole set. Comparing results by structure shows whether a few structures account for most of the gain."
   ],
   "bio-description": [
-    "同一个口袋中的多个案例可能面临相似的空间限制。换一组蛋白质，才能进一步检验方法的适用范围。",
-    "Cases in the same pocket can share spatial constraints. A separate set of protein structures would test how far the results carry over."
+    "同一个口袋中的多个案例可能面临相似的空间限制。按结构分组后，每组在总分中都占 4%。",
+    "Cases in the same pocket can share spatial constraints. Grouping cases by structure gives each of the 25 structures a weight of 4%."
   ],
   "agent-fit-title": [
     "为什么适合 Agent？",
@@ -1216,12 +1216,12 @@
     "232 cases across 25 structures"
   ],
   "data-aside": [
-    "公开来源的开发数据\n独立盲测尚未完成",
-    "Public development data\nIndependent testing is pending"
+    "固定评测集\n25 个分组等权计分",
+    "Fixed evaluation set\n25 equally weighted groups"
   ],
   "cases-label": [
-    "开发案例",
-    "Development cases"
+    "评测案例",
+    "Evaluation cases"
   ],
   "cases-detail": [
     "每例 10 个候选槽位 · seed 0",
@@ -1248,8 +1248,8 @@
     "Grouping"
   ],
   "evaluation-title": [
-    "开发评测",
-    "Development evaluation"
+    "固定集评测",
+    "Fixed-set evaluation"
   ],
   "source-link": [
     "数据来源 ↗",
@@ -1332,12 +1332,12 @@
     "The trials differed in CPU and GPU resources and in development conditions. A comparison under matched compute budgets remains open."
   ],
   "data-footer": [
-    "开发集上的比较",
-    "Comparison on development data"
+    "固定评测集上的比较",
+    "Comparison across 232 cases"
   ],
   "results-eyebrow": [
-    "03 / 开发集结果",
-    "03 / Development results"
+    "03 / 评测结果",
+    "03 / Benchmark results"
   ],
   "results-badge": [
     "历史输出复评",
@@ -1356,8 +1356,8 @@
     "3 baselines · 3 Agent models"
   ],
   "joint-target-label": [
-    "开发目标",
-    "Development target"
+    "评测目标",
+    "Benchmark target"
   ],
   "metric-joint": [
     "联合通过",
@@ -1384,8 +1384,8 @@
     "† DiffLinker: all 232 selected raw outputs parse as radical-containing in this frozen reconstruction pipeline. The 0% is not a general verdict on the official model."
   ],
   "agent-note": [
-    "* 6.3 的程序按旧版规则开发，本页按 v2 重评其历史输出。6.2 的程序按 v2 开发。两者的成绩无法确定模型在新数据上的排名。",
-    "* The 6.3 program was written under earlier rules. Its archived outputs were rescored under v2. The 6.2 program was written under v2. These results cannot establish a model ranking on unseen data."
+    "* 6.3 的程序按旧版规则开发，本页按 v2 重评其历史输出。6.2 的程序按 v2 开发。两次开发条件不同，分数仅反映这两个程序在本题上的表现。",
+    "* The 6.3 program was written under earlier rules. Its archived outputs were rescored under v2. The 6.2 program was written under v2. Development conditions differed. The scores describe these two programs on this benchmark."
   ],
   "generation-done": [
     "Baseline 生成完成",
@@ -1404,8 +1404,8 @@
     "Fresh 98%-target Agent trial pending"
   ],
   "target-caveat": [
-    "98% 是看到开发结果后选定的目标。每次去掉一个 PDB 组重算，6.3 的联合得分在 94.6% 至 98.8% 之间，25 次中只有 1 次达到目标。完整开发集的分数仍为 94.84%。7 个已知失败案例只用于分析失误，不计作新盲测。",
-    "We chose 98% after seeing development results. Omitting one PDB group at a time gave 6.3 scores from 94.6% to 98.8%. Only one of 25 checks reached the target. The full score remains 94.84%. The seven known failures are reserved for error analysis and excluded from any new blind test."
+    "98% 是看到初测结果后选定的目标。每次去掉一个 PDB 组重算，6.3 的联合得分在 94.6% 至 98.8% 之间，25 次中只有 1 次达到目标。全部 232 例的分数仍为 94.84%。7 个失败案例全部计入总分。",
+    "We chose 98% after seeing the initial results. Omitting one PDB group at a time gave 6.3 scores from 94.6% to 98.8%. Only one of 25 checks reached the target. The full score remains 94.84%. All seven failures count toward the full score."
   ],
   "results-footer": [
     "7 个已知失败案例仅用于误差分析",
@@ -1424,8 +1424,8 @@
     "How are results verified?"
   ],
   "verification-aside": [
-    "程序输出由评分器复核\n新结构上的表现仍待验证",
-    "Outputs are scored independently.\nNew structures remain untested."
+    "程序输出由评分器复核\n漏交与失败均计入总分",
+    "Outputs are scored independently.\nAll 232 cases count."
   ],
   "stage-0": [
     "Agent 编写程序",
@@ -1488,7 +1488,7 @@
     "Case-wise AND first, then an equal-PDB mean. Missing/unknown checks fail. Numerical pass also requires valid, successful program execution."
   ],
   "target-rule": [
-    "开发目标 ≥98%",
+    "评测目标 ≥98%",
     "Goal ≥98%"
   ],
   "audit-line": [
@@ -1500,8 +1500,8 @@
     "Evidence ↗"
   ],
   "caveat-leakage": [
-    "数据独立性",
-    "Data independence"
+    "数据来源",
+    "Data provenance"
   ],
   "caveat-pilot": [
     "下一步验证",
@@ -1516,11 +1516,11 @@
     "The grader keeps references separate. Public sources leave prior exposure unresolved."
   ],
   "caveat-description-pilot": [
-    "在独立审核的新结构上，以相同计算预算重复比较，报告各组的得分差异。",
-    "Repeat the comparison on independently reviewed, unseen structures with matched compute budgets. Report paired differences by structure."
+    "在同一批 232 例上按统一计算预算重复比较，报告各组的得分差异。",
+    "Repeat the comparison on the same 232 cases with matched compute budgets and report paired differences by structure."
   ],
   "caveat-description-acceptance": [
-    "98% 是事后选定的开发目标。完整开发集上还没有经过验证的合规方法达标。",
+    "98% 是事后选定的评测目标。全部 232 例上还没有经过验证的合规方法达标。",
     "We chose 98% after reviewing the pilot. No verified, compliant method has reached it on the full panel."
   ],
   "sources": [
@@ -1564,8 +1564,8 @@
     "Linking Fixed Fragments in Protein Pockets · ALE Bio"
   ],
   "page-description": [
-    "232 个开发案例、25 个 PDB 分组。比较 Agent 编写的方法和 PocketXMol，说明历史结果与独立盲测的区别。",
-    "A 232-case development study across 25 PDB structures. How well would the observed advantage over PocketXMol carry over to unseen structures?"
+    "在固定的 232 个案例上比较 Agent 编写的方法与 PocketXMol。联合通过率按 25 个 PDB 组等权平均。",
+    "Compare agent-written methods with PocketXMol on a fixed set of 232 cases. Each of the 25 PDB groups carries equal weight."
   ],
   "metric-aria": [
     "选择指标",
@@ -1721,7 +1721,7 @@
   difflinker:{title:['三维条件扩散','3D diffusion'],description:['通过三维条件扩散生成连接。此处的冻结重建流程存在化学状态解析问题。','A 3D-conditional diffusion linker generator. This frozen reconstruction pipeline has a chemical-state parsing limitation.']},
   pocketxmol:{title:['口袋条件生成','Pocket-conditioned model'],description:['结合蛋白口袋的分子生成 baseline；这是本次比较中最强的已测 baseline。','A pocket-conditioned molecular generator, the strongest measured baseline in this comparison.']},
   astra:{title:['Extra High · 历史复评','Extra High · Rescored'],description:['模型编写候选生成程序，再由程序离线处理 232 例。这里的分数是既有输出的复评结果。','The model authored a generator, which processed 232 cases offline. These scores regrade that program’s existing outputs.']},
-  astra62:{title:['Extra High · v2 试跑','Extra High · v2 pilot'],description:['该程序按 v2 规则开发，在相同的 232 个开发案例上评分。','This program was written under v2 and scored on the same 232 development cases.']},
+  astra62:{title:['Extra High · v2 试跑','Extra High · v2 pilot'],description:['该程序按 v2 规则开发，在相同的 232 个评测案例上评分。','This program was written under v2 and scored on the same 232 cases.']},
   luna56_repair1:{label:['gpt-5.6-luna','gpt-5.6-luna'],title:['Extra High','Extra High'],description:['全部 232 例已完成运行错误修复后的程序复测：200 例生成候选，32 例无候选；联合通过 36 例。修复范围与原始试跑记录见脚注和评估文档。','The program was evaluated on all 232 cases after runtime-error repairs: 200 generated candidates, 32 had none, and 36 passed jointly. See the footnote and evaluation record for the repair scope and original trial.']}
  };
  const subtitles={
@@ -1730,7 +1730,7 @@
   original_posebusters:['仅看原始推荐的完整物理检查；它不能单独替代固定片段与 Vina 条件。','Complete physical checks on the original recommendation alone; this does not replace fragment or Vina requirements.']
  };
  const steps=[
-  {title:['用规则与合成示例开发','Develop on rules & synthetic examples'],text:['Agent 读取任务和指标，编写方法。开发示例与评分输入分离；尚未建立经过验证的独立科学反馈集。','The Agent reads the specification and builds a method. Interface examples are separate from scored inputs; a validated disjoint scientific feedback set is still missing.']},
+  {title:['用规则与合成示例开发','Develop on rules & synthetic examples'],text:['Agent 读取任务和指标，编写方法。示例仅用于检查接口，最终成绩以全部 232 例计算。','The Agent reads the specification and builds a method. Examples illustrate the interface. All 232 cases count toward the final score.']},
   {title:['冻结提交，再运行','Freeze before inference'],text:['记录自包含程序的哈希。提交最多 128 个普通文件、64 MiB；参考配体不进入程序包。','Hash the self-contained program: up to 128 regular files and 64 MiB. Reference ligands are not supplied in the program package.']},
   {title:['在新环境中处理隐藏输入','Run on hidden inputs in a fresh environment'],text:['冻结后才提供片段、口袋与公开约束；离线运行，固定 seed 0 和每例 10 个槽位，4 CPU、16 GiB、2,700 秒上限。','After freezing, supply fragments, pockets and public constraints. Offline inference uses seed 0, ten slots per case, four CPUs, 16 GiB and a 2,700-second cap.']},
   {title:['独立评分器重算全部条件','Recompute every condition independently'],text:['只有输出结构进入含私有参考的评分环境。Agent 自报分数无效；漏交和未知检查均不计为通过。','Only output structures reach reference-bearing trusted scoring. Agent-reported scores are ignored; missing submissions and unknown checks are nonpasses.']}
