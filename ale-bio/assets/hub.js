@@ -3,10 +3,10 @@
   const strings = {
     "macro-category": ["宏环分子 · 构象搜索", "MACROCYCLES · CONFORMER SEARCH"],
     "macro-title": ["宏环构象搜索", "Macrocycle conformer search"],
-    "macro-description": ["让 Agent 设计搜索方法，在固定计算预算内寻找更多低能三维构象。最佳试测覆盖率为 59.13%，未来 Agent 仍有明确的提升空间。", "Agents develop search methods to find more low-energy 3D conformers under a fixed compute budget. The best trial reaches 59.13% coverage, leaving clear room for future Agents to improve."],
+    "macro-description": ["让 Agent 在固定预算内搜索环肽的低能构象。最佳覆盖率为 59.13%，六残基组仅为 43.56%。新对照和配对分析揭示了未来 Agent 的改进空间。", "Agents search for low-energy cyclic peptide conformations under a fixed budget. Best coverage reached 59.13% overall and 43.56% for six-residue peptides. New controls and paired comparisons show where future agents can improve."],
     "macro-dev": ["开发分子", "development molecules"],
     "macro-test": ["留出测试分子", "held-out test molecules"],
-    "macro-methods": ["Baseline 与 Agent", "baselines + Agents"],
+    "macro-methods": ["对照与 Agent", "controls + agents"],
     "macro-caption": ["搜索构象 · 物理计算 · 低能覆盖", "Conformer search · Physical calculations · Low-energy coverage"],
     "phos-category": ["蛋白质组学 · 位点定位", "PROTEOMICS · SITE LOCALIZATION"],
     "phos-title": ["磷酸化丝氨酸位点定位", "Phosphoserine localization"],
