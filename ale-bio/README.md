@@ -38,13 +38,15 @@ The hub and current research page share the `ale-bio-language` preference;
 
 ## Research snapshot
 
-The current brief and PDF exports come from the reviewed research repository:
+The original pilot brief and archived PDF exports come from the research repository:
 
 https://github.com/yanliang3612/ale_bio_open_problems/tree/6293d8db22526f512e7556f024e4425a24c32a67/visual-artifact
 
-The embedded scientific data are unchanged. Hosting changes only add canonical
-URLs, the project favicon, and a language-preserving link back to this project
-hub. PDF files are copied without modifying their bytes.
+The bilingual HTML now uses the revised research question. It reports paired
+comparisons across 25 PDB groups using existing scores for 232 development
+cases. The 98% development goal awaits independent review. No new model
+runs or blind-test results are included. The PDF links preserve the original
+briefs. Use Print on the HTML page for the revised version.
 
 The chart displays the Luna replay as `gpt-5.6-luna ‡`, with repair provenance
 in a footnote; the failed original model trial remains in the evidence and
