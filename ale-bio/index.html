@@ -9,7 +9,7 @@
   <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/hub.css">
   <title>ALE Bio · 生物分子设计与评估</title>
-  <script defer src="assets/hub.js?v=2153e8b3f0c2"></script>
+  <script defer src="assets/hub.js?v=d59f9cff04f9"></script>
 <link rel="stylesheet" href="assets/closed-pilots.css"><script defer src="assets/closed-pilots.js"></script></head>
 <body>
   <a class="skip-link" href="#main" data-text="skip">跳到内容</a>
@@ -69,20 +69,19 @@
         <div class="task-copy">
           <p class="eyebrow" data-text="phos-category">蛋白质组学 · 位点定位</p>
           <h3 data-text="phos-title">磷酸化丝氨酸位点定位</h3>
-          <p class="task-description" data-text="phos-description">从质谱碎片中定位磷酸修饰。新版允许 Agent 直接推理或提交无训练规则；OOD 数据方案待定。</p>
+          <p class="task-description" data-text="phos-description">同一条肽段在两种条件下测量。只看一张谱，能否在低经验错误定位率下找出正确位点？</p>
           <dl class="stats">
-            <div><dt>9,595</dt><dd data-text="phos-data">旧版实验谱图</dd></div>
-            <div><dt>4</dt><dd data-text="phos-refs">旧版参考方法</dd></div>
-            <div><dt>3</dt><dd data-text="phos-agents">旧版 Agent 试验</dd></div>
+            <div><dt>612</dt><dd data-text="phos-data">实测谱图</dd></div>
+            <div><dt>306</dt><dd data-text="phos-refs">肽段骨架</dd></div>
+            <div><dt>3</dt><dd data-text="phos-agents">Agent 程序复测</dd></div>
           </dl>
           <div class="task-actions">
             <a class="button primary" data-research="phosphoserine-localization.html" href="phosphoserine-localization.html" data-text="open">打开研究页面</a>
-            <a class="text-link" href="https://github.com/yanliang3612/ale_bio_open_problems/tree/main/biology_phosphoserine_localization_low_flr" data-text="code">代码与评估记录</a>
           </div>
         </div>
         <div class="task-visual" aria-hidden="true">
           <svg width="200" height="200" viewBox="0 0 200 200"><path d="M15 165H185" fill="none" stroke="#a1b5a6"/><path d="M30 165V140M50 165V100M70 165V126M110 165V88M130 165V126M170 165V110" fill="none" stroke="#247568" stroke-width="5"/><path d="M90 165V50M150 165V30" fill="none" stroke="#c66b35" stroke-width="7"/></svg>
-          <p data-text="phos-caption">实测碎片 · 位点置信度 · 独立验证</p>
+          <p data-text="phos-caption">单谱定位 · 成对评估</p>
         </div>
       </article>
       <article class="task-card" style="margin-top:28px" id="macrocycle-search">
